@@ -87,35 +87,23 @@ footer {
     padding: 20px;
 }
 
-/* Botão de Dark/Light mode */
-.theme-toggle {
-    cursor: pointer;
-    background: none;
-    border: 1px solid #007BFF;
-    padding: 5px 10px;
-    border-radius: 5px;
-    transition: background 0.3s;
-}
-
-.theme-toggle:hover {
-    background: #007BFF;
-    color: #fff;
-}
-
-/* Modo escuro */
-.dark-mode {
+/* Estilo padrão (modo escuro fixo) */
+body {
     background-color: #222;
     color: #ddd;
+    font-family: Arial, sans-serif;
 }
 
-.dark-mode .navbar {
+.navbar {
     background-color: #333;
     color: #ddd;
 }
 
-.dark-mode footer {
+footer {
     background-color: #111;
+    color: #ddd;
 }
+
 
 /* Exemplo de media queries para responsividade */
 @media (max-width: 768px) {
@@ -126,4 +114,106 @@ footer {
     .navbar li {
         margin: 5px 0;
     }
+}
+
+.stack-buttons {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.stack-buttons button {
+    margin: 5px;
+    padding: 10px 20px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.stack-buttons button:hover {
+    background-color: #0056b3;
+}
+
+.stack-buttons {
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.stack-category {
+    display: block;
+}
+
+.stack-category.active {
+    display: block;
+    /* As categorias estarão visíveis quando a classe 'active' for adicionada */
+}
+
+.stack-category ul {
+    padding-left: 20px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Estilo para o botão de voltar ao topo */
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body com fundo escuro para contraste */
+body {
+    background-color: #1a1a1a;
+    font-family: 'Arial', sans-serif;
+    color: #ffffff;
+}
+
+/* Navbar minimalista e fluida */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: transparent;
+    /* sem fundo */
+}
+
+/* Logo */
+.logo h1 {
+    font-size: 22px;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* Menu de navegação */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    /* espaço entre os links */
+}
+
+/* Links brancos e menores */
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 13px;
+    /* menor */
+    font-weight: 400;
+    transition: color 0.3s ease;
+}
+
+/* Hover suave */
+nav ul li a:hover {
+    color: #00ffff;
+    /* destaque no hover */
 }
