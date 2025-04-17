@@ -33,7 +33,6 @@
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#notion">Notion</a></li>
                 <li><a href="#experience">Experience</a></li>
-                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
@@ -53,13 +52,12 @@
             </p>
 
             <p class="certification">
-                1x AWS Certified
+                <i class="fab fa-aws"></i> 1x AWS Certified
             </p>
 
             <div class="home-buttons">
                 <a href="https://www.linkedin.com/in/raffaelqueiroga" class="btn primary-btn" target="_blank">LinkedIn</a>
                 <a href="#projects" class="btn primary-btn">View Projects</a>
-                <a href="#contact" class="btn secondary-btn">Contact Me</a>
             </div>
         </div>
     </section>
@@ -80,6 +78,20 @@
                         Strong communicator, proactive and collaborative, with working proficiency in English and German
                         Passionate about technology and personal balance — horse riding enthusiast and nature lover
                     </p>
+                    <div class="social-links">
+                        <a href="https://github.com/queirogaraffael" target="_blank" class="social-icon">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://gitlab.com/queirogaraffael" target="_blank" class="social-icon">
+                            <i class="fab fa-gitlab"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/raffaelqueiroga" target="_blank" class="social-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="mailto:raffaelqueirogaa@gmail.com" class="social-icon">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -178,7 +190,9 @@
             </div>
 
             <div class="projects-carousel">
-                <button class="carousel-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn prev" id="prevBtn" aria-label="Projeto anterior">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
                 
                 <div class="projects-grid">
                     <!-- API Project 1 -->
@@ -284,13 +298,43 @@
     </section>
 
     <section id="notion">
-        <div class="container">
-            <h2 class="title">My Notion</h2>
-            <p>Here you can find all my projects, certifications, notes and learnings organized in a clear and accessible way.</p>
-            <a href="https://raffaelqueiroga.notion.site/1cb0fc66429948f7bf8134da3c85a0be?v=1ac98b3a21b44abd8e14c047d9833407&pvs=4"
-                class="btn" target="_blank">
-                Access my Notion
-            </a>
+        <div class="container notion-container">
+            <div class="notion-content">
+                <div class="notion-image-container">
+                    <div class="notion-carousel">
+                        <div class="notion-carousel-images">
+                            <img src="imagens/notion.png" alt="Meu Notion Workspace 1" class="notion-image active">
+                            <img src="imagens/notion2.png" alt="Meu Notion Workspace 2" class="notion-image">
+                            <img src="imagens/notion3.png" alt="Meu Notion Workspace 3" class="notion-image">
+                        </div>
+                        <button class="carousel-arrow prev" aria-label="Imagem anterior">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="carousel-arrow next" aria-label="Próxima imagem">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                        <div class="carousel-dots">
+                            <span class="dot active" data-index="0"></span>
+                            <span class="dot" data-index="1"></span>
+                            <span class="dot" data-index="2"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="notion-text">
+                    <h2>My Notion</h2>
+                    <ul class="notion-features">
+                        <li>Documentação detalhada de projetos e estudos em desenvolvimento de software</li>
+                        <li>Anotações sobre Java, Spring, DevOps e arquiteturas escaláveis</li>
+                        <li>Recursos técnicos e tutoriais organizados para fácil acesso</li>
+                        <li>Trilhas de aprendizado em Cloud Computing e práticas de CI/CD</li>
+                        <li>Compartilhamento de conhecimento e experiências em tecnologia</li>
+                    </ul>
+                    <a href="https://raffaelqueiroga.notion.site/1cb0fc66429948f7bf8134da3c85a0be?v=1ac98b3a21b44abd8e14c047d9833407&pvs=4"
+                        class="btn notion-btn" target="_blank">
+                        Acessar Workspace
+                    </a>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -298,20 +342,6 @@
         <div class="container">
             <h2 class="title">Professional Experience</h2>
             <div class="experience-list">
-                <div class="experience-item">
-                    <div class="experience-header">
-                        <h3><strong>Tech Solutions Inc.</strong></h3>
-                        <p class="role"><em>Junior Backend Developer</em> (Jan 2024 – Aug 2024)</p>
-                    </div>
-                    <ul class="experience-details">
-                        <li>Developed and maintained RESTful APIs using Java and Spring Boot for high-traffic applications</li>
-                        <li>Implemented microservices architecture patterns and best practices</li>
-                        <li>Optimized database queries and improved application performance by 40%</li>
-                        <li>Collaborated with cross-functional teams in an agile environment</li>
-                        <li>Participated in code reviews and technical discussions</li>
-                    </ul>
-                </div>
-
                 <div class="experience-item">
                     <div class="experience-header">
                         <h3><strong>Unifacisa University Center</strong></h3>
@@ -337,125 +367,20 @@
         </div>
     </section>
 
-    <section id="contact">
-        <div class="container">
-            <h2 class="title">Contact</h2>
-            <p>If you want to chat, ask questions or propose a partnership, I'm available! Reach me through one of the channels below:</p>
-            <ul>
-                <li><strong>Email:</strong> <a href="mailto:raffaelqueirogaa@gmail.com">raffaelqueirogaa@gmail.com</a></li>
-                <li><strong>GitHub:</strong> <a href="https://github.com/queirogaraffael" target="_blank">github.com/queirogaraffael</a></li>
-                <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/raffaelqueiroga" target="_blank">linkedin.com/in/raffaelqueiroga</a></li>
-                <li><strong>Notion:</strong> <a href="https://raffaelqueiroga.notion.site/1cb0fc66429948f7bf8134da3c85a0be?v=1ac98b3a21b44abd8e14c047d9833407&pvs=4" target="_blank">My Notion Portfolio</a></li>
-            </ul>
-        </div>
-    </section>
-
-
     <footer>
-        <p>© 2025 Raffael Queiroga • Software Developer</p>
-        <p>
-            <a href="mailto:raffaelqueirogaa@gmail.com">Email</a> •
-            <a href="https://github.com/queirogaraffael" target="_blank">GitHub</a> •
-            <a href="https://www.linkedin.com/in/raffaelqueiroga" target="_blank">LinkedIn</a>
-        </p>
+        <p>© 2025 Raffael Queiroga. All rights reserved.</p>
+        <div class="footer-social">
+            <a href="https://www.linkedin.com/in/raffaelqueiroga" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/queirogaraffael" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="mailto:raffaelqueirogaa@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
     </footer>
 
     <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-    <script>
-        window.addEventListener('load', function() {
-            if(window.particlesJS) {
-                particlesJS('particles-js', {
-                    particles: {
-                        number: {
-                            value: 100,
-                            density: {
-                                enable: true,
-                                value_area: 1000
-                            }
-                        },
-                        color: {
-                            value: "#00ffcc"
-                        },
-                        shape: {
-                            type: "circle"
-                        },
-                        opacity: {
-                            value: 0.8,
-                            random: true,
-                            anim: {
-                                enable: true,
-                                speed: 1,
-                                opacity_min: 0.4,
-                                sync: false
-                            }
-                        },
-                        size: {
-                            value: 2,
-                            random: true,
-                            anim: {
-                                enable: true,
-                                speed: 2,
-                                size_min: 0.5,
-                                sync: false
-                            }
-                        },
-                        line_linked: {
-                            enable: true,
-                            distance: 150,
-                            color: "#00ffcc",
-                            opacity: 0.8,
-                            width: 1
-                        },
-                        move: {
-                            enable: true,
-                            speed: 1.5,
-                            direction: "none",
-                            random: true,
-                            straight: false,
-                            out_mode: "out",
-                            bounce: false,
-                            attract: {
-                                enable: true,
-                                rotateX: 600,
-                                rotateY: 1200
-                            }
-                        }
-                    },
-                    interactivity: {
-                        detect_on: "canvas",
-                        events: {
-                            onhover: {
-                                enable: true,
-                                mode: "grab"
-                            },
-                            onclick: {
-                                enable: true,
-                                mode: "push"
-                            },
-                            resize: true
-                        },
-                        modes: {
-                            grab: {
-                                distance: 200,
-                                line_linked: {
-                                    opacity: 1
-                                }
-                            },
-                            push: {
-                                particles_nb: 4
-                            }
-                        }
-                    },
-                    retina_detect: true
-                });
-                console.log('Particles.js initialized');
-            } else {
-                console.error('Particles.js not loaded');
-            }
-        });
-    </script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="js/particles-config.js"></script>
     <script src="js/typing-effect.js"></script>
+    <script src="js/carousel.js"></script>
 </body>
 
 </html>
