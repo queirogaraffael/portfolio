@@ -1,14 +1,16 @@
 /* Estilo da navbar */
 .navbar {
     background-color: #111;
-    padding: 20px 60px;
+    padding: 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    position: sticky;
+    position: fixed;
     top: 0;
+    left: 0;
     z-index: 1000;
     width: 100%;
+    transition: all 0.3s ease;
 }
 
 /* Estilo do logo */
