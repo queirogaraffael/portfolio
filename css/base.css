@@ -1,0 +1,16 @@
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: #1a1a1a;
+    color: #f1f1f1;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+a {
+    color: #00ffff;
+    text-decoration: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
