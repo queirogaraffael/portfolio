@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="css/reset.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/navbar.css">
@@ -12,10 +13,13 @@
     <link rel="stylesheet" href="css/cards.css">
     <link rel="stylesheet" href="css/footer.css">
     <link rel="stylesheet" href="css/responsive.css">
-
+    <link rel="stylesheet" href="css/background.css">
 </head>
 
 <body>
+    <!-- Container para as partículas -->
+    <div id="particles-js"></div>
+
     <!-- Barra de navegação -->
     <header class="navbar">
         <div class="logo">
@@ -24,246 +28,331 @@
         <nav>
             <ul>
                 <li><a href="#home">Home</a></li>
-                <li><a href="#sobre">Sobre Mim</a></li>
-                <li><a href="#stacks">Stacks</a></li>
-                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="#notion">Notion</a></li>
-                <li><a href="#certificacoes">Certificações</a></li>
-                <li><a href="#experiencias">Experiências</a></li>
-                <li><a href="#contato">Contato</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <section id="home">
         <div class="container">
-            <!-- Nome e profissão -->
-            <h2 class="title">Raffael Queiroga</h2>
-            <p>Desenvolvedor de Software</p>
-
-            <!-- Certificação -->
-            <p><strong>1x AWS Certified</strong></p>
-
-            <!-- Mensagem de boas-vindas -->
-            <p>Currently focusing on scalable architectures, CI/CD pipelines, and cloud technologies.</p>
-
-            <!-- Botões para navegação -->
-            <div class="home-buttons">
-                <a href="#projetos" class="btn">Ver Meus Projetos</a>
-                <a href="#contato" class="btn">Contato</a>
-                <a href="cv/raffael-queiroga-cv.pdf" class="btn" target="_blank">Ver Currículo</a>
+            <div class="role-tag">
+                Software Engineer & Backend Developer
             </div>
-
-            <!-- Link para o Notion -->
-            <p style="margin-top: 10px;">
-                <a href="https://raffaelqueiroga.notion.site/1cb0fc66429948f7bf8134da3c85a0be?v=1ac98b3a21b44abd8e14c047d9833407&pvs=4"
-                    target="_blank">
-                    Meu Notion
-                </a>
+            
+            <h1 class="name-title">
+                Raffael Queiroga
+            </h1>
+            
+            <p id="typing-text" class="tagline">
+                <!-- O texto será inserido via JavaScript -->
             </p>
+
+            <p class="certification">
+                1x AWS Certified
+            </p>
+
+            <div class="home-buttons">
+                <a href="https://www.linkedin.com/in/raffaelqueiroga" class="btn primary-btn" target="_blank">LinkedIn</a>
+                <a href="#projects" class="btn primary-btn">View Projects</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
         </div>
     </section>
 
-
-    <section id="sobre">
+    <section id="about">
         <div class="container">
-            <h2 class="title">Sobre Mim</h2>
-            <div style="display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
-                <img src="imagens/eu.jpg" alt="Foto de Raffael Queiroga" style="width: 150px; border-radius: 50%;">
-                <div>
-                    <p>Olá! Me chamo <strong>Raffael Queiroga</strong>, sou estudante de Sistemas de Informação na
-                        Unifacisa (3º período) e cursei 5 períodos de Engenharia Elétrica na UFCG. Tenho mais de dois
-                        anos de experiência com <strong>Java</strong>, atuando no desenvolvimento de soluções back-end
-                        escaláveis, com foco em <strong>engenharia de software</strong>, desempenho, qualidade e
-                        práticas DevOps.</p>
-
-                    <p>Minha especialidade está no ecossistema <strong>Java e Spring</strong>, mas também possuo
-                        experiência com linguagens como <strong>C, C++, Python e JavaScript</strong>, além de trabalhar
-                        com bancos de dados relacionais e não relacionais. Tenho também me aprofundado em práticas e
-                        ferramentas de <strong>DevOps</strong>, como <strong>Docker, CI/CD, Kubernetes e AWS</strong>,
-                        para entregar soluções robustas e automatizadas.</p>
-
-                    <p>No aspecto interpessoal, sou <strong>proativo, questionador</strong> e colaborativo. Possuo bom
-                        nível de <strong>inglês e alemão</strong>, o que me permite acessar conteúdos técnicos de
-                        qualidade e acompanhar as tendências do setor de tecnologia.</p>
-
-                    <p>Fora da tecnologia, sou apaixonado por <strong>andar a cavalo</strong>, uma atividade que me
-                        conecta com a natureza e me inspira a manter o equilíbrio entre vida pessoal e profissional.</p>
+            <h2 class="title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="imagens/eu.jpg" alt="Raffael Queiroga" class="profile-image">
                 </div>
-
-            </div>
-        </div>
-    </section>
-
-
-    <section id="stacks">
-        <div class="container">
-            <h2 class="title">Minhas Stacks</h2>
-
-            <div class="stack-buttons">
-                <button onclick="showAllCategories()">Mostrar Tudo</button>
-                <button onclick="filterCategory('backend')">Back-end</button>
-                <button onclick="filterCategory('database')">Banco de Dados</button>
-                <button onclick="filterCategory('devops')">DevOps</button>
-                <button onclick="filterCategory('testes')">Testes</button>
-                <button onclick="filterCategory('outros')">Outros</button>
-            </div>
-
-            <!-- Todas as categorias estão visíveis por padrão -->
-
-            <div class="stack-category" id="backend">
-                <h3>Back-end</h3>
-                <ul>
-                    <li>Java</li>
-                    <li>Spring</li>
-                    <li>Golang</li>
-                    <li>Microsservices</li>
-                    <li>JDBC</li>
-                    <li>Hibernate</li>
-                </ul>
-            </div>
-
-            <div class="stack-category" id="database">
-                <h3>Banco de Dados</h3>
-                <ul>
-                    <li>MySQL</li>
-                    <li>PostgreSQL</li>
-                    <li>MongoDB</li>
-                    <li>Redis</li>
-                </ul>
-            </div>
-
-            <div class="stack-category" id="devops">
-                <h3>DevOps</h3>
-                <ul>
-                    <li>Docker</li>
-                    <li>Kubernetes</li>
-                    <li>CI/CD</li>
-                    <li>AWS</li>
-                    <li>Linux</li>
-                    <li>Git</li>
-                </ul>
-            </div>
-
-            <div class="stack-category" id="testes">
-                <h3>Testes</h3>
-                <ul>
-                    <li>JUnit</li>
-                    <li>Mockito</li>
-                    <li>Automação de Testes</li>
-                    <li>JMeter</li>
-                    <li>K6</li>
-                </ul>
-            </div>
-
-            <div class="stack-category" id="outros">
-                <h3>Outros</h3>
-                <ul>
-                    <li>Swagger</li>
-                </ul>
+                <div class="about-text">
+                    <p>
+                        Backend Developer and Software Engineer focused on scalable, high-performance solutions
+                        Experienced in Java and Spring ecosystem, with a strong foundation in software engineering and DevOps practices
+                        Skilled in Docker, CI/CD, Kubernetes, and AWS for building robust and automated systems
+                        Background in C, C++, Python, and JavaScript, with experience in both relational and non-relational databases
+                        Strong communicator, proactive and collaborative, with working proficiency in English and German
+                        Passionate about technology and personal balance — horse riding enthusiast and nature lover
+                    </p>
+                </div>
             </div>
         </div>
     </section>
 
 
-
-    <section id="projetos">
+    <section id="skills">
         <div class="container">
-            <h2 class="title">Meus Projetos</h2>
-            <div class="projects-grid">
-                <div class="card">
-                    <h3>Projeto 1</h3>
-                    <p>Descrição curta do projeto. Tecnologias: HTML, CSS, JS.</p>
-                    <a href="#">Ver mais</a>
+            <h2 class="title">Technical <span class="highlight">Skills</span></h2>
+            <p class="skills-subtitle">My expertise spans across multiple areas</p>
+
+            <div class="skills-grid">
+                <div class="skill-card backend">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="skill-content">
+                        <h3>Back-end Development</h3>
+                        <p>Expertise in Java, Spring, and microservices architecture</p>
+                        <ul>
+                            <li>Java</li>
+                            <li>Spring</li>
+                            <li>Golang</li>
+                            <li>Microsservices</li>
+                            <li>JDBC</li>
+                            <li>Hibernate</li>
+                        </ul>
+                    </div>
                 </div>
-                <div class="card">
-                    <h3>Projeto 2</h3>
-                    <p>Descrição curta do projeto. Tecnologias: React, Node.js.</p>
-                    <a href="#">Ver mais</a>
+
+                <div class="skill-card database">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div class="skill-content">
+                        <h3>Database Management</h3>
+                        <p>Experience with relational and non-relational databases</p>
+                        <ul>
+                            <li>MySQL</li>
+                            <li>PostgreSQL</li>
+                            <li>MongoDB</li>
+                            <li>Redis</li>
+                        </ul>
+                    </div>
                 </div>
-                <!-- Adicione mais cards conforme necessário -->
+
+                <div class="skill-card devops">
+                    <div class="skill-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <div class="skill-content">
+                        <h3>DevOps & Cloud</h3>
+                        <p>Infrastructure and automation expertise</p>
+                        <ul>
+                            <li>Docker</li>
+                            <li>Kubernetes</li>
+                            <li>CI/CD</li>
+                            <li>AWS</li>
+                            <li>Linux</li>
+                            <li>Git</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="skill-card testes">
+                    <div class="skill-icon">
+                        <i class="fas fa-vial"></i>
+                    </div>
+                    <div class="skill-content">
+                        <h3>Testing & Quality</h3>
+                        <p>Comprehensive testing and quality assurance</p>
+                        <ul>
+                            <li>JUnit</li>
+                            <li>Mockito</li>
+                            <li>Test Automation</li>
+                            <li>JMeter</li>
+                            <li>K6</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="projects">
+        <div class="container">
+            <h2 class="title">Projects</h2>
+            <p class="projects-subtitle">Explore my portfolio of backend projects, tools, and solutions.</p>
+
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="api">APIs</button>
+                <button class="filter-btn" data-filter="devops">DevOps</button>
+            </div>
+
+            <div class="projects-carousel">
+                <button class="carousel-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                
+                <div class="projects-grid">
+                    <!-- API Project 1 -->
+                    <div class="project-card" data-category="api">
+                        <div class="project-image">
+                            <img src="imagens/projects/api1.png" alt="REST API Service">
+                            <div class="project-category">api</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>REST API Service</h3>
+                            <p>A scalable REST API service built with Spring Boot for managing user data and authentication.</p>
+                            <div class="project-tags">
+                                <span>Java</span>
+                                <span>Spring Boot</span>
+                                <span>PostgreSQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-details">Details</a>
+                                <div class="project-actions">
+                                    <a href="#" class="btn-github"><i class="fab fa-github"></i></a>
+                                    <a href="#" class="btn-external"><i class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- API Project 2 -->
+                    <div class="project-card" data-category="api">
+                        <div class="project-image">
+                            <img src="imagens/projects/api2.png" alt="GraphQL API">
+                            <div class="project-category">api</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>GraphQL API</h3>
+                            <p>A modern GraphQL API for e-commerce platform with real-time updates and caching.</p>
+                            <div class="project-tags">
+                                <span>Node.js</span>
+                                <span>GraphQL</span>
+                                <span>MongoDB</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-details">Details</a>
+                                <div class="project-actions">
+                                    <a href="#" class="btn-github"><i class="fab fa-github"></i></a>
+                                    <a href="#" class="btn-external"><i class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- DevOps Project 1 -->
+                    <div class="project-card" data-category="devops">
+                        <div class="project-image">
+                            <img src="imagens/projects/devops1.png" alt="CI/CD Pipeline">
+                            <div class="project-category">devops</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>CI/CD Pipeline</h3>
+                            <p>Automated CI/CD pipeline using GitHub Actions, Docker, and AWS for microservices deployment.</p>
+                            <div class="project-tags">
+                                <span>GitHub Actions</span>
+                                <span>Docker</span>
+                                <span>AWS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-details">Details</a>
+                                <div class="project-actions">
+                                    <a href="#" class="btn-github"><i class="fab fa-github"></i></a>
+                                    <a href="#" class="btn-external"><i class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projeto Genérico para Teste -->
+                    <div class="project-card" data-category="api">
+                        <div class="project-image">
+                            <img src="imagens/projects/test-project.png" alt="Projeto de Teste">
+                            <div class="project-category">api</div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Projeto de Teste</h3>
+                            <p>Um projeto genérico para testar o layout e a funcionalidade do carrossel de projetos.</p>
+                            <div class="project-tags">
+                                <span>Java</span>
+                                <span>Spring</span>
+                                <span>MySQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="btn-details">Details</a>
+                                <div class="project-actions">
+                                    <a href="#" class="btn-github"><i class="fab fa-github"></i></a>
+                                    <a href="#" class="btn-external"><i class="fas fa-external-link-alt"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
             </div>
         </div>
     </section>
 
     <section id="notion">
         <div class="container">
-            <h2 class="title">Meu Notion</h2>
-            <p>Aqui você encontra todos os meus projetos, certificações, anotações e aprendizados organizados de forma
-                clara e acessível.</p>
+            <h2 class="title">My Notion</h2>
+            <p>Here you can find all my projects, certifications, notes and learnings organized in a clear and accessible way.</p>
             <a href="https://raffaelqueiroga.notion.site/1cb0fc66429948f7bf8134da3c85a0be?v=1ac98b3a21b44abd8e14c047d9833407&pvs=4"
                 class="btn" target="_blank">
-                Acessar meu Notion
+                Access my Notion
             </a>
         </div>
     </section>
 
-    <section id="certificacoes">
+    <section id="experience">
         <div class="container">
-            <h2 class="title">Certificações</h2>
-            <ul>
-                <li>
-                    <a href="https://www.credly.com/badges/b5e2220c-dda8-42d6-b59e-f3edfe61f9be/public_url"
-                        target="_blank">
-                        AWS Certified Cloud Practitioner - Amazon Web Services (2025)
-                    </a>
-                </li>
-            </ul>
+            <h2 class="title">Professional Experience</h2>
+            <div class="experience-list">
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <h3><strong>Tech Solutions Inc.</strong></h3>
+                        <p class="role"><em>Junior Backend Developer</em> (Jan 2024 – Aug 2024)</p>
+                    </div>
+                    <ul class="experience-details">
+                        <li>Developed and maintained RESTful APIs using Java and Spring Boot for high-traffic applications</li>
+                        <li>Implemented microservices architecture patterns and best practices</li>
+                        <li>Optimized database queries and improved application performance by 40%</li>
+                        <li>Collaborated with cross-functional teams in an agile environment</li>
+                        <li>Participated in code reviews and technical discussions</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <h3><strong>Unifacisa University Center</strong></h3>
+                        <p class="role"><em>Structured Programming Monitor</em> (Mar 2025 – Present)</p>
+                    </div>
+                    <ul class="experience-details">
+                        <li>Provided hands-on support to students in structured programming disciplines through hybrid learning environment</li>
+                        <li>Assisted in lab sessions and coding exercises to reinforce programming concepts</li>
+                        <li>Collaborated with professors to develop and improve teaching materials</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-header">
+                        <h3><strong>Compass UOL</strong></h3>
+                        <p class="role"><em>Software Quality Engineer · Internship</em> (Sep 2024 – Feb 2025)</p>
+                    </div>
+                    <ul class="experience-details">
+                        <li>As an intern, I executed and automated tests on AWS EC2, containerized apps with Docker, and improved CI/CD pipelines with GitLab. I tested REST APIs using Postman, and ran performance tests with JMeter and K6. I also worked with JavaScript using TDD (Mocha/Chai), Git for version control, and agile practices with Jira and GitLab. Monitoring was done via Grafana, with reports generated using k6 HTML Reporter.</li>
+                    </ul>
+                </div>
+            </div>
         </div>
     </section>
 
-
-    <section id="experiencias">
+    <section id="contact">
         <div class="container">
-            <h2 class="title">Experiências Profissionais</h2>
+            <h2 class="title">Contact</h2>
+            <p>If you want to chat, ask questions or propose a partnership, I'm available! Reach me through one of the channels below:</p>
             <ul>
-                <li>
-                    <strong>Unifacisa Centro Universitário</strong> – Monitor de Linguagem Estruturada (mar de 2025 – o
-                    momento)
-                    <p>Atuação híbrida auxiliando alunos em disciplinas de programação estruturada.</p>
-                </li>
-                <li>
-                    <strong>Compass UOL</strong> – Software Quality Engineer · Estágio (set de 2024 – fev de 2025)
-                    <p>
-                        Atuação remota com foco em qualidade de software:<br>
-                        • Execução de testes em instâncias AWS EC2.<br>
-                        • Conteinerização com Docker.<br>
-                        • Implementação de pipeline CI/CD no GitLab, otimizando o tempo de deploy.<br>
-                        • Testes automatizados e funcionais de APIs REST via Postman.<br>
-                        • Testes de performance com JMeter e K6.<br>
-                        • Desenvolvimento em JavaScript com TDD usando Mocha e Chai.<br>
-                        • Versionamento com Git.<br>
-                        • Documentação com planos de teste e matrizes de rastreabilidade.<br>
-                        • Planejamento ágil com Jira e GitLab, utilizando SCRUM e Kanban.<br>
-                        • Monitoramento em tempo real com Grafana e geração de relatórios HTML com k6 HTML Reporter
-                    </p>
-                </li>
-            </ul>
-        </div>
-    </section>
-
-    <section id="contato">
-        <div class="container">
-            <h2 class="title">Contato</h2>
-            <p>Se quiser bater um papo, tirar dúvidas ou propor alguma parceria, estou à disposição! Me chame por um dos
-                canais abaixo:</p>
-            <ul>
-                <li><strong>Email:</strong> <a href="mailto:raffaelqueirogaa@gmail.com">raffaelqueirogaa@gmail.com</a>
-                </li>
-                <li><strong>GitHub:</strong> <a href="https://github.com/queirogaraffael"
-                        target="_blank">github.com/queirogaraffael</a></li>
-                <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/raffaelqueiroga"
-                        target="_blank">linkedin.com/in/raffaelqueiroga</a></li>
-                <li><strong>Notion:</strong> <a
-                        href="https://raffaelqueiroga.notion.site/1cb0fc66429948f7bf8134da3c85a0be?v=1ac98b3a21b44abd8e14c047d9833407&pvs=4"
-                        target="_blank">Meu Portfólio no Notion</a></li>
+                <li><strong>Email:</strong> <a href="mailto:raffaelqueirogaa@gmail.com">raffaelqueirogaa@gmail.com</a></li>
+                <li><strong>GitHub:</strong> <a href="https://github.com/queirogaraffael" target="_blank">github.com/queirogaraffael</a></li>
+                <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/raffaelqueiroga" target="_blank">linkedin.com/in/raffaelqueiroga</a></li>
+                <li><strong>Notion:</strong> <a href="https://raffaelqueiroga.notion.site/1cb0fc66429948f7bf8134da3c85a0be?v=1ac98b3a21b44abd8e14c047d9833407&pvs=4" target="_blank">My Notion Portfolio</a></li>
             </ul>
         </div>
     </section>
 
 
     <footer>
-        <p>© 2025 Raffael Queiroga • Desenvolvedor de Software</p>
+        <p>© 2025 Raffael Queiroga • Software Developer</p>
         <p>
             <a href="mailto:raffaelqueirogaa@gmail.com">Email</a> •
             <a href="https://github.com/queirogaraffael" target="_blank">GitHub</a> •
@@ -271,7 +360,102 @@
         </p>
     </footer>
 
-    <script src="js/script.js"></script>
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script>
+        window.addEventListener('load', function() {
+            if(window.particlesJS) {
+                particlesJS('particles-js', {
+                    particles: {
+                        number: {
+                            value: 100,
+                            density: {
+                                enable: true,
+                                value_area: 1000
+                            }
+                        },
+                        color: {
+                            value: "#00ffcc"
+                        },
+                        shape: {
+                            type: "circle"
+                        },
+                        opacity: {
+                            value: 0.8,
+                            random: true,
+                            anim: {
+                                enable: true,
+                                speed: 1,
+                                opacity_min: 0.4,
+                                sync: false
+                            }
+                        },
+                        size: {
+                            value: 2,
+                            random: true,
+                            anim: {
+                                enable: true,
+                                speed: 2,
+                                size_min: 0.5,
+                                sync: false
+                            }
+                        },
+                        line_linked: {
+                            enable: true,
+                            distance: 150,
+                            color: "#00ffcc",
+                            opacity: 0.8,
+                            width: 1
+                        },
+                        move: {
+                            enable: true,
+                            speed: 1.5,
+                            direction: "none",
+                            random: true,
+                            straight: false,
+                            out_mode: "out",
+                            bounce: false,
+                            attract: {
+                                enable: true,
+                                rotateX: 600,
+                                rotateY: 1200
+                            }
+                        }
+                    },
+                    interactivity: {
+                        detect_on: "canvas",
+                        events: {
+                            onhover: {
+                                enable: true,
+                                mode: "grab"
+                            },
+                            onclick: {
+                                enable: true,
+                                mode: "push"
+                            },
+                            resize: true
+                        },
+                        modes: {
+                            grab: {
+                                distance: 200,
+                                line_linked: {
+                                    opacity: 1
+                                }
+                            },
+                            push: {
+                                particles_nb: 4
+                            }
+                        }
+                    },
+                    retina_detect: true
+                });
+                console.log('Particles.js initialized');
+            } else {
+                console.error('Particles.js not loaded');
+            }
+        });
+    </script>
+    <script src="js/typing-effect.js"></script>
 </body>
 
 </html>

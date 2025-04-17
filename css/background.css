@@ -1,0 +1,38 @@
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    background-color: #000000;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+}
+
+/* Ajuste para que o conteúdo fique acima das partículas */
+.navbar, section, footer {
+    position: relative;
+    z-index: 2;
+}
+
+/* Fundo transparente para os elementos principais */
+.navbar {
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+}
+
+section {
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+}
+
+footer {
+    background-color: rgba(0, 0, 0, 0.5);
+    background-color: rgba(17, 17, 17, 0.7);
+    backdrop-filter: blur(5px);
+} 
