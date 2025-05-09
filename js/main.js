@@ -1,4 +1,3 @@
-// Carrossel de Projetos
 document.addEventListener('DOMContentLoaded', function() {
     const projectsGrid = document.querySelector('.projects-grid');
     const prevBtn = document.getElementById('prevBtn');
@@ -9,17 +8,14 @@ document.addEventListener('DOMContentLoaded', function() {
     const cardsToShow = 3;
     const totalProjects = projectCards.length;
 
-    // Função para atualizar a visibilidade dos projetos
     function updateCarousel() {
         const translateX = -currentIndex * (100 / cardsToShow);
         projectsGrid.style.transform = `translateX(${translateX}%)`;
         
-        // Atualizar estado dos botões
         prevBtn.style.opacity = currentIndex === 0 ? '0.5' : '1';
         nextBtn.style.opacity = currentIndex >= totalProjects - cardsToShow ? '0.5' : '1';
     }
 
-    // Event Listeners para os botões
     prevBtn.addEventListener('click', () => {
         if (currentIndex > 0) {
             currentIndex--;
@@ -34,6 +30,5 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     });
 
-    // Inicializar o carrossel
     updateCarousel();
 }); 

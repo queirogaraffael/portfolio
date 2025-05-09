@@ -1,10 +1,8 @@
-// Alternar tema (modo claro/escuro)
 const themeToggle = document.getElementById('themeToggle');
 themeToggle.addEventListener('click', () => {
     document.body.classList.toggle('dark-mode');
 });
 
-// Scroll suave para seções
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
         e.preventDefault();
@@ -13,7 +11,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// Mostrar/ocultar categorias de stack
 function toggleCategory(categoryId) {
     const categories = document.querySelectorAll('.stack-category');
     categories.forEach(cat => cat.classList.remove('active'));
@@ -42,7 +39,6 @@ function showAllCategories() {
     });
 }
 
-// Funcionalidades da seção de projetos
 document.addEventListener('DOMContentLoaded', function() {
     const projectsGrid = document.querySelector('.projects-grid');
     const prevBtn = document.getElementById('prevBtn');
@@ -50,7 +46,6 @@ document.addEventListener('DOMContentLoaded', function() {
     const filterButtons = document.querySelectorAll('.filter-btn');
     const projectCards = document.querySelectorAll('.project-card');
 
-    // Navegação do carrossel
     nextBtn.addEventListener('click', () => {
         projectsGrid.scrollBy({
             left: 380,
@@ -65,24 +60,18 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 
-    // Filtros de projetos
     filterButtons.forEach(button => {
         button.addEventListener('click', () => {
-            // Remove a classe 'active' de todos os botões
             filterButtons.forEach(btn => btn.classList.remove('active'));
-            // Adiciona a classe 'active' ao botão clicado
             button.classList.add('active');
 
-            // Obtém a categoria do botão clicado
             const filterValue = button.getAttribute('data-filter');
 
-            // Reseta o scroll do carrossel
             projectsGrid.scrollTo({
                 left: 0,
                 behavior: 'smooth'
             });
 
-            // Filtra os projetos com animação
             projectCards.forEach(card => {
                 const cardCategory = card.getAttribute('data-category');
                 card.style.opacity = '0';
@@ -97,12 +86,10 @@ document.addEventListener('DOMContentLoaded', function() {
                 }, 300);
             });
 
-            // Atualiza a visibilidade dos botões de navegação
             setTimeout(checkScrollButtons, 400);
         });
     });
 
-    // Verifica se os botões de navegação devem ser mostrados
     const checkScrollButtons = () => {
         const visibleCards = document.querySelectorAll('.project-card[style*="display: block"]');
         const isAtStart = projectsGrid.scrollLeft === 0;
@@ -122,10 +109,9 @@ document.addEventListener('DOMContentLoaded', function() {
 
     projectsGrid.addEventListener('scroll', checkScrollButtons);
     window.addEventListener('resize', checkScrollButtons);
-    checkScrollButtons(); // Verificação inicial
+    checkScrollButtons();
 });
 
-// Configuração do Particles.js
 window.addEventListener('load', function() {
     if(window.particlesJS) {
         particlesJS('particles-js', {

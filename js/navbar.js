@@ -11,9 +11,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     }
 
-    // Atualiza no carregamento
     updateNavbar();
 
-    // Atualiza ao rolar
     window.addEventListener('scroll', updateNavbar);
 }); 

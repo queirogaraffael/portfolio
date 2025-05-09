@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', function() {
-    const text = "Currently focusing on scalable architectures, CI/CD pipelines, and cloud technologies.";
+    const text = "Focusing on scalable architectures, CI/CD, and cloud technologies.";
     const typingText = document.getElementById('typing-text');
     let index = 0;
     let isDeleting = false;
@@ -13,7 +13,6 @@ document.addEventListener('DOMContentLoaded', function() {
             index++;
             setTimeout(type, typingDelay);
         } else if (!isDeleting && index > text.length) {
-            // Pausa antes de começar a apagar
             setTimeout(() => {
                 isDeleting = true;
                 type();
@@ -24,11 +23,9 @@ document.addEventListener('DOMContentLoaded', function() {
             setTimeout(type, deletingDelay);
         } else if (isDeleting && index === 0) {
             isDeleting = false;
-            // Pausa antes de começar a digitar novamente
             setTimeout(type, pauseDelay);
         }
     }
 
-    // Inicia o efeito de digitação
     type();
 }); 

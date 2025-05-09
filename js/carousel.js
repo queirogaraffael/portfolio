@@ -1,24 +1,20 @@
 document.addEventListener('DOMContentLoaded', function() {
-    // Código do carrossel de projetos
     const projectsGrid = document.querySelector('.projects-grid');
     const prevBtn = document.getElementById('prevBtn');
     const nextBtn = document.getElementById('nextBtn');
     const projectCards = document.querySelectorAll('.project-card');
     
-    // Configurações do carrossel de projetos
     let currentPosition = 0;
     const cardWidth = 380;
     const visibleCards = Math.floor(projectsGrid.clientWidth / cardWidth);
     const maxPosition = (projectCards.length - visibleCards) * cardWidth;
 
-    // Função para atualizar a posição do carrossel de projetos
     function updateCarouselPosition() {
         projectsGrid.style.transform = `translateX(-${currentPosition}px)`;
         prevBtn.style.opacity = currentPosition === 0 ? '0.5' : '1';
         nextBtn.style.opacity = currentPosition >= maxPosition ? '0.5' : '1';
     }
 
-    // Event listeners para os botões do carrossel de projetos
     if (prevBtn && nextBtn) {
         prevBtn.addEventListener('click', () => {
             currentPosition = Math.max(currentPosition - cardWidth, 0);
@@ -31,7 +27,6 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
-    // Carrossel do Notion
     const notionCarousel = document.querySelector('.notion-carousel');
     if (notionCarousel) {
         const notionImages = notionCarousel.querySelectorAll('.notion-image');
@@ -41,18 +36,15 @@ document.addEventListener('DOMContentLoaded', function() {
         let currentNotionIndex = 0;
         let isAnimating = false;
 
-        // Função para mostrar imagem específica
         function showNotionImage(index, direction = null) {
             if (isAnimating) return;
             isAnimating = true;
 
-            // Remove classes ativas e de animação de todas as imagens
             notionImages.forEach(img => {
                 img.classList.remove('active', 'next-slide', 'prev-slide');
             });
             notionDots.forEach(dot => dot.classList.remove('active'));
 
-            // Adiciona classe de animação baseada na direção
             if (direction === 'next') {
                 notionImages[index].classList.add('next-slide');
             } else if (direction === 'prev') {
