@@ -1,9 +1,9 @@
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
     const projectsGrid = document.querySelector('.projects-grid');
     const prevBtn = document.getElementById('prevBtn');
     const nextBtn = document.getElementById('nextBtn');
     const projectCards = document.querySelectorAll('.project-card');
-    
+
     let currentPosition = 0;
     const cardWidth = 380;
     const visibleCards = Math.floor(projectsGrid.clientWidth / cardWidth);
@@ -111,7 +111,7 @@ document.addEventListener('DOMContentLoaded', function() {
         btn.addEventListener('click', () => {
             filterBtns.forEach(b => b.classList.remove('active'));
             btn.classList.add('active');
-            
+
             const filter = btn.getAttribute('data-filter');
             projectCards.forEach(card => {
                 if (filter === 'all' || card.getAttribute('data-category') === filter) {
@@ -120,7 +120,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     card.style.display = 'none';
                 }
             });
-            
+
             currentPosition = 0;
             updateCarouselPosition();
         });
@@ -138,4 +138,122 @@ document.addEventListener('DOMContentLoaded', function() {
     if (projectsGrid) {
         updateCarouselPosition();
     }
+
+    // --- MODAL DE DETALHES DO PROJETO ---
+
+    // Dados de exemplo para cada projeto (adicione mais conforme necessário)
+    const projectDetails = {
+        'REST API Service': {
+            image: 'imagens/projects/api1.png',
+            title: 'REST API Service',
+            description: 'Um serviço REST escalável construído com Spring Boot para gerenciamento de usuários e autenticação.',
+            tags: ['Java', 'Spring Boot', 'PostgreSQL'],
+            features: [
+                'API RESTful robusta e segura',
+                'Autenticação JWT',
+                'Documentação Swagger',
+                'Testes automatizados com JUnit',
+                'Deploy em AWS EC2'
+            ],
+            github: '#',
+            visit: '#'
+        },
+        'GraphQL API': {
+            image: 'imagens/projects/api2.png',
+            title: 'GraphQL API',
+            description: 'API moderna GraphQL para e-commerce com atualizações em tempo real e cache.',
+            tags: ['Node.js', 'GraphQL', 'MongoDB'],
+            features: [
+                'Consultas e mutações flexíveis',
+                'Atualizações em tempo real',
+                'Cache otimizado',
+                'Integração com MongoDB',
+                'Testes com Mocha e Chai'
+            ],
+            github: '#',
+            visit: '#'
+        },
+        'CI/CD Pipeline': {
+            image: 'imagens/projects/devops1.png',
+            title: 'CI/CD Pipeline',
+            description: 'Pipeline CI/CD automatizado usando GitHub Actions, Docker e AWS para deploy de microsserviços.',
+            tags: ['GitHub Actions', 'Docker', 'AWS'],
+            features: [
+                'Deploy automatizado',
+                'Integração contínua',
+                'Testes automatizados',
+                'Monitoramento com Grafana',
+                'Infraestrutura como código'
+            ],
+            github: '#',
+            visit: '#'
+        },
+        'Projeto de Teste': {
+            image: 'imagens/projects/test-project.png',
+            title: 'Projeto de Teste',
+            description: 'Um projeto genérico para testar o layout e a funcionalidade do carrossel de projetos.',
+            tags: ['Java', 'Spring', 'MySQL'],
+            features: [
+                'Layout responsivo',
+                'Funcionalidade de carrossel',
+                'Exemplo de integração',
+                'Código limpo',
+                'Fácil customização'
+            ],
+            github: '#',
+            visit: '#'
+        }
+    };
+
+    // Função para abrir o modal e preencher os dados
+    function openProjectModal(projectName) {
+        const data = projectDetails[projectName];
+        if (!data) return;
+        document.getElementById('modalProjectImage').src = data.image;
+        document.getElementById('modalProjectTitle').textContent = data.title;
+        document.getElementById('modalProjectDescription').textContent = data.description;
+        // Tags
+        const tagsDiv = document.getElementById('modalProjectTags');
+        tagsDiv.innerHTML = '';
+        data.tags.forEach(tag => {
+            const span = document.createElement('span');
+            span.textContent = tag;
+            tagsDiv.appendChild(span);
+        });
+        // Features
+        const featuresUl = document.getElementById('modalProjectFeatures');
+        featuresUl.innerHTML = '';
+        data.features.forEach(f => {
+            const li = document.createElement('li');
+            li.textContent = f;
+            featuresUl.appendChild(li);
+        });
+        // Links
+        document.getElementById('modalGithubBtn').href = data.github;
+        document.getElementById('modalVisitBtn').href = data.visit;
+        // Exibir modal
+        document.getElementById('project-modal').classList.add('active');
+    }
+
+    // Fechar modal
+    function closeProjectModal() {
+        document.getElementById('project-modal').classList.remove('active');
+    }
+
+    // Adiciona evento aos botões Details
+    document.querySelectorAll('.btn-details').forEach(btn => {
+        btn.addEventListener('click', function (e) {
+            e.preventDefault();
+            // Busca o nome do projeto pelo título do card
+            const card = btn.closest('.project-card');
+            const projectName = card.querySelector('h3').textContent.trim();
+            openProjectModal(projectName);
+        });
+    });
+    // Botão de fechar
+    document.getElementById('closeModalBtn').addEventListener('click', closeProjectModal);
+    // Fechar ao clicar fora do conteúdo
+    document.getElementById('project-modal').addEventListener('click', function (e) {
+        if (e.target === this) closeProjectModal();
+    });
 }); 
