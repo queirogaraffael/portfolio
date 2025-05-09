@@ -278,6 +278,24 @@ section {
     font-size: 1.1rem;
 }
 
+.projects-main-title {
+    text-align: center;
+    font-size: 2.3rem;
+    margin-bottom: 0.5rem;
+    color: #fff;
+}
+
+.projects-main-title span {
+    color: #00ffcc;
+}
+
+.projects-description {
+    text-align: center;
+    color: #bfc9d1;
+    margin-bottom: 2.5rem;
+    font-size: 1.1rem;
+}
+
 .projects-filter {
     display: flex;
     justify-content: center;
@@ -288,116 +306,124 @@ section {
 
 .filter-btn {
     padding: 8px 20px;
-    border: 1px solid #00ffcc;
+    border: 1.5px solid #00ffcc;
     background: transparent;
-    color: #fff;
-    border-radius: 4px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    font-size: 0.9rem;
-}
-
-.filter-btn:hover,
-.filter-btn.active {
-    background: rgba(0, 255, 204, 0.1);
-}
-
-.projects-carousel {
-    position: relative;
-    padding: 0 40px;
-}
-
-.carousel-btn {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    background: rgba(0, 255, 204, 0.1);
-    border: none;
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
     color: #00ffcc;
+    border-radius: 6px;
     cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
     transition: all 0.3s ease;
-    z-index: 2;
 }
 
-.carousel-btn:hover {
-    background: rgba(0, 255, 204, 0.2);
+.filter-btn.active,
+.filter-btn:hover {
+    background: #00ffcc;
+    color: #101c2b;
 }
 
-.carousel-btn.prev {
-    left: 0;
+section#projects .container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    overflow-x: hidden;
+    box-sizing: border-box;
+    padding-left: 16px;
+    padding-right: 16px;
 }
 
-.carousel-btn.next {
-    right: 0;
+section#projects .projects-grid {
+    width: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    gap: 24px;
 }
 
-.projects-grid {
-    display: flex;
-    gap: 30px;
-    transition: transform 0.3s ease;
-    padding: 20px 0;
-    min-height: 450px;
+section#projects .project-card {
+    box-sizing: border-box;
 }
 
-.project-card {
-    flex: 0 0 350px;
-    background: rgba(30, 41, 59, 0.5);
-    border: 1px solid rgba(0, 255, 204, 0.1);
-    border-radius: 8px;
+@media (max-width: 1200px) {
+    section#projects .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    section#projects .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+section#projects .project-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: unset !important;
+    flex: unset !important;
+    background: #181f2a;
+    border: 1.5px solid rgba(0, 255, 204, 0.10);
+    border-radius: 14px;
     overflow: hidden;
-    transition: all 0.3s ease;
-    transform-origin: center;
+    box-shadow: 0 6px 32px rgba(0, 0, 0, 0.18);
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.3s, transform 0.3s;
 }
 
 .project-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 5px 15px rgba(0, 255, 204, 0.1);
+    box-shadow: 0 10px 40px rgba(0, 255, 204, 0.10);
+    transform: translateY(-4px) scale(1.01);
 }
 
 .project-image {
     position: relative;
-    height: 200px;
+    height: 170px;
     overflow: hidden;
+    background: #222;
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
 }
 
 .project-image img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
 }
 
 .project-category {
     position: absolute;
-    top: 10px;
-    right: 10px;
-    background: rgba(0, 255, 204, 0.9);
-    color: #000;
-    padding: 4px 12px;
-    border-radius: 15px;
-    font-size: 0.8rem;
-    font-weight: 500;
+    top: 14px;
+    right: 14px;
+    background: #00ffcc;
+    color: #181f2a;
+    padding: 4px 16px;
+    border-radius: 16px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    box-shadow: 0 2px 8px rgba(0, 255, 204, 0.10);
+    letter-spacing: 0.5px;
 }
 
 .project-content {
-    padding: 20px;
+    padding: 22px 20px 18px 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
 }
 
 .project-content h3 {
-    font-size: 1.2rem;
-    margin-bottom: 10px;
+    font-size: 1.25rem;
+    margin-bottom: 8px;
     color: #fff;
+    font-weight: 700;
 }
 
 .project-content p {
-    color: #888;
-    font-size: 0.9rem;
-    margin-bottom: 15px;
+    color: #bfc9d1;
+    font-size: 1rem;
+    margin-bottom: 13px;
     line-height: 1.5;
 }
 
@@ -405,57 +431,72 @@ section {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 .project-tags span {
-    background: rgba(0, 255, 204, 0.1);
+    background: rgba(0, 255, 204, 0.13);
     color: #00ffcc;
-    padding: 4px 12px;
-    border-radius: 15px;
-    font-size: 0.8rem;
+    padding: 4px 13px;
+    border-radius: 14px;
+    font-size: 0.93rem;
+    font-weight: 600;
 }
 
 .project-links {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    margin-top: auto;
 }
 
 .btn-details {
-    padding: 8px 16px;
-    background: transparent;
-    border: 1px solid #00ffcc;
+    padding: 7px 20px;
+    background: #101c2b;
+    border: 2px solid #00ffcc;
     color: #00ffcc;
-    border-radius: 4px;
-    font-size: 0.9rem;
+    border-radius: 7px;
+    font-size: 1rem;
     text-decoration: none;
+    font-weight: 600;
     transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    box-shadow: none;
+}
+
+.btn-details i {
+    font-size: 1.1em;
+    margin-right: 4px;
 }
 
 .btn-details:hover {
-    background: rgba(0, 255, 204, 0.1);
+    background: #00ffcc;
+    color: #101c2b;
 }
 
 .project-actions {
     display: flex;
-    gap: 10px;
+    gap: 8px;
 }
 
 .project-actions a {
-    width: 32px;
-    height: 32px;
+    width: 28px;
+    height: 28px;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: rgba(0, 255, 204, 0.1);
-    border-radius: 4px;
-    color: #00ffcc;
-    transition: all 0.3s ease;
+    background: #232b38;
+    border-radius: 7px;
+    color: #bfc9d1;
+    font-size: 1.1rem;
+    transition: all 0.3s;
 }
 
 .project-actions a:hover {
-    background: rgba(0, 255, 204, 0.2);
+    background: #00ffcc;
+    color: #101c2b;
 }
 
 /* Responsividade */
