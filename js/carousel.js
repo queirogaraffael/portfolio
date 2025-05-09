@@ -144,7 +144,7 @@ document.addEventListener('DOMContentLoaded', function () {
     // Dados de exemplo para cada projeto (adicione mais conforme necessário)
     const projectDetails = {
         'REST API Service': {
-            image: 'imagens/projects/api1.png',
+            image: 'https://placehold.co/600x220?text=REST+API+Service',
             title: 'REST API Service',
             description: 'Um serviço REST escalável construído com Spring Boot para gerenciamento de usuários e autenticação.',
             tags: ['Java', 'Spring Boot', 'PostgreSQL'],
@@ -159,7 +159,7 @@ document.addEventListener('DOMContentLoaded', function () {
             visit: '#'
         },
         'GraphQL API': {
-            image: 'imagens/projects/api2.png',
+            image: 'https://placehold.co/600x220?text=GraphQL+API',
             title: 'GraphQL API',
             description: 'API moderna GraphQL para e-commerce com atualizações em tempo real e cache.',
             tags: ['Node.js', 'GraphQL', 'MongoDB'],
@@ -174,7 +174,7 @@ document.addEventListener('DOMContentLoaded', function () {
             visit: '#'
         },
         'CI/CD Pipeline': {
-            image: 'imagens/projects/devops1.png',
+            image: 'https://placehold.co/600x220?text=CI%2FCD+Pipeline',
             title: 'CI/CD Pipeline',
             description: 'Pipeline CI/CD automatizado usando GitHub Actions, Docker e AWS para deploy de microsserviços.',
             tags: ['GitHub Actions', 'Docker', 'AWS'],
@@ -189,7 +189,7 @@ document.addEventListener('DOMContentLoaded', function () {
             visit: '#'
         },
         'Projeto de Teste': {
-            image: 'imagens/projects/test-project.png',
+            image: 'https://placehold.co/600x220?text=Projeto+de+Teste',
             title: 'Projeto de Teste',
             description: 'Um projeto genérico para testar o layout e a funcionalidade do carrossel de projetos.',
             tags: ['Java', 'Spring', 'MySQL'],
