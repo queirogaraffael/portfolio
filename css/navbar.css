@@ -13,6 +13,13 @@
     transition: all 0.3s ease;
 }
 
+.logo {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    margin-left: 120px;
+}
+
 /* Estilo do logo */
 .logo h1 {
     color: #fff;
