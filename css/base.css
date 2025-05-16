@@ -29,11 +29,14 @@ html {
     display: flex;
     align-items: center;
     padding: 0 20px;
+    position: relative;
+    z-index: 1;
 }
 
 #home .container {
     max-width: 1200px;
     margin: 0 auto;
+    width: 100%;
 }
 
 .role-tag {
@@ -43,6 +46,7 @@ html {
     border-radius: 50px;
     font-size: 1rem;
     margin-bottom: 2rem;
+    color: #00ffff;
 }
 
 .name-title {
@@ -50,23 +54,27 @@ html {
     font-weight: 700;
     margin-bottom: 1rem;
     line-height: 1.1;
+    color: #fff;
 }
 
 .tagline {
     font-size: 1.5rem;
     margin-bottom: 1rem;
     max-width: 600px;
+    color: #bfc9d1;
 }
 
 .certification {
     font-size: 1.2rem;
     margin-bottom: 2rem;
+    color: #bfc9d1;
 }
 
 .home-buttons {
     display: flex;
     gap: 1rem;
     margin-top: 2rem;
+    flex-wrap: wrap;
 }
 
 .btn {
@@ -76,7 +84,14 @@ html {
     font-weight: 500;
     text-decoration: none;
     transition: all 0.3s ease;
-    border: 1px solid currentColor;
+    border: 1px solid #00ffff;
+    color: #00ffff;
+    background-color: transparent;
+}
+
+.btn:hover {
+    background-color: rgba(0, 255, 255, 0.1);
+    transform: translateY(-2px);
 }
 
 .primary-btn {
@@ -91,7 +106,8 @@ html {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 2rem;
-    width: 133.33%;  /* Para acomodar 4 projetos em um espaço de 3 */
+    width: 133.33%;
+    /* Para acomodar 4 projetos em um espaço de 3 */
     overflow: hidden;
     position: relative;
     transition: transform 0.3s ease-in-out;

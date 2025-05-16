@@ -17,13 +17,16 @@
 </head>
 
 <body>
-    <!-- Container para as partículas -->
     <div id="particles-js"></div>
 
-    <!-- Barra de navegação -->
     <header class="navbar">
         <div class="logo">
             <h1>Raffael Queiroga</h1>
+        </div>
+        <div class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
         </div>
         <nav>
             <ul>
@@ -63,6 +66,7 @@
             </div>
         </div>
     </section>
+
     <section id="about">
         <div class="container">
             <h2 class="title">About Me</h2>
@@ -231,7 +235,7 @@
                             <span>PostgreSQL</span>
                         </div>
                         <div class="project-links">
-                            <a href="#" class="btn-details"><i class="fas fa-eye"></i> Details</a>
+                            <button class="btn-details"><i class="fas fa-eye"></i> Details</button>
                             <div class="project-actions">
                                 <a href="#" class="btn-github" title="GitHub"><i class="fab fa-github"></i></a>
                             </div>
@@ -253,7 +257,7 @@
                             <span>MongoDB</span>
                         </div>
                         <div class="project-links">
-                            <a href="#" class="btn-details"><i class="fas fa-eye"></i> Details</a>
+                            <button class="btn-details"><i class="fas fa-eye"></i> Details</button>
                             <div class="project-actions">
                                 <a href="#" class="btn-github" title="GitHub"><i class="fab fa-github"></i></a>
                             </div>
@@ -276,7 +280,7 @@
                             <span>AWS</span>
                         </div>
                         <div class="project-links">
-                            <a href="#" class="btn-details"><i class="fas fa-eye"></i> Details</a>
+                            <button class="btn-details"><i class="fas fa-eye"></i> Details</button>
                             <div class="project-actions">
                                 <a href="#" class="btn-github" title="GitHub"><i class="fab fa-github"></i></a>
                             </div>
@@ -298,7 +302,7 @@
                             <span>MySQL</span>
                         </div>
                         <div class="project-links">
-                            <a href="#" class="btn-details"><i class="fas fa-eye"></i> Details</a>
+                            <button class="btn-details"><i class="fas fa-eye"></i> Details</button>
                             <div class="project-actions">
                                 <a href="#" class="btn-github" title="GitHub"><i class="fab fa-github"></i></a>
                             </div>
@@ -467,6 +471,47 @@
     <script src="js/navbar.js"></script>
     <script src="js/typing-effect.js"></script>
     <script src="js/carousel.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            document.querySelectorAll('.btn-details').forEach(btn => {
+                btn.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    alert('Clicou em Details!');
+                });
+            });
+        });
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const nav = document.querySelector('nav');
+            const navLinks = document.querySelectorAll('nav ul li a');
+
+            // Toggle menu
+            menuToggle.addEventListener('click', function () {
+                menuToggle.classList.toggle('active');
+                nav.classList.toggle('active');
+            });
+
+            // Fechar menu ao clicar em um link
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    menuToggle.classList.remove('active');
+                    nav.classList.remove('active');
+                });
+            });
+
+            // Fechar menu ao clicar fora
+            document.addEventListener('click', function (event) {
+                const isClickInsideNav = nav.contains(event.target);
+                const isClickOnToggle = menuToggle.contains(event.target);
+
+                if (!isClickInsideNav && !isClickOnToggle && nav.classList.contains('active')) {
+                    menuToggle.classList.remove('active');
+                    nav.classList.remove('active');
+                }
+            });
+        });
+    </script>
 </body>
 
 </html>

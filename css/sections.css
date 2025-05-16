@@ -134,19 +134,71 @@ section {
 
 .about-text p {
     margin-bottom: 1.5rem;
+    color: #bfc9d1;
 }
 
 /* Responsividade */
 @media (max-width: 768px) {
+    #about {
+        padding: 60px 20px;
+    }
+
     .about-content {
         flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 2rem;
     }
 
     .about-image-container {
         flex: 0 0 auto;
         width: 100%;
-        max-width: 300px;
+        max-width: 280px;
         margin: 0 auto;
+    }
+
+    .about-text {
+        font-size: 1rem;
+    }
+
+    .about-text p {
+        text-align: justify;
+        margin-bottom: 1.2rem;
+    }
+
+    .social-links {
+        justify-content: center;
+        margin-top: 1.5rem;
+    }
+
+    .social-icon {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    #about {
+        padding: 40px 15px;
+    }
+
+    .about-image-container {
+        max-width: 240px;
+    }
+
+    .about-text {
+        font-size: 0.95rem;
+    }
+
+    .about-text p {
+        margin-bottom: 1rem;
+    }
+
+    .social-links {
+        gap: 0.8rem;
+    }
+
+    .social-icon {
+        font-size: 1.2rem;
     }
 }
 
@@ -251,11 +303,7 @@ section {
     color: #00ffcc;
 }
 
-
-
 /* Estilos para seção de Sobre */
-
-
 
 /* Estilos da seção de projetos */
 #projects {
@@ -672,18 +720,75 @@ section#projects .project-card {
 
 /* Responsividade para telas menores */
 @media (max-width: 768px) {
-    .notion-content {
-        flex-direction: column;
+    #notion {
+        padding: 60px 20px;
     }
 
-    .notion-image-container,
+    .notion-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 2rem;
+    }
+
+    .notion-image-container {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 280px;
+        margin: 0 auto;
+    }
+
     .notion-text {
-        max-width: 100%;
-        flex: 1 1 100%;
+        font-size: 1rem;
+    }
+
+    .notion-text p {
+        text-align: justify;
+        margin-bottom: 1.2rem;
+    }
+
+    .notion-features {
+        text-align: left;
+        padding-left: 1rem;
+    }
+
+    .notion-features li {
+        font-size: 1rem;
+        margin-bottom: 0.4rem;
     }
 
     .notion-btn {
         align-self: center;
+        width: 100%;
+        max-width: 250px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    #notion {
+        padding: 40px 15px;
+    }
+
+    .notion-image-container {
+        max-width: 240px;
+    }
+
+    .notion-text {
+        font-size: 0.95rem;
+    }
+
+    .notion-text p {
+        margin-bottom: 1rem;
+    }
+
+    .notion-features li {
+        font-size: 0.95rem;
+    }
+
+    .notion-btn {
+        font-size: 0.9rem;
+        padding: 0.6rem 1.2rem;
     }
 }
 
@@ -829,12 +934,13 @@ section#projects .project-card {
 
 .social-icon {
     font-size: 1.5rem;
-    color: var(--text-color);
-    transition: color 0.3s ease;
+    color: #bfc9d1;
+    transition: all 0.3s ease;
 }
 
 .social-icon:hover {
-    color: var(--primary-color);
+    color: #00ffff;
+    transform: translateY(-3px);
 }
 
 /* Cores específicas para cada ícone no hover */

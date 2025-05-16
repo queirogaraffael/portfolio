@@ -1,4 +1,4 @@
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
     const text = "Focusing on scalable architectures, CI/CD, and cloud technologies.";
     const typingText = document.getElementById('typing-text');
     let index = 0;

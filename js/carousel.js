@@ -146,32 +146,34 @@ document.addEventListener('DOMContentLoaded', function () {
         'REST API Service': {
             image: 'https://placehold.co/600x220?text=REST+API+Service',
             title: 'REST API Service',
-            description: 'Um serviço REST escalável construído com Spring Boot para gerenciamento de usuários e autenticação.',
+            description: 'API REST robusta para gerenciamento de usuários e autenticação, construída com Spring Boot e PostgreSQL.',
             tags: ['Java', 'Spring Boot', 'PostgreSQL'],
             features: [
-                'API RESTful robusta e segura',
-                'Autenticação JWT',
-                'Documentação Swagger',
-                'Testes automatizados com JUnit',
-                'Deploy em AWS EC2'
+                'Cadastro e autenticação de usuários',
+                'Segurança baseada em JWT',
+                'Controle de acesso por papéis',
+                'Documentação automática com Swagger',
+                'Deploy com Docker',
+                'Testes automatizados com JUnit'
             ],
-            github: '#',
-            visit: '#'
+            github: 'https://github.com/fakeuser/rest-api-service',
+            visit: 'https://rest-api-service-demo.com'
         },
         'GraphQL API': {
             image: 'https://placehold.co/600x220?text=GraphQL+API',
             title: 'GraphQL API',
-            description: 'API moderna GraphQL para e-commerce com atualizações em tempo real e cache.',
+            description: 'API GraphQL moderna para e-commerce, com suporte a atualizações em tempo real e consultas avançadas.',
             tags: ['Node.js', 'GraphQL', 'MongoDB'],
             features: [
                 'Consultas e mutações flexíveis',
-                'Atualizações em tempo real',
-                'Cache otimizado',
+                'Atualizações em tempo real com subscriptions',
+                'Gestão de produtos e pedidos',
                 'Integração com MongoDB',
-                'Testes com Mocha e Chai'
+                'Testes com Mocha e Chai',
+                'Playground para testes de queries'
             ],
-            github: '#',
-            visit: '#'
+            github: 'https://github.com/fakeuser/graphql-api',
+            visit: 'https://graphql-api-demo.com'
         },
         'CI/CD Pipeline': {
             image: 'https://placehold.co/600x220?text=CI%2FCD+Pipeline',
@@ -179,36 +181,50 @@ document.addEventListener('DOMContentLoaded', function () {
             description: 'Pipeline CI/CD automatizado usando GitHub Actions, Docker e AWS para deploy de microsserviços.',
             tags: ['GitHub Actions', 'Docker', 'AWS'],
             features: [
-                'Deploy automatizado',
-                'Integração contínua',
-                'Testes automatizados',
-                'Monitoramento com Grafana',
-                'Infraestrutura como código'
+                'Build e testes automatizados',
+                'Criação e push de imagens Docker',
+                'Deploy automático em AWS EC2',
+                'Notificações no Slack',
+                'Infraestrutura como código com Terraform',
+                'Monitoramento com Grafana'
             ],
-            github: '#',
-            visit: '#'
+            github: 'https://github.com/fakeuser/cicd-pipeline',
+            visit: 'https://cicd-pipeline-demo.com'
         },
         'Projeto de Teste': {
             image: 'https://placehold.co/600x220?text=Projeto+de+Teste',
             title: 'Projeto de Teste',
-            description: 'Um projeto genérico para testar o layout e a funcionalidade do carrossel de projetos.',
+            description: 'Projeto genérico para testar layout e funcionalidades da seção de projetos.',
             tags: ['Java', 'Spring', 'MySQL'],
             features: [
                 'Layout responsivo',
-                'Funcionalidade de carrossel',
-                'Exemplo de integração',
-                'Código limpo',
-                'Fácil customização'
+                'Exemplo de carrossel de projetos',
+                'Código limpo e organizado',
+                'Fácil customização',
+                'Integração de exemplo com MySQL',
+                'Endpoints de demonstração para testes'
             ],
-            github: '#',
-            visit: '#'
+            github: 'https://github.com/fakeuser/projeto-teste',
+            visit: 'https://projeto-teste-demo.com'
         }
     };
 
     // Função para abrir o modal e preencher os dados
     function openProjectModal(projectName) {
-        const data = projectDetails[projectName];
-        if (!data) return;
+        // Normaliza o nome para evitar problemas de maiúsculas/minúsculas e espaços
+        const normalize = str => str.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().replace(/\s+/g, ' ').trim();
+        const normalizedName = normalize(projectName);
+        let data = null;
+        for (const key in projectDetails) {
+            if (normalize(key) === normalizedName) {
+                data = projectDetails[key];
+                break;
+            }
+        }
+        if (!data) {
+            alert('Projeto não encontrado: ' + projectName);
+            return;
+        }
         document.getElementById('modalProjectImage').src = data.image;
         document.getElementById('modalProjectTitle').textContent = data.title;
         document.getElementById('modalProjectDescription').textContent = data.description;
