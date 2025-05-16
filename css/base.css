@@ -167,3 +167,13 @@ html {
     opacity: 0.5;
     cursor: not-allowed;
 }
+
+@media (max-width: 768px) {
+    #typing-text {
+        white-space: normal !important;
+        word-break: break-word;
+        overflow-wrap: break-word;
+        border-right: none;
+        text-align: center;
+    }
+}
