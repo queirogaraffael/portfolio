@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meu Portfólio</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <link rel="stylesheet" href="css/global/reset.css">
     <link rel="stylesheet" href="css/global/base.css">
-    
+
     <link rel="stylesheet" href="css/layout/navbar.css">
     <link rel="stylesheet" href="css/layout/footer.css">
 
@@ -60,7 +60,7 @@
             </h1>
 
             <p id="typing-text" class="tagline">
-                </p>
+            </p>
 
             <p class="certification">
                 <i class="fab fa-aws"></i> 1x AWS Certified
@@ -467,51 +467,12 @@
             </div>
         </div>
     </div>
-
     <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
     <script src="js/particles-config.js"></script>
     <script src="js/navbar.js"></script>
     <script src="js/typing-effect.js"></script>
     <script src="js/carousel.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            document.querySelectorAll('.btn-details').forEach(btn => {
-                btn.addEventListener('click', function (e) {
-                    e.preventDefault();
-                    alert('Clicou em Details!');
-                });
-            });
 
-            const menuToggle = document.querySelector('.menu-toggle');
-            const nav = document.querySelector('nav');
-            const navLinks = document.querySelectorAll('nav ul li a');
-
-            // Toggle menu
-            menuToggle.addEventListener('click', function () {
-                menuToggle.classList.toggle('active');
-                nav.classList.toggle('active');
-            });
-
-            // Fechar menu ao clicar em um link
-            navLinks.forEach(link => {
-                link.addEventListener('click', () => {
-                    menuToggle.classList.remove('active');
-                    nav.classList.remove('active');
-                });
-            });
-
-            // Fechar menu ao clicar fora
-            document.addEventListener('click', function (event) {
-                const isClickInsideNav = nav.contains(event.target);
-                const isClickOnToggle = menuToggle.contains(event.target);
-
-                if (!isClickInsideNav && !isClickOnToggle && nav.classList.contains('active')) {
-                    menuToggle.classList.remove('active');
-                    nav.classList.remove('active');
-                }
-            });
-        });
-    </script>
 </body>
 
 </html>
