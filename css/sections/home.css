@@ -1,0 +1,237 @@
+/* Home Section Styles */
+#home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1;
+}
+
+#home .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.role-tag {
+    display: inline-block;
+    padding: 8px 24px;
+    border: 1px solid currentColor;
+    border-radius: 50px;
+    font-size: 1rem;
+    margin-bottom: 2rem;
+    color: #00ffff;
+}
+
+.name-title {
+    font-size: 4.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    line-height: 1.1;
+    color: #fff;
+}
+
+.tagline {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    max-width: 600px;
+    color: #bfc9d1;
+}
+
+.certification {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #bfc9d1;
+}
+
+.home-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: 1px solid #00ffff;
+    color: #00ffff;
+    background-color: transparent;
+}
+
+.btn:hover {
+    background-color: rgba(0, 255, 255, 0.1);
+    transform: translateY(-2px);
+}
+
+.primary-btn {
+    background-color: transparent;
+}
+
+.secondary-btn {
+    background-color: transparent;
+}
+
+/* Estilos específicos para a seção home do sections.css */
+#home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 0;
+}
+
+#home .container {
+    max-width: 800px;
+    margin-left: 120px;
+}
+
+#home .title {
+    font-size: 4em;
+    text-align: left;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+#home p {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+}
+
+#home .home-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+#home .btn {
+    padding: 12px 24px;
+    border: 1px solid #00ffff;
+    border-radius: 4px;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: #00ffff;
+}
+
+#home .btn:hover {
+    background: rgba(0, 255, 255, 0.1);
+}
+
+#home .role {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid #00ff00;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    font-size: 1em;
+}
+
+#home .description {
+    font-size: 1.5em;
+    margin: 20px 0 40px 0;
+    line-height: 1.4;
+}
+
+#home .notion-link {
+    margin-top: 20px;
+    display: inline-block;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+#home #typing-text {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    border-right: 2px solid #00ffff;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: cursor-blink 0.8s infinite;
+}
+
+@keyframes cursor-blink {
+    0%,
+    100% {
+        border-color: transparent;
+    }
+
+    50% {
+        border-color: #00ffff;
+    }
+}
+
+/* Responsividade da seção home */
+@media (max-width: 768px) {
+    #home .container {
+        margin-left: 20px;
+        margin-right: 20px;
+        text-align: center;
+    }
+
+    #home .name-title {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+        text-align: center;
+    }
+
+    #home .role-tag {
+        font-size: 0.9rem;
+        padding: 6px 16px;
+        margin-bottom: 1.5rem;
+    }
+
+    #home .tagline {
+        font-size: 1.2rem;
+        margin-bottom: 1rem;
+        text-align: center;
+    }
+
+    #home .certification {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    #home .home-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    #home .btn {
+        width: 100%;
+        max-width: 250px;
+        text-align: center;
+    }
+
+    #home #typing-text {
+        white-space: normal !important;
+        word-break: break-word;
+        overflow-wrap: break-word;
+        border-right: none;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    #home .name-title {
+        font-size: 2rem;
+    }
+
+    #home .role-tag {
+        font-size: 0.8rem;
+        padding: 5px 12px;
+    }
+
+    #home .tagline {
+        font-size: 1rem;
+    }
+
+    #home .certification {
+        font-size: 0.9rem;
+    }
+}

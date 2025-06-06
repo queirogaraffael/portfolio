@@ -6,14 +6,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meu Portfólio</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/navbar.css">
-    <link rel="stylesheet" href="css/sections.css">
-    <link rel="stylesheet" href="css/cards.css">
-    <link rel="stylesheet" href="css/footer.css">
-    <link rel="stylesheet" href="css/responsive.css">
-    <link rel="stylesheet" href="css/background.css">
+    
+    <link rel="stylesheet" href="css/global/reset.css">
+    <link rel="stylesheet" href="css/global/base.css">
+    
+    <link rel="stylesheet" href="css/layout/navbar.css">
+    <link rel="stylesheet" href="css/layout/footer.css">
+
+    <link rel="stylesheet" href="css/sections/home.css">
+    <link rel="stylesheet" href="css/sections/about.css">
+    <link rel="stylesheet" href="css/sections/skills.css">
+    <link rel="stylesheet" href="css/sections/projects.css">
+    <link rel="stylesheet" href="css/sections/notion.css">
+    <link rel="stylesheet" href="css/sections/experience.css">
+
+    <link rel="stylesheet" href="css/utilities/cards.css">
+    <link rel="stylesheet" href="css/utilities/background.css">
+
 </head>
 
 <body>
@@ -51,8 +60,7 @@
             </h1>
 
             <p id="typing-text" class="tagline">
-                <!-- O texto será inserido via JavaScript -->
-            </p>
+                </p>
 
             <p class="certification">
                 <i class="fab fa-aws"></i> 1x AWS Certified
@@ -62,7 +70,7 @@
                 <a href="https://www.linkedin.com/in/raffaelqueiroga" class="btn primary-btn"
                     target="_blank">LinkedIn</a>
                 <a href="#projects" class="btn primary-btn">View Projects</a>
-                <a href="https://bio.site/raffaelqueiroga" class="btn primary-btn" target="_blank">Link Hub</a>
+                <a href="https://linktr.ee/raffaelqueiroga" class="btn primary-btn" target="_blank">Linktree</a>
             </div>
         </div>
     </section>
@@ -71,12 +79,10 @@
         <div class="container">
             <h2 class="title">About Me</h2>
             <div class="about-content">
-                <!-- Imagem (esquerda) -->
                 <div class="about-image-container">
                     <img src="imagens/eu.jpg" alt="Raffael Queiroga" class="profile-image">
                 </div>
 
-                <!-- Texto (direita) -->
                 <div class="about-text">
                     <p>
                         Hello! My name is <strong>Raffael Queiroga</strong>, and I am a backend developer with a focus
@@ -209,8 +215,10 @@
 
     <section id="projects">
         <div class="container">
-            <h2 class="projects-main-title"><span>All my</span> Projects</h2>
-            <p class="projects-description">Explore meu portfólio de backend, DevOps, APIs e aplicações web.</p>
+            <h2 class="projects-main-title">Projects</h2>
+            <p class="projects-description">Explore my portfolio of backend development, DevOps, APIs, and web
+                applications.
+            </p>
 
             <div class="projects-filter">
                 <button class="filter-btn active" data-filter="all">All Projects</button>
@@ -219,7 +227,6 @@
             </div>
 
             <div class="projects-grid">
-                <!-- Projeto 1 -->
                 <div class="project-card" data-category="api">
                     <div class="project-image">
                         <img src="https://placehold.co/600x220?text=REST+API+Service" alt="REST API Service">
@@ -242,7 +249,6 @@
                         </div>
                     </div>
                 </div>
-                <!-- Projeto 2 -->
                 <div class="project-card" data-category="api">
                     <div class="project-image">
                         <img src="https://placehold.co/600x220?text=GraphQL+API" alt="GraphQL API">
@@ -264,7 +270,6 @@
                         </div>
                     </div>
                 </div>
-                <!-- Projeto 3 -->
                 <div class="project-card" data-category="devops">
                     <div class="project-image">
                         <img src="https://placehold.co/600x220?text=CI%2FCD+Pipeline" alt="CI/CD Pipeline">
@@ -287,7 +292,6 @@
                         </div>
                     </div>
                 </div>
-                <!-- Projeto 4 -->
                 <div class="project-card" data-category="api">
                     <div class="project-image">
                         <img src="https://placehold.co/600x220?text=Projeto+de+Teste" alt="Projeto de Teste">
@@ -317,7 +321,6 @@
         <div class="container notion-container">
             <h2 class="title">Notion</h2>
             <div class="notion-content">
-                <!-- Imagem (esquerda) -->
                 <div class="notion-image-container">
                     <div class="notion-carousel">
                         <div class="notion-carousel-images">
@@ -339,7 +342,6 @@
                     </div>
                 </div>
 
-                <!-- Texto (direita) -->
                 <div class="notion-text">
                     <p>
                         In my Notion workspace, I centralize and organize all my study notes, making access to any
@@ -434,7 +436,7 @@
             <a href="https://github.com/queirogaraffael" target="_blank" aria-label="GitHub">
                 <i class="fab fa-github"></i>
             </a>
-            <a href="mailto:raffaelqueirogaa@gmail.com" aria-label="Email">
+            <a href="mailto:raffaelquegaa@gmail.com" aria-label="Email">
                 <i class="fas fa-envelope"></i>
             </a>
 
@@ -479,9 +481,7 @@
                     alert('Clicou em Details!');
                 });
             });
-        });
 
-        document.addEventListener('DOMContentLoaded', function () {
             const menuToggle = document.querySelector('.menu-toggle');
             const nav = document.querySelector('nav');
             const navLinks = document.querySelectorAll('nav ul li a');
