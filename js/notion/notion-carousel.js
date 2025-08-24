@@ -1,4 +1,4 @@
-document.addEventListener('DOMContentLoaded', function () {
+
     const notionCarousel = document.querySelector('.notion-carousel');
     if (notionCarousel) {
         const notionImages = notionCarousel.querySelectorAll('.notion-image');
@@ -76,4 +76,3 @@ document.addEventListener('DOMContentLoaded', function () {
         // Inicialização
         showNotionImage(0);
     }
-});

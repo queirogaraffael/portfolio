@@ -1,9 +1,10 @@
 document.addEventListener('DOMContentLoaded', function () {
     const navbar = document.querySelector('.navbar');
-    const menuToggle = document.querySelector('.menu-toggle');
-    const nav = document.querySelector('nav');
-    const overlay = document.querySelector('.navbar-overlay');
-    const navLinks = document.querySelectorAll('nav ul li a');
+
+    if (!navbar) {
+        console.error("Elemento com a classe '.navbar' não encontrado.");
+        return;
+    }
 
     function updateNavbar() {
         if (window.scrollY > 50) {
@@ -17,23 +18,4 @@ document.addEventListener('DOMContentLoaded', function () {
 
     updateNavbar();
     window.addEventListener('scroll', updateNavbar);
-
-    if (menuToggle && nav && overlay) {
-        menuToggle.addEventListener('click', function () {
-            nav.classList.toggle('active');
-            overlay.classList.toggle('active', nav.classList.contains('active'));
-        });
-
-        overlay.addEventListener('click', function () {
-            nav.classList.remove('active');
-            overlay.classList.remove('active');
-        });
-
-        navLinks.forEach(link => {
-            link.addEventListener('click', function () {
-                nav.classList.remove('active');
-                overlay.classList.remove('active');
-            });
-        });
-    }
 });
