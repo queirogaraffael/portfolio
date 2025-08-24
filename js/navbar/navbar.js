@@ -16,28 +16,24 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     updateNavbar();
-
     window.addEventListener('scroll', updateNavbar);
 
-    menuToggle.addEventListener('click', function () {
-        nav.classList.toggle('active');
-        if (nav.classList.contains('active')) {
-            overlay.classList.add('active');
-        } else {
-            overlay.classList.remove('active');
-        }
-    });
+    if (menuToggle && nav && overlay) {
+        menuToggle.addEventListener('click', function () {
+            nav.classList.toggle('active');
+            overlay.classList.toggle('active', nav.classList.contains('active'));
+        });
 
-    overlay.addEventListener('click', function () {
-        nav.classList.remove('active');
-        overlay.classList.remove('active');
-    });
-
-    // Fechar menu ao clicar em qualquer link do menu
-    navLinks.forEach(link => {
-        link.addEventListener('click', function () {
+        overlay.addEventListener('click', function () {
             nav.classList.remove('active');
             overlay.classList.remove('active');
         });
-    });
-}); 
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', function () {
+                nav.classList.remove('active');
+                overlay.classList.remove('active');
+            });
+        });
+    }
+});

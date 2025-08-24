@@ -1,16 +1,5 @@
-const themeToggle = document.getElementById('themeToggle');
-themeToggle.addEventListener('click', () => {
-    document.body.classList.toggle('dark-mode');
-});
 
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        document.querySelector(this.getAttribute('href'))
-            .scrollIntoView({ behavior: 'smooth' });
-    });
-});
-
+// Categorias dos projetos
 function toggleCategory(categoryId) {
     const categories = document.querySelectorAll('.stack-category');
     categories.forEach(cat => cat.classList.remove('active'));
@@ -38,6 +27,8 @@ function showAllCategories() {
         cat.style.display = 'block';
     });
 }
+
+// Navegação e Filtros de Projetos
 
 document.addEventListener('DOMContentLoaded', function() {
     const projectsGrid = document.querySelector('.projects-grid');
@@ -110,89 +101,4 @@ document.addEventListener('DOMContentLoaded', function() {
     projectsGrid.addEventListener('scroll', checkScrollButtons);
     window.addEventListener('resize', checkScrollButtons);
     checkScrollButtons();
-});
-
-window.addEventListener('load', function() {
-    if(window.particlesJS) {
-        particlesJS('particles-js', {
-            "particles": {
-                "number": {
-                    "value": 50,
-                    "density": {
-                        "enable": true,
-                        "value_area": 1500
-                    }
-                },
-                "color": {
-                    "value": "#00ffcc"
-                },
-                "shape": {
-                    "type": "circle"
-                },
-                "opacity": {
-                    "value": 0.3,
-                    "random": true,
-                    "anim": {
-                        "enable": true,
-                        "speed": 0.5,
-                        "opacity_min": 0.1,
-                        "sync": false
-                    }
-                },
-                "size": {
-                    "value": 3,
-                    "random": true,
-                    "anim": {
-                        "enable": true,
-                        "speed": 1,
-                        "size_min": 1,
-                        "sync": false
-                    }
-                },
-                "line_linked": {
-                    "enable": true,
-                    "distance": 150,
-                    "color": "#00ffcc",
-                    "opacity": 0.2,
-                    "width": 1
-                },
-                "move": {
-                    "enable": true,
-                    "speed": 0.5,
-                    "direction": "none",
-                    "random": true,
-                    "straight": false,
-                    "out_mode": "out",
-                    "bounce": false,
-                    "attract": {
-                        "enable": true,
-                        "rotateX": 600,
-                        "rotateY": 1200
-                    }
-                }
-            },
-            "interactivity": {
-                "detect_on": "canvas",
-                "events": {
-                    "onhover": {
-                        "enable": true,
-                        "mode": "grab"
-                    },
-                    "onclick": {
-                        "enable": false
-                    },
-                    "resize": true
-                },
-                "modes": {
-                    "grab": {
-                        "distance": 140,
-                        "line_linked": {
-                            "opacity": 0.3
-                        }
-                    }
-                }
-            },
-            "retina_detect": true
-        });
-    }
 });
