@@ -14,7 +14,6 @@ body {
     transition: background-color 0.3s, color 0.3s;
 }
 
-/* Reset básico e configurações iniciais */
 * {
     margin: 0;
     padding: 0;
