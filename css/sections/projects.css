@@ -67,17 +67,17 @@ section#projects .container {
     max-width: 1200px;
     width: 100%;
     margin: 0 auto;
-    overflow-x: hidden;
     box-sizing: border-box;
     padding-left: 16px;
     padding-right: 16px;
 }
 
 section#projects .projects-grid {
-    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
     box-sizing: border-box;
     overflow-x: hidden;
-    gap: 24px;
 }
 
 section#projects .project-card {

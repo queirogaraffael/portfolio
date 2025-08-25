@@ -3,15 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Meu Portfólio</title>
+    <title>Raffael Queiroga</title>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
 
-    <link rel="stylesheet" href="css/global/reset.css" />
-    <link rel="stylesheet" href="css/global/base.css" />
+    <link rel="icon" href="assets/favicon.png" type="image/png" />
 
+    <meta
+      name="description"
+      content="Portfólio de Raffael Queiroga - Desenvolvedor Backend especializado em Java, Spring e práticas DevOps. Experiência com APIs, Docker, CI/CD e AWS."
+    />
+
+    <link rel="stylesheet" href="css/base.css" />
     <link rel="stylesheet" href="css/layout/navbar.css" />
     <link rel="stylesheet" href="css/layout/footer.css" />
 
@@ -29,26 +34,29 @@
   <body>
     <div id="particles-js"></div>
 
-    <header class="navbar">
-      <div class="logo">
-        <h1>Raffael Queiroga</h1>
-      </div>
-      <div class="menu-toggle">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-      <nav>
-        <ul>
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#notion">Notion</a></li>
-          <li><a href="#experience">Experiences</a></li>
-        </ul>
-      </nav>
-    </header>
+<header class="navbar">
+  <div class="logo">
+    <h1>Raffael Queiroga</h1>
+  </div>
+
+  <div class="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <nav>
+    <div class="navbar-overlay"></div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#notion">Notion</a></li>
+      <li><a href="#experience">Experiences</a></li>
+    </ul>
+  </nav>
+</header>
 
     <main>
       <section id="home">
@@ -89,7 +97,7 @@
           <div class="about-content">
             <div class="about-image-container">
               <img
-                src="imagens/eu.jpg"
+                src="assets/eu.jpg"
                 alt="Raffael Queiroga"
                 class="profile-image"
               />
@@ -301,17 +309,17 @@
               <div class="notion-carousel">
                 <div class="notion-carousel-images">
                   <img
-                    src="imagens/notion.png"
+                    src="assets/notion.png"
                     alt="Meu Notion Workspace 1"
                     class="notion-image active"
                   />
                   <img
-                    src="imagens/notion2.png"
+                    src="assets/notion2.png"
                     alt="Meu Notion Workspace 2"
                     class="notion-image"
                   />
                   <img
-                    src="imagens/notion3.png"
+                    src="assets/notion3.png"
                     alt="Meu Notion Workspace 3"
                     class="notion-image"
                   />
@@ -376,6 +384,7 @@
           </div>
         </div>
       </section>
+
       <section id="experience">
         <div class="container">
           <h2 class="title">Professional Experience</h2>
@@ -481,9 +490,7 @@
     <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
     <script src="js/particles-config.js"></script>
     <script src="js/home/typing-effect.js"></script>
-    <script src="js/navbar/mobileMenu.js"></script>
-    <script src="js/navbar/navbar.js"></script>
-    <script src="js/navbar/smooth-scroll.js"></script>
+    <script src="js/navbar/navbar-full.js"></script>
     <script src="js/notion/notion-carousel.js"></script>
     <script src="js/projects/projetos.js" type="module"></script>
   </body>

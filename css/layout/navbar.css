@@ -1,4 +1,4 @@
-/* Estilo da navbar */
+/* Navbar */
 .navbar {
     background-color: rgba(17, 17, 17, 0.95);
     padding: 20px;
@@ -8,19 +8,17 @@
     position: fixed;
     top: 0;
     left: 0;
-    z-index: 1000;
     width: 100%;
+    z-index: 1000;
     transition: all 0.3s ease;
 }
 
 .logo {
     display: flex;
     align-items: center;
-    text-align: left;
-    margin-left: 120px;
+    margin-left: 5%;
 }
 
-/* Estilo do logo */
 .logo h1 {
     color: #fff;
     font-size: 24px;
@@ -29,7 +27,7 @@
     white-space: nowrap;
 }
 
-/* Estilo da navegação */
+/* Navegação */
 nav ul {
     list-style: none;
     display: flex;
@@ -68,18 +66,11 @@ nav ul li a:hover {
     transition: all 0.3s ease;
 }
 
-/* Media queries para responsividade */
+/* Media Queries */
 @media (max-width: 768px) {
-    .navbar {
-        padding: 15px 20px;
-    }
-
-    .logo {
-        margin-left: 0;
-    }
-
     .menu-toggle {
         display: flex;
+        z-index: 1003;
     }
 
     nav {
@@ -91,6 +82,7 @@ nav ul li a:hover {
         background-color: rgba(17, 17, 17, 0.98);
         padding: 80px 20px 20px;
         transition: right 0.3s ease;
+        z-index: 1002;
     }
 
     nav.active {
@@ -101,12 +93,33 @@ nav ul li a:hover {
         flex-direction: column;
         gap: 20px;
         padding: 0;
+        position: relative;
     }
 
     nav ul li a {
         font-size: 18px;
         display: block;
         padding: 10px 0;
+        position: relative;
+        z-index: 1003;
+    }
+
+    .navbar-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background-color: rgba(0, 0, 0, 0.85);
+        z-index: 1001;
+        visibility: hidden;
+        opacity: 0;
+        transition: opacity 0.3s ease, visibility 0s 0.3s;
+    }
+
+    .navbar-overlay.active {
+        visibility: visible;
+        opacity: 1;
     }
 
     /* Animação do menu hamburguer */
@@ -120,15 +133,5 @@ nav ul li a:hover {
 
     .menu-toggle.active span:nth-child(3) {
         transform: translateY(-9px) rotate(-45deg);
-    }
-}
-
-@media (max-width: 480px) {
-    .logo h1 {
-        font-size: 20px;
-    }
-
-    nav {
-        width: 85%;
     }
 }

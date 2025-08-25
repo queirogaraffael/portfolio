@@ -13,7 +13,7 @@ export const projects = [
       "RESTful API design following best practices"
     ],
     githubUrl: "https://github.com/queirogaraffael/rest-api-service",
-    visitUrl: "#" // Link para o projeto em produção (se houver)
+    visitUrl: "#"
   },
   {
     id: 2,
@@ -45,6 +45,54 @@ export const projects = [
       "Integrated with a NoSQL MongoDB database"
     ],
     githubUrl: "https://github.com/queirogaraffael/graphql-api",
+    visitUrl: "#"
+  },
+  {
+    id: 4,
+    title: "Microservices Architecture",
+    category: "backend",
+    image: "https://placehold.co/600x220?text=Microservices+Architecture",
+    description: "A system of independent microservices communicating via message queues for a resilient and scalable application.",
+    tags: ["Python", "Flask", "RabbitMQ", "Docker"],
+    features: [
+      "Decoupled services for independent development and deployment",
+      "Asynchronous communication via message queues",
+      "Containerized with Docker for easy deployment",
+      "High availability and fault tolerance"
+    ],
+    githubUrl: "https://github.com/queirogaraffael/microservices-architecture",
+    visitUrl: "#"
+  },
+  {
+    id: 5,
+    title: "Serverless E-commerce Backend",
+    category: "devops",
+    image: "https://placehold.co/600x220?text=Serverless+Backend",
+    description: "A scalable e-commerce backend built with serverless functions on AWS Lambda, DynamoDB, and API Gateway.",
+    tags: ["AWS Lambda", "DynamoDB", "API Gateway", "Serverless"],
+    features: [
+      "Pay-per-use cost model with AWS Lambda",
+      "No server management overhead",
+      "High scalability for traffic spikes",
+      "Fully managed NoSQL database with DynamoDB"
+    ],
+    githubUrl: "https://github.com/queirogaraffael/serverless-ecommerce",
+    visitUrl: "#"
+  },
+  {
+    id: 6,
+    title: "Real-time Chat Application",
+    category: "web",
+    image: "https://placehold.co/600x220?text=Real-time+Chat",
+    description: "A real-time chat application using WebSocket technology for instant messaging between users.",
+    tags: ["Node.js", "Express", "Socket.IO", "JavaScript"],
+    features: [
+      "Instant messaging with WebSockets",
+      "User authentication and private rooms",
+      "Responsive front-end design",
+      "Scalable backend architecture"
+    ],
+    githubUrl: "https://github.com/queirogaraffael/real-time-chat-app",
     visitUrl: "#"
   },
 ];
