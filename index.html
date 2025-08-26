@@ -9,7 +9,7 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
 
-    <link rel="icon" href="assets/favicon.png" type="image/png" />
+    <link rel="icon" href="assets/imagens/favicon.png" type="image/png" />
 
     <meta
       name="description"
@@ -18,6 +18,7 @@
 
     <link rel="stylesheet" href="css/base.css" />
     <link rel="stylesheet" href="css/back-to-top.css" />
+    <link rel="stylesheet" href="css/about/lightbox.css" />
 
     <link rel="stylesheet" href="css/layout/navbar.css" />
     <link rel="stylesheet" href="css/layout/footer.css" />
@@ -99,13 +100,14 @@
           <h2 class="title">About Me</h2>
           <div class="about-content">
             <div class="about-image-container">
-              <img
-                src="assets/eu.jpg"
-                alt="Raffael Queiroga"
-                class="profile-image"
-              />
+              <a href="#" id="open-lightbox-link">
+                <img
+                  src="assets/imagens/eu.jpg"
+                  alt="Raffael Queiroga"
+                  class="profile-image"
+                />
+              </a>
             </div>
-
             <div class="about-text">
               <p>
                 Hello! My name is <strong>Raffael Queiroga</strong>, and I am a
@@ -262,8 +264,10 @@
             <button class="filter-btn active" data-filter="all">
               All Projects
             </button>
-            <button class="filter-btn" data-filter="api">APIs</button>
+            <button class="filter-btn" data-filter="backend">Backend</button>
             <button class="filter-btn" data-filter="devops">DevOps</button>
+            <button class="filter-btn" data-filter="tests">Tests</button>
+
           </div>
 
           <div class="projects-grid" id="projects-grid-container"></div>
@@ -312,17 +316,17 @@
               <div class="notion-carousel">
                 <div class="notion-carousel-images">
                   <img
-                    src="assets/notion.png"
+                    src="assets/imagens/notion.png"
                     alt="Meu Notion Workspace 1"
                     class="notion-image active"
                   />
                   <img
-                    src="assets/notion2.png"
+                    src="assets/imagens/notion2.png"
                     alt="Meu Notion Workspace 2"
                     class="notion-image"
                   />
                   <img
-                    src="assets/notion3.png"
+                    src="assets/imagens/notion3.png"
                     alt="Meu Notion Workspace 3"
                     class="notion-image"
                   />
@@ -497,5 +501,6 @@
     <script src="js/notion/notion-carousel.js"></script>
     <script src="js/back-to-top.js"></script>
     <script src="js/projects/projetos.js" type="module"></script>
+    <script src="js/about/lightbox.js"></script>
   </body>
 </html>

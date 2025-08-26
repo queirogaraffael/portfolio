@@ -1,429 +1,436 @@
 /* Estilos da seção de projetos */
 #projects {
-    padding: 100px 0;
-    background-color: #111;
+  padding: 100px 0;
+  background-color: #111;
 }
 
 #projects .title {
-    margin-bottom: 10px;
+  margin-bottom: 10px;
 }
 
 #projects .highlight {
-    color: #00ffcc;
+  color: #00ffcc;
 }
 
 .projects-subtitle {
-    text-align: center;
-    color: #888;
-    margin-bottom: 40px;
-    font-size: 1.1rem;
+  text-align: center;
+  color: #888;
+  margin-bottom: 40px;
+  font-size: 1.1rem;
 }
 
 .projects-main-title {
-    text-align: center;
-    font-size: 2.3rem;
-    margin-bottom: 0.5rem;
-    color: #fff;
+  text-align: center;
+  font-size: 2.3rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
 }
 
 .projects-main-title span {
-    color: #00ffcc;
+  color: #00ffcc;
 }
 
 .projects-description {
-    text-align: center;
-    color: #bfc9d1;
-    margin-bottom: 2.5rem;
-    font-size: 1.1rem;
+  text-align: center;
+  color: #bfc9d1;
+  margin-bottom: 2.5rem;
+  font-size: 1.1rem;
 }
 
 .projects-filter {
-    display: flex;
-    justify-content: center;
-    gap: 15px;
-    margin-bottom: 40px;
-    flex-wrap: wrap;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
 }
 
 .filter-btn {
-    padding: 8px 20px;
-    border: 1.5px solid #00ffcc;
-    background: transparent;
-    color: #00ffcc;
-    border-radius: 6px;
-    cursor: pointer;
-    font-size: 1rem;
-    font-weight: 600;
-    transition: all 0.3s ease;
+  padding: 8px 20px;
+  border: 1.5px solid #00ffcc;
+  background: transparent;
+  color: #00ffcc;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
 }
 
 .filter-btn.active,
 .filter-btn:hover {
-    background: #00ffcc;
-    color: #101c2b;
+  background: #00ffcc;
+  color: #101c2b;
 }
 
 section#projects .container {
-    max-width: 1200px;
-    width: 100%;
-    margin: 0 auto;
-    box-sizing: border-box;
-    padding-left: 16px;
-    padding-right: 16px;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding-left: 16px;
+  padding-right: 16px;
 }
 
 section#projects .projects-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-    box-sizing: border-box;
-    overflow-x: hidden;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  box-sizing: border-box;
+  overflow-x: hidden;
 }
 
 section#projects .project-card {
-    box-sizing: border-box;
-}
-
-section#projects .project-card {
-    width: 100% !important;
-    min-width: 0 !important;
-    max-width: unset !important;
-    flex: unset !important;
-    background: #181f2a;
-    border: 1.5px solid rgba(0, 255, 204, 0.10);
-    border-radius: 14px;
-    overflow: hidden;
-    box-shadow: 0 6px 32px rgba(0, 0, 0, 0.18);
-    display: flex;
-    flex-direction: column;
-    transition: box-shadow 0.3s, transform 0.3s;
+  box-sizing: border-box;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: unset !important;
+  flex: unset !important;
+  background: #181f2a;
+  border: 1.5px solid rgba(0, 255, 204, 0.1);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 32px rgba(0, 0, 0, 0.18);
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.3s, transform 0.3s;
 }
 
 .project-card:hover {
-    box-shadow: 0 10px 40px rgba(0, 255, 204, 0.10);
-    transform: translateY(-4px) scale(1.01);
+  box-shadow: 0 10px 40px rgba(0, 255, 204, 0.1);
+  transform: translateY(-4px) scale(1.01);
 }
 
 .project-image {
-    position: relative;
-    height: 170px;
-    overflow: hidden;
-    background: #222;
-    border-top-left-radius: 14px;
-    border-top-right-radius: 14px;
+  position: relative;
+  height: 170px;
+  overflow: hidden;
+  background: #222;
+  border-top-left-radius: 14px;
+  border-top-right-radius: 14px;
 }
 
 .project-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    border-top-left-radius: 14px;
-    border-top-right-radius: 14px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-top-left-radius: 14px;
+  border-top-right-radius: 14px;
 }
 
 .project-category {
-    position: absolute;
-    top: 14px;
-    right: 14px;
-    background: #00ffcc;
-    color: #181f2a;
-    padding: 4px 16px;
-    border-radius: 16px;
-    font-size: 0.95rem;
-    font-weight: 700;
-    box-shadow: 0 2px 8px rgba(0, 255, 204, 0.10);
-    letter-spacing: 0.5px;
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: #00ffcc;
+  color: #181f2a;
+  padding: 4px 16px;
+  border-radius: 16px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(0, 255, 204, 0.1);
+  letter-spacing: 0.5px;
 }
 
 .project-content {
-    padding: 22px 20px 18px 20px;
-    display: flex;
-    flex-direction: column;
-    flex: 1;
+  padding: 22px 20px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
 }
 
 .project-content h3 {
-    font-size: 1.25rem;
-    margin-bottom: 8px;
-    color: #fff;
-    font-weight: 700;
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+  color: #fff;
+  font-weight: 700;
 }
 
 .project-content p {
-    color: #bfc9d1;
-    font-size: 1rem;
-    margin-bottom: 13px;
-    line-height: 1.5;
+  color: #bfc9d1;
+  font-size: 1rem;
+  margin-bottom: 13px;
+  line-height: 1.5;
 }
 
 .project-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
 }
 
 .project-tags span {
-    background: rgba(0, 255, 204, 0.13);
-    color: #00ffcc;
-    padding: 4px 13px;
-    border-radius: 14px;
-    font-size: 0.93rem;
-    font-weight: 600;
+  background: rgba(0, 255, 204, 0.13);
+  color: #00ffcc;
+  padding: 4px 13px;
+  border-radius: 14px;
+  font-size: 0.93rem;
+  font-weight: 600;
 }
 
 .project-links {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
 }
 
 .btn-details {
-    padding: 7px 20px;
-    background: #101c2b;
-    border: 2px solid #00ffcc;
-    color: #00ffcc;
-    border-radius: 7px;
-    font-size: 1rem;
-    text-decoration: none;
-    font-weight: 600;
-    transition: all 0.3s ease;
-    display: flex;
-    align-items: center;
-    gap: 0.5em;
-    box-shadow: none;
+  padding: 7px 20px;
+  background: #101c2b;
+  border: 2px solid #00ffcc;
+  color: #00ffcc;
+  border-radius: 7px;
+  font-size: 1rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  box-shadow: none;
 }
 
 .btn-details i {
-    font-size: 1.1em;
-    margin-right: 4px;
+  font-size: 1.1em;
+  margin-right: 4px;
 }
 
 .btn-details:hover {
-    background: #00ffcc;
-    color: #101c2b;
+  background: #00ffcc;
+  color: #101c2b;
 }
 
 .project-actions {
-    display: flex;
-    gap: 8px;
+  display: flex;
+  gap: 8px;
 }
 
 .project-actions a {
-    width: 28px;
-    height: 28px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #232b38;
-    border-radius: 7px;
-    color: #bfc9d1;
-    font-size: 1.1rem;
-    transition: all 0.3s;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #232b38;
+  border-radius: 7px;
+  color: #bfc9d1;
+  font-size: 1.1rem;
+  transition: all 0.3s;
 }
 
 .project-actions a:hover {
-    background: #00ffcc;
-    color: #101c2b;
+  background: #00ffcc;
+  color: #101c2b;
 }
 
 /* Modal de Projetos */
 .project-modal {
-    display: none;
-    position: fixed;
-    z-index: 9999;
-    left: 0;
-    top: 0;
-    width: 100vw;
-    height: 100vh;
-    background: rgba(0, 0, 0, 0.85);
-    align-items: center;
-    justify-content: center;
-    transition: opacity 0.3s;
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.85);
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.3s;
 }
 
 .project-modal.active {
-    display: flex;
+  display: flex;
 }
 
 .modal-content {
-    background: #101c2b;
-    color: #fff;
-    border-radius: 14px;
-    max-width: 600px;
-    width: 95vw;
-    padding: 2.5rem 2rem 2rem 2rem;
-    position: relative;
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
-    animation: modalIn 0.3s;
+  background: #101c2b;
+  color: #fff;
+  border-radius: 14px;
+  max-width: 600px;
+  width: 95vw;
+  padding: 2.5rem 2rem 2rem 2rem;
+  position: relative;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+  animation: modalIn 0.3s;
+  max-height: 90vh;
+  overflow-y: auto;
 }
 
 @keyframes modalIn {
-    from {
-        transform: translateY(40px) scale(0.98);
-        opacity: 0;
-    }
+  from {
+    transform: translateY(40px) scale(0.98);
+    opacity: 0;
+  }
 
-    to {
-        transform: translateY(0) scale(1);
-        opacity: 1;
-    }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
 }
 
 .close-modal {
-    position: absolute;
-    top: 18px;
-    right: 18px;
-    background: none;
-    border: none;
-    color: #00ffcc;
-    font-size: 2rem;
-    cursor: pointer;
-    transition: color 0.2s;
-    z-index: 2;
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  background: none;
+  border: none;
+  color: #00ffcc;
+  font-size: 2rem;
+  cursor: pointer;
+  transition: color 0.2s;
+  z-index: 2;
 }
 
 .close-modal:hover {
-    color: #ff4b4b;
+  color: #ff4b4b;
 }
 
 .modal-image-container {
-    width: 100%;
-    max-height: 220px;
-    overflow: hidden;
-    border-radius: 8px;
-    margin-bottom: 1.5rem;
-    background: #222;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  width: 100%;
+  max-height: 220px;
+  overflow: hidden;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  background: #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 #modalProjectImage {
-    width: 100%;
-    object-fit: contain;
-    border-radius: 8px;
-    max-height: 220px;
-    background: #222;
+  width: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+  max-height: 220px;
+  background: #222;
 }
 
 #modalProjectTitle {
-    font-size: 2rem;
-    margin-bottom: 0.5rem;
-    color: #fff;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
 }
 
 #modalProjectDescription {
-    color: #bfc9d1;
-    margin-bottom: 1rem;
+  color: #bfc9d1;
+  margin-bottom: 1rem;
 }
 
 .modal-tags {
-    margin-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
 }
 
 .modal-tags span {
-    display: inline-block;
-    background: #16313e;
-    color: #00ffcc;
-    border-radius: 8px;
-    padding: 0.3em 1em;
-    font-size: 0.95em;
-    margin-right: 0.5em;
-    margin-bottom: 0.3em;
+  display: inline-block;
+  background: #16313e;
+  color: #00ffcc;
+  border-radius: 8px;
+  padding: 0.3em 1em;
+  font-size: 0.95em;
+  margin-right: 0.5em;
+  margin-bottom: 0.3em;
 }
 
 .modal-features {
-    margin-bottom: 1.5rem;
-    color: #fff;
-    padding-left: 1.2em;
+  margin-bottom: 1.5rem;
+  color: #fff;
+  padding-left: 1.2em;
 }
 
 .modal-features li {
-    margin-bottom: 0.5em;
-    font-size: 1.05em;
-    list-style: disc inside;
+  margin-bottom: 0.5em;
+  font-size: 1.05em;
+  list-style: disc inside;
 }
 
 .modal-actions {
-    display: flex;
-    gap: 1rem;
-    margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
 }
 
 .btn.modal-github {
-    background: #22c55e;
-    color: #fff;
-    border: none;
-    border-radius: 6px;
-    padding: 0.7em 2em;
-    font-weight: 600;
-    font-size: 1em;
-    display: flex;
-    align-items: center;
-    gap: 0.5em;
-    transition: background 0.2s;
+  background: #22c55e;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.7em 2em;
+  font-weight: 600;
+  font-size: 1em;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  transition: background 0.2s;
 }
 
 .btn.modal-github:hover {
-    background: #16a34a;
+  background: #16a34a;
 }
 
 .btn.modal-visit {
-    background: #101c2b;
-    color: #00ffcc;
-    border: 2px solid #00ffcc;
-    border-radius: 6px;
-    padding: 0.7em 2em;
-    font-weight: 600;
-    font-size: 1em;
-    display: flex;
-    align-items: center;
-    gap: 0.5em;
-    transition: background 0.2s, color 0.2s;
+  background: #101c2b;
+  color: #00ffcc;
+  border: 2px solid #00ffcc;
+  border-radius: 6px;
+  padding: 0.7em 2em;
+  font-weight: 600;
+  font-size: 1em;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  transition: background 0.2s, color 0.2s;
 }
 
 .btn.modal-visit:hover {
-    background: #00ffcc;
-    color: #101c2b;
+  background: #00ffcc;
+  color: #101c2b;
 }
 
 /* Responsividade da seção Projects e Modal */
 @media (max-width: 1200px) {
-    section#projects .projects-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
+  section#projects .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 @media (max-width: 768px) {
-    .projects-filter {
-        gap: 10px;
-    }
+  .projects-filter {
+    gap: 10px;
+  }
 
-    .filter-btn {
-        padding: 6px 16px;
-        font-size: 0.8rem;
-    }
+  .filter-btn {
+    padding: 6px 16px;
+    font-size: 0.8rem;
+  }
 
-    section#projects .projects-grid {
-        grid-template-columns: 1fr;
-    }
+  section#projects .projects-grid {
+    grid-template-columns: 1fr;
+  }
 
-    .project-card {
-        flex: 0 0 300px;
-    }
+  .project-card {
+    flex: 0 0 300px;
+  }
 
-    .modal-content {
-        padding: 1.2rem 0.5rem 1.5rem 0.5rem;
-    }
+  .modal-content {
+    padding: 1.2rem 0.5rem 1.5rem 0.5rem;
+    width: 90vw;
+    max-height: 90vh;
+    overflow-y: auto;
+  }
 
-    #modalProjectTitle {
-        font-size: 1.3rem;
-    }
+  #modalProjectTitle {
+    font-size: 1.3rem;
+  }
 
-    .modal-actions {
-        flex-direction: column;
-        gap: 0.7rem;
-    }
+  .modal-tags span {
+    font-size: 0.85rem;
+    padding: 0.2em 0.6em;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
 }

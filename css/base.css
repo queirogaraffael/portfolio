@@ -48,3 +48,8 @@ section {
     margin-bottom: 20px;
     text-align: center;
 }
+
+.no-scroll {
+  position: fixed;
+  width: 100%;
+}

@@ -23,20 +23,16 @@
                 notionImages[index].classList.add('prev-slide');
             }
 
-            // Força um reflow para garantir que a animação aconteça
             notionImages[index].offsetHeight;
 
-            // Ativa a nova imagem
             notionImages[index].classList.add('active');
             notionDots[index].classList.add('active');
 
-            // Reseta o flag de animação após a transição
             setTimeout(() => {
                 isAnimating = false;
             }, 500);
         }
 
-        // Event listeners para os botões do Notion
         notionPrevBtn.addEventListener('click', () => {
             const newIndex = (currentNotionIndex - 1 + notionImages.length) % notionImages.length;
             showNotionImage(newIndex, 'prev');
@@ -49,7 +45,6 @@
             currentNotionIndex = newIndex;
         });
 
-        // Event listeners para os dots
         notionDots.forEach((dot, index) => {
             dot.addEventListener('click', () => {
                 if (index === currentNotionIndex) return;
@@ -59,7 +54,6 @@
             });
         });
 
-        // Navegação com teclado
         document.addEventListener('keydown', (e) => {
             if (e.key === 'ArrowLeft') {
                 const newIndex = (currentNotionIndex - 1 + notionImages.length) % notionImages.length;
@@ -73,6 +67,5 @@
             }
         });
 
-        // Inicialização
         showNotionImage(0);
     }

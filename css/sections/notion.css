@@ -190,74 +190,36 @@
 
 /* Responsividade da seção Notion */
 @media (max-width: 768px) {
-    #notion {
-        padding: 60px 20px;
-    }
-
     .notion-content {
         flex-direction: column;
         align-items: center;
-        text-align: center;
-        gap: 2rem;
+        text-align: left; /* melhor para leitura */
+        gap: 2.5rem;
     }
 
     .notion-image-container {
         flex: 0 0 auto;
-        width: 100%;
-        max-width: 280px;
+        width: 100%;      /* ocupa quase toda a largura */
+        max-width: 90%;   /* deixa uma pequena margem lateral */
         margin: 0 auto;
     }
 
     .notion-text {
-        font-size: 1rem;
-    }
-
-    .notion-text p {
-        text-align: justify;
-        margin-bottom: 1.2rem;
-    }
-
-    .notion-features {
-        text-align: left;
-        padding-left: 1rem;
-    }
-
-    .notion-features li {
-        font-size: 1rem;
-        margin-bottom: 0.4rem;
-    }
-
-    .notion-btn {
-        align-self: center;
+        flex: 0 0 auto;
         width: 100%;
-        max-width: 250px;
-        text-align: center;
+        max-width: 90%;   /* ocupa mais horizontalmente */
+        font-size: 1rem;
+        text-align: left; /* texto alinhado à esquerda para melhor leitura */
     }
 }
 
 @media (max-width: 480px) {
-    #notion {
-        padding: 40px 15px;
-    }
-
     .notion-image-container {
-        max-width: 240px;
+        max-width: 95%;   /* ainda maior no mobile pequeno */
     }
 
     .notion-text {
+        max-width: 95%;
         font-size: 0.95rem;
-    }
-
-    .notion-text p {
-        margin-bottom: 1rem;
-    }
-
-    .notion-features li {
-        font-size: 0.95rem;
-    }
-
-    .notion-btn {
-        font-size: 0.9rem;
-        padding: 0.6rem 1.2rem;
     }
 }

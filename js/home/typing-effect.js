@@ -32,6 +32,5 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     }
 
-    // A função de inicialização é chamada aqui, dentro do evento
     type();
 });
