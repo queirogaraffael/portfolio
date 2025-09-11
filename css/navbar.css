@@ -4,8 +4,6 @@
     padding: 20px;
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    position: fixed;
     top: 0;
     left: 0;
     width: 100%;
@@ -14,8 +12,6 @@
 }
 
 .logo {
-    display: flex;
-    align-items: center;
     margin-left: 5%;
 }
 
@@ -119,10 +115,10 @@ nav ul li a:hover {
 
     .navbar-overlay.active {
         visibility: visible;
-        opacity: 1;
+        opacity: 100%;
     }
 
-    /* Animação do menu hamburguer */
+    /* Animação do menu hamburguer para formato de X*/
     .menu-toggle.active span:nth-child(1) {
         transform: translateY(9px) rotate(45deg);
     }

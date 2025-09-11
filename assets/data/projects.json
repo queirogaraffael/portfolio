@@ -1,93 +1,91 @@
 [
   {
     "id": 1,
-    "title": "REST API Service",
-    "category": "backend",
-    "image": "https://placehold.co/600x220?text=REST+API+Service",
-    "description": "A scalable REST API service built with Spring Boot for managing user data and authentication.",
-    "tags": ["Java", "Spring Boot", "PostgreSQL"],
+    "title": "PlaylistMover",
+    "description": "Um aplicativo em Java que permite migrar playlists do Spotify para o YouTube Music de forma rápida e prática, desenvolvido com arquitetura de microserviços.",
+    "image": "assets/imagens/spotify-youtube.jpg",
+    "githubUrl": "#",
+    "visitUrl": "#",
     "features": [
-      "Secure user authentication with JWT",
-      "CRUD operations for user data",
-      "Integrated with PostgreSQL database",
-      "RESTful API design following best practices"
-    ],
-    "githubUrl": "https://github.com/queirogaraffael/rest-api-service"
+      "Autenticação com APIs das plataformas via OAuth.",
+      "Mapeamento de faixas e artistas para manter a ordem das músicas.",
+      "Tratamento de erros e logs detalhados.",
+      "Interface web responsiva.",
+      "Filas assíncronas para processamento de grandes playlists.",
+      "Cache para otimização de requisições e documentação das APIs."
+    ]
   },
   {
     "id": 2,
-    "title": "CI/CD Pipeline",
-    "category": "devops",
-    "image": "https://placehold.co/600x220?text=CI%2FCD+Pipeline",
-    "description": "Automated CI/CD pipeline using GitHub Actions, Docker, and AWS for microservices deployment.",
-    "tags": ["GitHub Actions", "Docker", "AWS", "CI/CD"],
+    "title": "Gerenciador de Contatos",
+    "description": "Projeto desenvolvido em Python para execução no terminal. Ele permite gerenciar contatos de forma simples e prática, oferecendo funcionalidades como adicionar, visualizar, excluir e interagir com a lista de contatos.",
+    "image": "assets/imagens/gerenciador-contatos.jpg",
+    "githubUrl": "#",
+    "visitUrl": "#",
     "features": [
-      "Automated build, test, and deployment",
-      "Containerization with Docker",
-      "Infrastructure on AWS (EC2)",
-      "Continuous integration and delivery"
-    ],
-    "githubUrl": "https://github.com/queirogaraffael/cicd-pipeline-project"
+      "Execução via linha de comando.",
+      "Cadastro, visualização e exclusão de contatos.",
+      "Interação com a lista de contatos."
+    ]
   },
   {
     "id": 3,
-    "title": "GraphQL API",
-    "category": "backend",
-    "image": "https://placehold.co/600x220?text=GraphQL+API",
-    "description": "A modern GraphQL API for an e-commerce platform with real-time updates and caching.",
-    "tags": ["Node.js", "GraphQL", "MongoDB", "Redis"],
+    "title": "FoodieMap",
+    "description": "Um mapa interativo de restaurantes e cafeterias, onde os usuários podem buscar locais por tipo de comida e avaliar suas experiências. Inclui integração com Google Maps, design responsivo e filtros de pesquisa. Criado usando HTML, CSS e JavaScript.",
+    "image": "assets/imagens/restaurantes-mapas.jpg",
+    "githubUrl": "#",
+    "visitUrl": "#",
     "features": [
-      "Efficient data fetching with GraphQL",
-      "Real-time updates via subscriptions",
-      "Caching with Redis for performance",
-      "Integrated with a NoSQL MongoDB database"
-    ],
-    "githubUrl": "https://github.com/queirogaraffael/graphql-api"
+      "Mapa interativo de restaurantes e cafeterias.",
+      "Busca por tipo de comida.",
+      "Avaliação de experiências.",
+      "Integração com Google Maps.",
+      "Design responsivo."
+    ]
   },
   {
     "id": 4,
-    "title": "Microservices Architecture",
-    "category": "backend",
-    "image": "https://placehold.co/600x220?text=Microservices+Architecture",
-    "description": "A system of independent microservices communicating via message queues for a resilient and scalable application.",
-    "tags": ["Python", "Flask", "RabbitMQ", "Docker"],
+    "title": "Sistema de Gerenciamento de Hotel",
+    "description": "Um sistema de gerenciamento hoteleiro, permitindo controlar reservas, hóspedes, funcionários e operações do hotel. Inclui APIs RESTful com arquitetura MVC, cache em Redis, paginação, DTOs, testes automatizados com JUnit e Mockito, controle de acesso com Spring Security e documentação das APIs com Swagger. Containerizado com Docker e utilizando PostgreSQL como banco de dados.",
+    "image": "assets/imagens/hotal.jpg",
+    "githubUrl": "#",
+    "visitUrl": "#",
     "features": [
-      "Decoupled services for independent development and deployment",
-      "Asynchronous communication via message queues",
-      "Containerized with Docker for easy deployment",
-      "High availability and fault tolerance"
-    ],
-    "githubUrl": "https://github.com/queirogaraffael/microservices-architecture"
+      "Controle de reservas, hóspedes e funcionários.",
+      "APIs RESTful com arquitetura MVC.",
+      "Cache em Redis e paginação.",
+      "Testes automatizados (JUnit e Mockito).",
+      "Controle de acesso com Spring Security.",
+      "Documentação das APIs com Swagger.",
+      "Containerização com Docker e banco de dados PostgreSQL."
+    ]
   },
   {
     "id": 5,
-    "title": "Serverless E-commerce Backend",
-    "category": ["devops", "backend"],
-    "image": "https://placehold.co/600x220?text=Serverless+Backend",
-    "description": "A scalable e-commerce backend built with serverless functions on AWS Lambda, DynamoDB, and API Gateway.",
-    "tags": ["AWS Lambda", "DynamoDB", "API Gateway", "Serverless"],
+    "title": "Gerenciamento Hospitalar",
+    "description": "Sistema desenvolvido em Python com integração ao MySQL, voltado para a administração hospitalar. O projeto possibilita o cadastro, pesquisa e exclusão de pacientes e médicos, além de oferecer recursos como agendamento de consultas e registro de procedimentos médicos.",
+    "image": "assets/imagens/sistema-para-hospitais-guia-completo-com-que-precisa-saber.jpg",
+    "githubUrl": "#",
+    "visitUrl": "#",
     "features": [
-      "Pay-per-use cost model with AWS Lambda",
-      "No server management overhead",
-      "High scalability for traffic spikes",
-      "Fully managed NoSQL database with DynamoDB"
-    ],
-    "githubUrl": "https://github.com/queirogaraffael/serverless-ecommerce",
-    "visitUrl": "#"
+      "Cadastro de pacientes e médicos.",
+      "Agendamento de consultas.",
+      "Registro de procedimentos médicos.",
+      "Integração com MySQL."
+    ]
   },
   {
     "id": 6,
-    "title": "Real-time Chat Application",
-    "category": "backend",
-    "image": "https://placehold.co/600x220?text=Real-time+Chat",
-    "description": "A real-time chat application using WebSocket technology for instant messaging between users.",
-    "tags": ["Node.js", "Express", "Socket.IO", "JavaScript"],
+    "title": "TaskMaster",
+    "description": "Uma aplicação web para gerenciamento de tarefas e produtividade, permitindo criar, editar e organizar tarefas por prioridade. Possui interface responsiva, filtros de categoria e notificações de prazo. Desenvolvido com HTML, CSS e JavaScript.",
+    "image": "assets/imagens/task-manager.webp",
+    "githubUrl": "#",
+    "visitUrl": "#",
     "features": [
-      "Instant messaging with WebSockets",
-      "User authentication and private rooms",
-      "Responsive front-end design",
-      "Scalable backend architecture"
-    ],
-    "githubUrl": "https://github.com/queirogaraffael/real-time-chat-app"
+      "Criação, edição e organização de tarefas.",
+      "Filtros de categoria.",
+      "Notificações de prazo.",
+      "Interface responsiva."
+    ]
   }
 ]

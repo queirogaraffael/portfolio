@@ -20,8 +20,8 @@
     <link rel="stylesheet" href="css/back-to-top.css" />
     <link rel="stylesheet" href="css/about/lightbox.css" />
 
-    <link rel="stylesheet" href="css/layout/navbar.css" />
-    <link rel="stylesheet" href="css/layout/footer.css" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/footer.css" />
 
     <link rel="stylesheet" href="css/sections/home.css" />
     <link rel="stylesheet" href="css/sections/about.css" />
@@ -30,7 +30,7 @@
     <link rel="stylesheet" href="css/sections/notion.css" />
     <link rel="stylesheet" href="css/sections/experience.css" />
 
-    <link rel="stylesheet" href="css/utilities/background.css" />
+    <link rel="stylesheet" href="css/background.css" />
   </head>
 
   <body>
@@ -55,7 +55,7 @@
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
+          <li><a href="#projetos">Projects</a></li>
           <li><a href="#notion">Notion</a></li>
           <li><a href="#experience">Experiences</a></li>
         </ul>
@@ -77,21 +77,32 @@
             <i class="fab fa-aws"></i> 1x AWS Certified
           </p>
 
-          <div class="home-buttons">
-            <a
-              href="https://www.linkedin.com/in/raffaelqueiroga"
-              class="btn primary-btn"
-              target="_blank"
-              >LinkedIn</a
-            >
-            <a href="#projects" class="btn primary-btn">View Projects</a>
-            <a
-              href="https://linktr.ee/raffaelqueiroga"
-              class="btn primary-btn"
-              target="_blank"
-              >Linktree</a
-            >
-          </div>
+        <div class="social-links">
+                <a
+                  href="https://www.linkedin.com/in/raffaelqueiroga"
+                  target="_blank"
+                  class="social-icon"
+                >
+                  <i class="fab fa-linkedin"></i>
+                </a>
+                <a
+                  href="https://github.com/queirogaraffael"
+                  target="_blank"
+                  class="social-icon"
+                >
+                  <i class="fab fa-github"></i>
+                </a>
+                <a href="mailto:raffaelquegaa@gmail.com" class="social-icon">
+                  <i class="fas fa-envelope"></i>
+                </a>
+                <a
+                  href="https://wa.me/5583996949169"
+                  target="_blank"
+                  class="social-icon"
+                >
+                  <i class="fab fa-whatsapp"></i>
+                </a>
+              </div>
         </div>
       </section>
 
@@ -183,15 +194,28 @@
               </div>
               <div class="skill-content">
                 <h3>Back-end Development</h3>
-                <p>Expertise in Java, Spring, and microservices architecture</p>
+                <p>
+                  Expertise in Java, Databases, Spring, and microservices
+                  architecture
+                </p>
                 <ul>
                   <li>Java</li>
-                  <li>Spring (Boot, Web, Data, Security)</li>
-                  <li>Microservices (Kafka, RabbitMQ)</li>
-                  <li>JDBC</li>
+                  <li>Golang</li>
+                  <li>Kotlin</li>
+                  <li>SQL</li>
+                  <li>MongoDB</li>
+                  <li>Redis</li>
+                  <li>Spring Framework</li>
+                  <li>Microservices Architecture</li>
+                  <li>RabbitMQ</li>
                   <li>Hibernate / JPA</li>
-                  <li>Maven</li>
+                  <li>Apache Kafka</li>
+                  <li>JDBC</li>
                   <li>RESTful APIs</li>
+                  <li>GraphQL</li>
+                  <li>WebSockets</li>
+                  <li>SOLID</li>
+                  <li>OpenAPI / Swagger</li>
                 </ul>
               </div>
             </div>
@@ -201,7 +225,7 @@
                 <i class="fas fa-database"></i>
               </div>
               <div class="skill-content">
-                <h3>Database Management</h3>
+                <h3>DS/BI</h3>
                 <p>Experience with relational and non-relational databases</p>
                 <ul>
                   <li>MySQL</li>
@@ -221,10 +245,12 @@
                 <p>Infrastructure and automation expertise</p>
                 <ul>
                   <li>Git</li>
-                  <li>CI/CD (GitLab & GitHub Actions)</li>
-                  <li>Docker</li>
                   <li>Linux</li>
+                  <li>Docker</li>
+                  <li>GitLab CI</li>
+                  <li>GitHub Actions</li>
                   <li>AWS</li>
+                  <li>Kubernetes</li>
                   <li>Terraform</li>
                 </ul>
               </div>
@@ -238,13 +264,16 @@
                 <h3>Testing & Quality</h3>
                 <p>Comprehensive testing and quality assurance</p>
                 <ul>
-                  <li>JUnit</li>
+                  <li>JUnit(TDD)</li>
                   <li>Mockito</li>
                   <li>Postman</li>
                   <li>JMeter</li>
                   <li>K6</li>
                   <li>Grafana</li>
                   <li>Test Planning</li>
+                  <li>Rest Assured (API testing)</li>
+
+                  <li>Cucumber (BDD)</li>
                 </ul>
               </div>
             </div>
@@ -252,25 +281,13 @@
         </div>
       </section>
 
-      <section id="projects">
-        <div class="container">
-          <h2 class="projects-main-title">Projects</h2>
-          <p class="projects-description">
-            Explore my portfolio of backend development, DevOps, APIs, and web
-            applications.
-          </p>
-
-          <div class="projects-filter">
-            <button class="filter-btn active" data-filter="all">
-              All Projects
-            </button>
-            <button class="filter-btn" data-filter="backend">Backend</button>
-            <button class="filter-btn" data-filter="devops">DevOps</button>
-            <button class="filter-btn" data-filter="tests">Tests</button>
-
-          </div>
-
-          <div class="projects-grid" id="projects-grid-container"></div>
+      <section id="projetos">
+        <h2>Projects</h2>
+        <div class="carousel-container">
+          <div class="carousel-track" id="project-track"></div>
+          <button class="carousel-button prev">&#10094;</button>
+          <button class="carousel-button next">&#10095;</button>
+          <div class="carousel-indicators"></div>
         </div>
       </section>
 
@@ -280,12 +297,11 @@
             &times;
           </button>
           <div class="modal-image-container">
-            <img id="modalProjectImage" src="" alt="Project Image" />
+            <img id="modalProjectImage" src="" alt="Thumbnail do projeto" />
           </div>
-          <h2 id="modalProjectTitle"></h2>
+          <h2 id="modalProjectTitle">Detalhes do Projeto</h2>
           <p id="modalProjectDescription"></p>
-          <div id="modalProjectTags" class="modal-tags"></div>
-          <h3>Key Features</h3>
+          <h3>Recursos Principais</h3>
           <ul id="modalProjectFeatures" class="modal-features"></ul>
           <div class="modal-actions">
             <a
@@ -294,7 +310,7 @@
               target="_blank"
               class="btn modal-github"
             >
-              <i class="fab fa-github"></i> View on GitHub
+              <i class="fab fa-github"></i> Ver no GitHub
             </a>
             <a
               id="modalVisitBtn"
@@ -302,7 +318,7 @@
               target="_blank"
               class="btn modal-visit"
             >
-              <i class="fas fa-external-link-alt"></i> Visit Project
+              <i class="fas fa-external-link-alt"></i> Visitar Projeto
             </a>
           </div>
         </div>
@@ -496,11 +512,11 @@
 
     <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
     <script src="js/particles-config.js"></script>
-    <script src="js/home/typing-effect.js"></script>
-    <script src="js/navbar/navbar-full.js"></script>
-    <script src="js/notion/notion-carousel.js"></script>
+    <script src="js/typing-effect.js"></script>
+    <script src="js/navbar-full.js"></script>
+    <script src="js/notion-carousel.js"></script>
     <script src="js/back-to-top.js"></script>
-    <script src="js/projects/projetos.js" type="module"></script>
-    <script src="js/about/lightbox.js"></script>
+    <script src="js/projetos.js" type="module"></script>
+    <script src="js/lightbox.js"></script>
   </body>
 </html>
