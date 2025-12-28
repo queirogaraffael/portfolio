@@ -1,91 +1,78 @@
 [
   {
     "id": 1,
-    "title": "PlaylistMover",
-    "description": "Um aplicativo em Java que permite migrar playlists do Spotify para o YouTube Music de forma rápida e prática, desenvolvido com arquitetura de microserviços.",
-    "image": "assets/imagens/spotify-youtube.jpg",
-    "githubUrl": "#",
-    "visitUrl": "#",
+    "title": "CineMaster API",
+    "description": "API RESTful em Java 17 e Spring Boot com DDD para gestão de cinema. Inclui sistema de pagamentos via Mercado Pago com Strategy Pattern, cache Redis, eventos assíncronos para emails, segurança com JWT e testes automatizados.",
+    "image": "assets/imagens/cinema.jpg",
+    "githubUrl": "https://github.com/queirogaraffael/cinema-management-system",
     "features": [
-      "Autenticação com APIs das plataformas via OAuth.",
-      "Mapeamento de faixas e artistas para manter a ordem das músicas.",
-      "Tratamento de erros e logs detalhados.",
-      "Interface web responsiva.",
-      "Filas assíncronas para processamento de grandes playlists.",
-      "Cache para otimização de requisições e documentação das APIs."
+      "Arquitetura DDD e Clean Code",
+      "Integração com Mercado Pago (PIX/Cartão)",
+      "Segurança com Spring Security e JWT",
+      "Cache com Redis e MapStruct",
+      "Testes Unitários e de Integração (JUnit 5)"
     ]
   },
   {
     "id": 2,
-    "title": "Gerenciador de Contatos",
-    "description": "Projeto desenvolvido em Python para execução no terminal. Ele permite gerenciar contatos de forma simples e prática, oferecendo funcionalidades como adicionar, visualizar, excluir e interagir com a lista de contatos.",
-    "image": "assets/imagens/gerenciador-contatos.jpg",
-    "githubUrl": "#",
-    "visitUrl": "#",
+    "title": "Gerenciador Hoteleiro Hexagonal",
+    "description": "Sistema de gestão hoteleira desenvolvido com Java 17 e Spring Boot utilizando Arquitetura Hexagonal. Implementa persistência em MongoDB, cache Redis para performance e total conteinerização com Docker.",
+    "image": "assets/imagens/hotel.jpg",
+    "githubUrl": "https://github.com/queirogaraffael/gerenciador-hotel-hexagonal",
     "features": [
-      "Execução via linha de comando.",
-      "Cadastro, visualização e exclusão de contatos.",
-      "Interação com a lista de contatos."
+      "Arquitetura Hexagonal (Ports & Adapters)",
+      "Banco de dados NoSQL (MongoDB)",
+      "Containerização com Docker",
+      "Documentação Swagger/OpenAPI",
+      "Paginação e DTOs"
     ]
   },
   {
     "id": 3,
-    "title": "FoodieMap",
-    "description": "Um mapa interativo de restaurantes e cafeterias, onde os usuários podem buscar locais por tipo de comida e avaliar suas experiências. Inclui integração com Google Maps, design responsivo e filtros de pesquisa. Criado usando HTML, CSS e JavaScript.",
-    "image": "assets/imagens/restaurantes-mapas.jpg",
-    "githubUrl": "#",
-    "visitUrl": "#",
+    "title": "API Automation & Quality",
+    "description": "Projeto focado em QA e DevOps para uma API de cinema. Implementação de Pipeline CI/CD no GitLab, testes de performance com k6, testes funcionais com Newman/Postman e análise de código com SonarQube.",
+    "image": "assets/imagens/test.png",
+    "githubUrl": "https://github.com/queirogaraffael/cinema-api-automation",
     "features": [
-      "Mapa interativo de restaurantes e cafeterias.",
-      "Busca por tipo de comida.",
-      "Avaliação de experiências.",
-      "Integração com Google Maps.",
-      "Design responsivo."
+      "Pipeline CI/CD (GitLab + AWS EC2)",
+      "Testes de Carga e Performance (k6)",
+      "Automação de Testes de API",
+      "Análise Estática de Código (Sonar)",
+      "Ambiente Dockerizado"
     ]
   },
   {
     "id": 4,
-    "title": "Sistema de Gerenciamento de Hotel",
-    "description": "Um sistema de gerenciamento hoteleiro, permitindo controlar reservas, hóspedes, funcionários e operações do hotel. Inclui APIs RESTful com arquitetura MVC, cache em Redis, paginação, DTOs, testes automatizados com JUnit e Mockito, controle de acesso com Spring Security e documentação das APIs com Swagger. Containerizado com Docker e utilizando PostgreSQL como banco de dados.",
-    "image": "assets/imagens/hotal.jpg",
-    "githubUrl": "#",
-    "visitUrl": "#",
+    "title": "Sistema de Gestão de Varejo",
+    "description": "Aplicação desktop para controle de estoque e financeiro desenvolvida em Java 8. Utiliza Swing para interface gráfica e Hibernate/JPA para persistência em MySQL, seguindo padrões MVC e DAO.",
+    "image": "assets/imagens/mercado.jpg",
+    "githubUrl": "https://github.com/queirogaraffael/sistema-estoque-caixa",
     "features": [
-      "Controle de reservas, hóspedes e funcionários.",
-      "APIs RESTful com arquitetura MVC.",
-      "Cache em Redis e paginação.",
-      "Testes automatizados (JUnit e Mockito).",
-      "Controle de acesso com Spring Security.",
-      "Documentação das APIs com Swagger.",
-      "Containerização com Docker e banco de dados PostgreSQL."
+      "Interface Gráfica Swing",
+      "Persistência com Hibernate/JPA",
+      "Padrões de Projeto MVC e Factory",
+      "Controle de Estoque e Fluxo de Caixa"
     ]
   },
   {
     "id": 5,
-    "title": "Gerenciamento Hospitalar",
-    "description": "Sistema desenvolvido em Python com integração ao MySQL, voltado para a administração hospitalar. O projeto possibilita o cadastro, pesquisa e exclusão de pacientes e médicos, além de oferecer recursos como agendamento de consultas e registro de procedimentos médicos.",
-    "image": "assets/imagens/sistema-para-hospitais-guia-completo-com-que-precisa-saber.jpg",
-    "githubUrl": "#",
-    "visitUrl": "#",
+    "title": "Data Structures & Algorithms",
+    "description": "Repositório dedicado ao estudo e implementação de estruturas de dados e algoritmos clássicos em Java. Inclui resoluções de desafios técnicos do LeetCode, HackerRank e Beecrowd.",
+    "image": "assets/imagens/algorithms.jpg",
+    "githubUrl": "https://github.com/queirogaraffael/data-structures-algorithms",
     "features": [
-      "Cadastro de pacientes e médicos.",
-      "Agendamento de consultas.",
-      "Registro de procedimentos médicos.",
-      "Integração com MySQL."
+      "Implementação de Algoritmos Clássicos",
+      "Estruturas de Dados Customizadas",
+      "Resolução de Problemas de Lógica",
+      "Foco em Fundamentos de Ciência da Computação"
     ]
   },
   {
     "id": 6,
-    "title": "TaskMaster",
-    "description": "Uma aplicação web para gerenciamento de tarefas e produtividade, permitindo criar, editar e organizar tarefas por prioridade. Possui interface responsiva, filtros de categoria e notificações de prazo. Desenvolvido com HTML, CSS e JavaScript.",
-    "image": "assets/imagens/task-manager.webp",
-    "githubUrl": "#",
-    "visitUrl": "#",
-    "features": [
-      "Criação, edição e organização de tarefas.",
-      "Filtros de categoria.",
-      "Notificações de prazo.",
-      "Interface responsiva."
-    ]
+    "title": "Supergestor",
+    "description": "",
+    "image": "assets/imagens/gestor.jpg",
+    "githubUrl": "https://github.com/queirogaraffael/super-gestor",
+    "features": []
   }
 ]
