@@ -111,9 +111,20 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   function closeModal() {
     projectModal.style.display = 'none';
-    document.body.style.position = 'static';
-    document.body.style.width = 'auto';
+    
+    // Desativa a rolagem suave temporariamente
+    document.documentElement.style.scrollBehavior = 'auto';
+    
+    document.body.style.position = '';
+    document.body.style.top = '';
+    document.body.style.width = '';
+    
     window.scrollTo(0, scrollPosition);
+    
+    // Restaura a rolagem suave global no próximo frame
+    requestAnimationFrame(() => {
+      document.documentElement.style.scrollBehavior = '';
+    });
   }
 
   closeModalBtn.addEventListener('click', closeModal);
