@@ -23,27 +23,20 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   function createIndicators() {
     indicatorsContainer.innerHTML = '';
-    const totalSlides = Math.ceil(projectCards.length / visibleCards);
-    for (let i = 0; i < totalSlides; i++) {
+    // Um dot por projeto (igual ao mobile)
+    for (let i = 0; i < projectCards.length; i++) {
       const indicator = document.createElement('div');
       indicator.classList.add('indicator');
       if (i === 0) indicator.classList.add('active');
-      indicator.addEventListener('click', () => {
-        currentIndex = i * visibleCards;
-        updateCarousel();
-      });
       indicatorsContainer.appendChild(indicator);
     }
   }
 
   function updateCarousel() {
     const maxIndex = projectCards.length - visibleCards;
-    if (currentIndex < 0) {
-      currentIndex = maxIndex;
-    }
-    if (currentIndex > maxIndex) {
-      currentIndex = 0;
-    }
+    // Clamp: trava nos extremos em vez de fazer wrap-around
+    if (currentIndex < 0) currentIndex = 0;
+    if (currentIndex > maxIndex) currentIndex = maxIndex;
 
     const cardWidth = projectCards[0].offsetWidth + (cardMargin * 2);
     carouselTrack.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
@@ -51,10 +44,13 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   function updateIndicators() {
+    // Na versão desktop, os dots são apenas visuais e não mudam de cor
+    if (window.innerWidth > 768) return;
+
     const indicators = document.querySelectorAll('#projetos .indicator');
     indicators.forEach((indicator, index) => {
       indicator.classList.remove('active');
-      if (index === Math.floor(currentIndex / visibleCards)) {
+      if (index === currentIndex) {
         indicator.classList.add('active');
       }
     });
@@ -72,13 +68,15 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
   }
 
-  prevButton.addEventListener('click', () => {
-    currentIndex += visibleCards;
+  prevButton.addEventListener('click', (e) => {
+    e.stopPropagation();
+    currentIndex--;
     updateCarousel();
   });
 
-  nextButton.addEventListener('click', () => {
-    currentIndex -= visibleCards;
+  nextButton.addEventListener('click', (e) => {
+    e.stopPropagation();
+    currentIndex++;
     updateCarousel();
   });
 
