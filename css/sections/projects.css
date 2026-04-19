@@ -151,27 +151,27 @@
   display: none;
   position: fixed;
   z-index: 1000;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
+  inset: 0;
   background-color: rgba(0, 0, 0, 0.9);
-  align-items: center;
-  justify-content: center;
+  /* Overlay scrollável — alinha pelo topo para o header nunca ser cortado */
+  overflow-y: auto;
+  overflow-x: hidden;
   animation: fadeIn 0.3s;
 }
 
 .modal-content {
   background-color: #1c1c1c;
   color: #fff;
-  padding: 2.5rem;
+  /* padding-top generoso para o botão X nunca sobrepor o conteúdo */
+  padding: 3.5rem 2.5rem 2.5rem;
   border-radius: 12px;
   max-width: 700px;
   width: 90%;
+  /* margin: auto centraliza horizontalmente; margin-top/bottom dá respiro */
+  margin: 40px auto;
   position: relative;
   animation: slideIn 0.4s;
-  max-height: 90vh;
-  overflow-y: auto;
+  box-sizing: border-box;
 }
 
 .modal-content::-webkit-scrollbar {
@@ -190,21 +190,26 @@
 
 .close-modal {
   position: absolute;
-  /* Ajustado o posicionamento para ser mais visível em telas menores */
   top: 10px;
-  right: 15px;
-  background: none;
+  right: 12px;
+  background: rgba(0, 0, 0, 0.55);
   border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   color: #fff;
-  font-size: 2.5rem;
+  font-size: 1.5rem;
   cursor: pointer;
-  transition: color 0.3s;
-  /* Aumentado o z-index para garantir que fique acima de todos os elementos */
+  transition: background 0.3s, color 0.3s;
   z-index: 1001;
 }
 
 .close-modal:hover {
-  color: #e74c3c;
+  background: rgba(231, 76, 60, 0.85);
+  color: #fff;
 }
 
 .modal-image-container {
@@ -296,6 +301,7 @@
   from {
     opacity: 0;
   }
+
   to {
     opacity: 1;
   }
@@ -306,6 +312,7 @@
     transform: translateY(-20px);
     opacity: 0;
   }
+
   to {
     transform: translateY(0);
     opacity: 1;
@@ -331,11 +338,20 @@
 
   .modal-content {
     width: 95%;
-    padding: 1.5rem;
+    /* padding-top alto para o botão X nunca sobrepor título no mobile */
+    padding: 3.5rem 1.2rem 2.5rem;
+    margin: 16px auto;
   }
 
   .modal-actions {
     flex-direction: column;
+  }
+
+  /* Landscape mobile: reduz imagem para não cortar o header */
+  @media (max-height: 500px) {
+    .modal-image-container {
+      max-height: 120px;
+    }
   }
 }
 

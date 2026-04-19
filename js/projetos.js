@@ -23,7 +23,6 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   function createIndicators() {
     indicatorsContainer.innerHTML = '';
-    // Um dot por projeto (igual ao mobile)
     for (let i = 0; i < projectCards.length; i++) {
       const indicator = document.createElement('div');
       indicator.classList.add('indicator');
@@ -34,7 +33,6 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   function updateCarousel() {
     const maxIndex = projectCards.length - visibleCards;
-    // Clamp: trava nos extremos em vez de fazer wrap-around
     if (currentIndex < 0) currentIndex = 0;
     if (currentIndex > maxIndex) currentIndex = maxIndex;
 
@@ -44,7 +42,6 @@ document.addEventListener('DOMContentLoaded', async () => {
   }
 
   function updateIndicators() {
-    // Na versão desktop, os dots são apenas visuais e não mudam de cor
     if (window.innerWidth > 768) return;
 
     const indicators = document.querySelectorAll('#projetos .indicator');
@@ -104,22 +101,20 @@ document.addEventListener('DOMContentLoaded', async () => {
     document.body.style.top = `-${scrollPosition}px`;
     document.body.style.position = 'fixed';
     document.body.style.width = '100%';
-    projectModal.style.display = 'flex';
+    projectModal.style.display = 'block';
   }
 
   function closeModal() {
     projectModal.style.display = 'none';
-    
-    // Desativa a rolagem suave temporariamente
+
     document.documentElement.style.scrollBehavior = 'auto';
-    
+
     document.body.style.position = '';
     document.body.style.top = '';
     document.body.style.width = '';
-    
+
     window.scrollTo(0, scrollPosition);
-    
-    // Restaura a rolagem suave global no próximo frame
+
     requestAnimationFrame(() => {
       document.documentElement.style.scrollBehavior = '';
     });
