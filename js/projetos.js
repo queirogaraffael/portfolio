@@ -15,7 +15,8 @@ document.addEventListener('DOMContentLoaded', async () => {
   const modalVisitBtn = document.getElementById('modalVisitBtn');
   let scrollPosition = 0;
 
-  let currentIndex = 0;
+  let mobileIndex = 0;
+  let desktopIndex = 0;
   let visibleCards = 0;
   let cardMargin = 0;
   let projectCards = [];
@@ -23,31 +24,78 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   function createIndicators() {
     indicatorsContainer.innerHTML = '';
-    for (let i = 0; i < projectCards.length; i++) {
+    if (projectCards.length === 0) return;
+
+    const isMobile = window.innerWidth <= 768;
+    const numIndicators = isMobile ? projectCards.length : Math.ceil(projectCards.length / 3);
+
+    for (let i = 0; i < numIndicators; i++) {
       const indicator = document.createElement('div');
       indicator.classList.add('indicator');
-      if (i === 0) indicator.classList.add('active');
+      if (isMobile && i === mobileIndex) indicator.classList.add('active');
+      if (!isMobile && i === desktopIndex) indicator.classList.add('active');
+      
+      indicator.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (window.innerWidth <= 768) {
+          mobileIndex = i;
+        } else {
+          desktopIndex = i;
+        }
+        updateCarousel();
+      });
+
       indicatorsContainer.appendChild(indicator);
     }
   }
 
   function updateCarousel() {
+    const isMobile = window.innerWidth <= 768;
+    let targetIndex = 0;
     const maxIndex = projectCards.length - visibleCards;
-    if (currentIndex < 0) currentIndex = 0;
-    if (currentIndex > maxIndex) currentIndex = maxIndex;
 
-    const cardWidth = projectCards[0].offsetWidth + (cardMargin * 2);
-    carouselTrack.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
+    if (isMobile) {
+      if (mobileIndex < 0) mobileIndex = 0;
+      if (mobileIndex > maxIndex) mobileIndex = maxIndex;
+      targetIndex = mobileIndex;
+    } else {
+      const totalDesktopPages = Math.ceil(projectCards.length / 3);
+      if (totalDesktopPages > 0) {
+        if (desktopIndex < 0) {
+          desktopIndex = totalDesktopPages - 1;
+        } else if (desktopIndex >= totalDesktopPages) {
+          desktopIndex = 0;
+        }
+      } else {
+        desktopIndex = 0;
+      }
+      
+      targetIndex = desktopIndex * 3;
+      if (targetIndex > maxIndex) targetIndex = maxIndex;
+    }
+
+    if (targetIndex < 0) targetIndex = 0;
+
+    const cardWidth = projectCards.length > 0 ? projectCards[0].offsetWidth + (cardMargin * 2) : 0;
+    carouselTrack.style.transform = `translateX(-${targetIndex * cardWidth}px)`;
     updateIndicators();
   }
 
   function updateIndicators() {
-    if (window.innerWidth > 768) return;
-
+    const isMobile = window.innerWidth <= 768;
     const indicators = document.querySelectorAll('#projetos .indicator');
+    
+    const expectedDots = isMobile ? projectCards.length : Math.ceil(projectCards.length / 3);
+    if (indicators.length !== expectedDots && projectCards.length > 0) {
+      createIndicators();
+      return;
+    }
+
     indicators.forEach((indicator, index) => {
       indicator.classList.remove('active');
-      if (index === currentIndex) {
+      if (isMobile && index === mobileIndex) {
+        indicator.classList.add('active');
+      } else if (!isMobile && index === desktopIndex) {
         indicator.classList.add('active');
       }
     });
@@ -67,13 +115,21 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   prevButton.addEventListener('click', (e) => {
     e.stopPropagation();
-    currentIndex--;
+    if (window.innerWidth <= 768) {
+      mobileIndex--;
+    } else {
+      desktopIndex--;
+    }
     updateCarousel();
   });
 
   nextButton.addEventListener('click', (e) => {
     e.stopPropagation();
-    currentIndex++;
+    if (window.innerWidth <= 768) {
+      mobileIndex++;
+    } else {
+      desktopIndex++;
+    }
     updateCarousel();
   });
 

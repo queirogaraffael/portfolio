@@ -1,4 +1,3 @@
-/* Home Section Styles */
 #home {
     min-height: 100vh;
     display: flex;
@@ -77,7 +76,6 @@
     background-color: transparent;
 }
 
-/* Estilos específicos para a seção home do sections.css */
 #home {
     min-height: 90vh;
     display: flex;
@@ -155,6 +153,7 @@
 }
 
 @keyframes cursor-blink {
+
     0%,
     100% {
         border-color: transparent;
@@ -165,7 +164,6 @@
     }
 }
 
-/* Responsividade da seção home */
 @media (max-width: 768px) {
     #home .container {
         margin-left: 20px;

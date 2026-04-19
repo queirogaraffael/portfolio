@@ -35,7 +35,6 @@
     color: #bfc9d1;
 }
 
-/* Estilos para os ícones sociais */
 .social-links {
     display: flex;
     gap: 1rem;
@@ -53,24 +52,8 @@
     transform: translateY(-3px);
 }
 
-/* Cores específicas para cada ícone no hover */
-.social-icon:hover .fa-github {
-    color: #fff;
-}
 
-.social-icon:hover .fa-gitlab {
-    color: #fc6d26;
-}
 
-.social-icon:hover .fa-linkedin {
-    color: #0077b5;
-}
-
-.social-icon:hover .fa-envelope {
-    color: #fff;
-}
-
-/* Responsividade da seção About */
 @media (max-width: 768px) {
     #about {
         padding: 60px 20px;

@@ -1,36 +1,29 @@
 .lightbox-overlay {
-    /* Ocupa a tela inteira */
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    
-    /* Fundo escuro semitransparente */
+
     background-color: rgba(0, 0, 0, 0.9);
-    
-    /* Posiciona a sobreposição sobre todo o conteúdo */
+
     z-index: 1000;
-    
-    /* Centraliza a imagem */
+
     display: flex;
     align-items: center;
     justify-content: center;
-    
-    /* Esconde por padrão e usa transição */
+
     opacity: 0;
     visibility: hidden;
     transition: opacity 0.3s ease, visibility 0.3s ease;
 }
 
 .lightbox-overlay.active {
-    /* Torna visível */
     opacity: 1;
     visibility: visible;
 }
 
 .lightbox-content img {
-    /* Estilos para a imagem dentro do lightbox */
     max-width: 90%;
     max-height: 90vh;
     border-radius: 10px;
@@ -38,7 +31,6 @@
 }
 
 .lightbox-close {
-    /* Botão de fechar */
     position: absolute;
     top: 20px;
     right: 30px;
@@ -47,7 +39,7 @@
     font-weight: bold;
     cursor: pointer;
     transition: color 0.3s ease;
-    z-index: 1001; /* Garante que o botão fique em cima */
+    z-index: 1001;
 }
 
 .lightbox-close:hover {

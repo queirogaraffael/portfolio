@@ -15,26 +15,3 @@ footer p {
     justify-content: center;
     gap: 20px;
 }
-
-.footer-social a {
-    color: #888;
-    font-size: 1.2rem;
-    transition: all 0.3s ease;
-}
-
-.footer-social a:hover {
-    color: #00ffe0;
-    transform: translateY(-3px);
-}
-
-.footer-social .fa-linkedin:hover {
-    color: #0077b5;
-}
-
-.footer-social .fa-github:hover {
-    color: #fff;
-}
-
-.footer-social .fa-envelope:hover {
-    color: #00ffe0;
-}

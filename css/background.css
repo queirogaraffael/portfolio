@@ -4,7 +4,7 @@
     height: 100%;
     top: 0;
     left: 0;
-    z-index: -1; /* Garantir que fique no fundo */
+    z-index: -1;
     background-color: #000;
 }
 
@@ -14,12 +14,12 @@ body {
     background-color: transparent;
 }
 
-/* Ajuste para que o conteúdo fique acima das partículas */
-.navbar, section, footer {
+.navbar,
+section,
+footer {
     position: relative;
 }
 
-/* Fundo transparente para os elementos principais */
 .navbar {
     background-color: transparent;
 }
