@@ -36,7 +36,6 @@ html {
     scroll-behavior: smooth;
 }
 
-/* Estilos gerais para seções e containers */
 section {
     padding: 60px 20px;
 }
@@ -160,7 +159,6 @@ section {
     white-space: nowrap;
 }
 
-/* Navegação */
 nav ul {
     list-style: none;
     display: flex;
@@ -585,8 +583,6 @@ footer p {
     color: #00ffff;
     transform: translateY(-3px);
 }
-
-
 
 @media (max-width: 768px) {
     #about {
