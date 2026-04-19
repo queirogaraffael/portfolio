@@ -1,78 +1,71 @@
 [
   {
     "id": 1,
-    "title": "CineMaster API",
-    "description": "API RESTful em Java 17 e Spring Boot com DDD para gestão de cinema. Inclui sistema de pagamentos via Mercado Pago com Strategy Pattern, cache Redis, eventos assíncronos para emails, segurança com JWT e testes automatizados.",
+    "title": "CineReserve",
+    "description": "Cinema reservation system built with Java 17 and Spring Boot, designed for production from the ground up. Deployed on AWS ECS Fargate with RDS, ElastiCache, and Amazon MQ (RabbitMQ). Integrates with Mercado Pago for payments, including webhook verification with HMAC-SHA256 and full idempotency logic. Features Redis-based session management, LGPD-compliant structured logging, and a CI/CD pipeline built with GitHub Actions and Terraform.",
     "image": "assets/imagens/cinema.jpg",
-    "githubUrl": "https://github.com/queirogaraffael/cinema-management-system",
+    "githubUrl": "https://https://github.com/queirogaraffael/cine-reserve",
     "features": [
-      "Arquitetura DDD e Clean Code",
-      "Integração com Mercado Pago (PIX/Cartão)",
-      "Segurança com Spring Security e JWT",
-      "Cache com Redis e MapStruct",
-      "Testes Unitários e de Integração (JUnit 5)"
+      "AWS ECS Fargate deployment with RDS, ElastiCache, and Amazon MQ",
+      "Mercado Pago integration with webhook verification and idempotency",
+      "Redis-based session management and distributed caching",
+      "Spring Security with JWT and layered DDD architecture",
+      "CI/CD with GitHub Actions and Terraform",
+      "LGPD-compliant structured logging and Architecture Decision Records"
     ]
   },
   {
     "id": 2,
-    "title": "Gerenciador Hoteleiro Hexagonal",
-    "description": "Sistema de gestão hoteleira desenvolvido com Java 17 e Spring Boot utilizando Arquitetura Hexagonal. Implementa persistência em MongoDB, cache Redis para performance e total conteinerização com Docker.",
+    "title": "Hexagonal Hotel Manager",
+    "description": "Hotel management system built with Java 17 and Spring Boot following Hexagonal Architecture (Ports and Adapters). Implements persistence in MongoDB and PostgreSQL, distributed caching with Redis, and full containerization with Docker. Designed to keep the domain fully decoupled from infrastructure concerns.",
     "image": "assets/imagens/hotel.jpg",
-    "githubUrl": "https://github.com/queirogaraffael/gerenciador-hotel-hexagonal",
+    "githubUrl": "https://https://github.com/queirogaraffael/hotel-manager-hexagonal",
     "features": [
-      "Arquitetura Hexagonal (Ports & Adapters)",
-      "Banco de dados NoSQL (MongoDB)",
-      "Containerização com Docker",
-      "Documentação Swagger/OpenAPI",
-      "Paginação e DTOs"
+      "Hexagonal Architecture (Ports and Adapters)",
+      "PostgreSQL persistence",
+      "Distributed caching with Redis",
+      "Full containerization with Docker",
+      "Documented API with Swagger / OpenAPI"
     ]
   },
   {
     "id": 3,
-    "title": "API Automation & Quality",
-    "description": "Projeto focado em QA e DevOps para uma API de cinema. Implementação de Pipeline CI/CD no GitLab, testes de performance com k6, testes funcionais com Newman/Postman e análise de código com SonarQube.",
-    "image": "assets/imagens/test.png",
-    "githubUrl": "https://github.com/queirogaraffael/cinema-api-automation",
+    "title": "Supergestor",
+    "description": "Fullstack retail management system with a Java Spring Boot backend. Infrastructure managed entirely via Docker Compose, integrating Nginx as reverse proxy, PostgreSQL for persistence, Redis for caching, and a full observability stack with Prometheus and Grafana for real-time metrics and monitoring.",
+    "image": "assets/imagens/gestor.jpg",
+    "githubUrl": "https://github.com/queirogaraffael/super-gestor",
     "features": [
-      "Pipeline CI/CD (GitLab + AWS EC2)",
-      "Testes de Carga e Performance (k6)",
-      "Automação de Testes de API",
-      "Análise Estática de Código (Sonar)",
-      "Ambiente Dockerizado"
+      "Java Spring Boot backend with RESTful API",
+      "Docker Compose orchestration with Nginx reverse proxy",
+      "Observability stack with Prometheus and Grafana",
+      "PostgreSQL for persistence and Redis for caching"
     ]
   },
   {
     "id": 4,
-    "title": "Sistema de Gestão de Varejo",
-    "description": "Aplicação desktop para controle de estoque e financeiro desenvolvida em Java 8. Utiliza Swing para interface gráfica e Hibernate/JPA para persistência em MySQL, seguindo padrões MVC e DAO.",
-    "image": "assets/imagens/mercado.jpg",
-    "githubUrl": "https://github.com/queirogaraffael/sistema-estoque-caixa",
+    "title": "API Automation & Quality",
+    "description": "QA and DevOps project targeting a cinema API. Implements a full CI/CD pipeline on GitLab integrated with AWS EC2, non-functional testing with k6 for load and performance scenarios, functional API testing with Postman and Newman, and static code analysis with SonarQube. Entire QA environment is containerized with Docker.",
+    "image": "assets/imagens/test.png",
+    "githubUrl": "https://github.com/queirogaraffael/cinema-api-automation",
     "features": [
-      "Interface Gráfica Swing",
-      "Persistência com Hibernate/JPA",
-      "Padrões de Projeto MVC e Factory",
-      "Controle de Estoque e Fluxo de Caixa"
+      "CI/CD pipeline on GitLab CI integrated with AWS EC2",
+      "Non-functional testing with k6 (load and performance)",
+      "Functional API testing with Postman and Newman",
+      "Static code analysis with SonarQube",
+      "Dockerized QA environment"
     ]
   },
   {
     "id": 5,
-    "title": "Data Structures & Algorithms",
-    "description": "Repositório dedicado ao estudo e implementação de estruturas de dados e algoritmos clássicos em Java. Inclui resoluções de desafios técnicos do LeetCode, HackerRank e Beecrowd.",
-    "image": "assets/imagens/algorithms.jpg",
-    "githubUrl": "https://github.com/queirogaraffael/data-structures-algorithms",
+    "title": "Retail Management System",
+    "description": "Desktop application for inventory and financial control built with Java 8. Uses Swing for the graphical interface and Hibernate/JPA for persistence in MySQL, following MVC and DAO patterns. Represents an early project focused on core Java fundamentals and persistent data management.",
+    "image": "assets/imagens/mercado.jpg",
+    "githubUrl": "https://github.com/queirogaraffael/sistema-estoque-caixa",
     "features": [
-      "Implementação de Algoritmos Clássicos",
-      "Estruturas de Dados Customizadas",
-      "Resolução de Problemas de Lógica",
-      "Foco em Fundamentos de Ciência da Computação"
+      "Java Swing graphical interface",
+      "Hibernate / JPA persistence with MySQL",
+      "MVC and DAO design patterns",
+      "Inventory and cash flow control"
     ]
-  },
-  {
-    "id": 6,
-    "title": "Supergestor",
-    "description": "",
-    "image": "assets/imagens/gestor.jpg",
-    "githubUrl": "https://github.com/queirogaraffael/super-gestor",
-    "features": []
   }
 ]

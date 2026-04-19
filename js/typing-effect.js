@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', function () {
-    const text = "Focusing on scalable architectures, CI/CD, and cloud technologies.";
+    const text = "Building reliable backend systems with Java, Spring Boot, and AWS.";
     const typingText = document.getElementById('typing-text');
     let index = 0;
     let isDeleting = false;
