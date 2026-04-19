@@ -145,7 +145,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         <h3>${project.title}</h3>
         <p>${project.description}</p>
         <div class="project-links">
-          <a href="#" target="_blank" class="btn-project">Ver Projeto</a>
+          <a href="${project.githubUrl}" target="_blank" class="btn-project"><i class="fab fa-github"></i> Ver no GitHub</a>
           <button class="btn-project btn-details">Detalhes</button>
         </div>
       `;

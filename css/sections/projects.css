@@ -271,12 +271,12 @@
 }
 
 .btn.modal-github {
-  background-color: #24292e;
+  background-color: #3498db;
   color: #fff;
 }
 
 .btn.modal-github:hover {
-  background-color: #444;
+  background-color: #2980b9;
 }
 
 .btn.modal-visit {

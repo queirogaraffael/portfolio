@@ -2,9 +2,9 @@
   {
     "id": 1,
     "title": "CineReserve",
-    "description": "Cinema reservation system built with Java 17 and Spring Boot, designed for production from the ground up. Deployed on AWS ECS Fargate with RDS, ElastiCache, and Amazon MQ (RabbitMQ). Integrates with Mercado Pago for payments, including webhook verification with HMAC-SHA256 and full idempotency logic. Features Redis-based session management, LGPD-compliant structured logging, and a CI/CD pipeline built with GitHub Actions and Terraform.",
+    "description": "Cinema reservation system built with Java 17 and Spring Boot, designed for production from the ground up. Deployed on AWS ECS Fargate with RDS, ElastiCache, and Amazon MQ (RabbitMQ). Integrates with Mercado Pago for payments, including webhook verification and full idempotency logic. Features Redis-based session management, LGPD-compliant structured logging, and a CI/CD pipeline built with GitHub Actions and Terraform.",
     "image": "assets/imagens/cinema.jpg",
-    "githubUrl": "https://https://github.com/queirogaraffael/cine-reserve",
+    "githubUrl": "https://github.com/queirogaraffael/cine-reserve",
     "features": [
       "AWS ECS Fargate deployment with RDS, ElastiCache, and Amazon MQ",
       "Mercado Pago integration with webhook verification and idempotency",
@@ -19,7 +19,7 @@
     "title": "Hexagonal Hotel Manager",
     "description": "Hotel management system built with Java 17 and Spring Boot following Hexagonal Architecture (Ports and Adapters). Implements persistence in MongoDB and PostgreSQL, distributed caching with Redis, and full containerization with Docker. Designed to keep the domain fully decoupled from infrastructure concerns.",
     "image": "assets/imagens/hotel.jpg",
-    "githubUrl": "https://https://github.com/queirogaraffael/hotel-manager-hexagonal",
+    "githubUrl": "https://github.com/queirogaraffael/hotel-manager-hexagonal",
     "features": [
       "Hexagonal Architecture (Ports and Adapters)",
       "PostgreSQL persistence",
@@ -30,7 +30,7 @@
   },
   {
     "id": 3,
-    "title": "Supergestor",
+    "title": "SuperManager",
     "description": "Fullstack retail management system with a Java Spring Boot backend. Infrastructure managed entirely via Docker Compose, integrating Nginx as reverse proxy, PostgreSQL for persistence, Redis for caching, and a full observability stack with Prometheus and Grafana for real-time metrics and monitoring.",
     "image": "assets/imagens/gestor.jpg",
     "githubUrl": "https://github.com/queirogaraffael/super-gestor",
