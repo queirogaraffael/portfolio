@@ -71,14 +71,14 @@ document.addEventListener('DOMContentLoaded', async () => {
       visibleCards = 1;
     }
   }
-  
+
   prevButton.addEventListener('click', () => {
-    currentIndex -= visibleCards;
+    currentIndex += visibleCards;
     updateCarousel();
   });
 
   nextButton.addEventListener('click', () => {
-    currentIndex += visibleCards;
+    currentIndex -= visibleCards;
     updateCarousel();
   });
 
@@ -128,7 +128,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       const projectCard = document.createElement('div');
       projectCard.classList.add('project-card');
       projectCard.dataset.projectId = project.id;
-      
+
       projectCard.innerHTML = `
         <img src="${project.image}" alt="${project.title}" />
         <h3>${project.title}</h3>
@@ -140,15 +140,15 @@ document.addEventListener('DOMContentLoaded', async () => {
       `;
       carouselTrack.appendChild(projectCard);
     });
-    
+
     projectCards = document.querySelectorAll('#projetos .project-card');
-    
+
     document.querySelectorAll('.btn-details').forEach(button => {
       button.addEventListener('click', (event) => {
         const card = event.target.closest('.project-card');
         const projectId = parseInt(card.dataset.projectId, 10);
         const project = projectsData.find(p => p.id === projectId);
-        
+
         if (project) {
           openModal(project);
         }
@@ -168,7 +168,7 @@ document.addEventListener('DOMContentLoaded', async () => {
       carouselTrack.innerHTML = '<p>Não foi possível carregar os projetos. Tente novamente mais tarde.</p>';
     }
   }
-  
+
   function initCarousel() {
     calculateVisibleCards();
     createIndicators();
