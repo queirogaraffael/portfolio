@@ -29,12 +29,17 @@
 
 .notion-text p {
     margin-bottom: 1rem;
+    color: #bfc9d1;
 }
 
 .notion-features {
     list-style: disc inside;
     margin-bottom: 1.5rem;
     padding-left: 0;
+}
+
+.notion-features li {
+    color: #bfc9d1;
 }
 
 .notion-btn {
