@@ -165,10 +165,17 @@
 }
 
 @media (max-width: 768px) {
+    #home {
+        /* Compensa a altura do flex para empurrar o centro visual mais para cima */
+        padding-bottom: 10vh;
+    }
+
     #home .container {
         margin-left: 20px;
         margin-right: 20px;
         text-align: center;
+        /* Reduz o espaço vago entre a navbar e o conteúdo empurrando o container para cima (simulando redução de padding-top) */
+        margin-top: -60px;
     }
 
     #home .name-title {
