@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 
 <head>
   <meta charset="UTF-8" />
@@ -16,7 +16,7 @@
   <link rel="icon" href="assets/imagens/favicon.png" type="image/png" />
 
   <meta name="description"
-    content="Portfólio de Raffael Queiroga - Desenvolvedor Backend especializado em Java, Spring e práticas DevOps. Experiência com APIs, Docker, CI/CD e AWS." />
+    content="Raffael Queiroga's Portfolio - Backend Developer specialized in Java, Spring, and DevOps practices. Experience with APIs, Docker, CI/CD, and AWS." />
 
   <link rel="stylesheet" href="css/styles.css" />
 
@@ -25,37 +25,48 @@
 <body>
   <div id="particles-js"></div>
 
-  <a href="#navbar" class="btn-topo" id="btnTopo">Voltar ao topo</a>
+  <a href="#navbar" class="btn-topo" id="btnTopo" data-i18n="backToTop">Back to top</a>
 
   <header class="navbar">
     <div class="logo">
       <h1>Raffael Queiroga</h1>
     </div>
 
-    <div class="menu-toggle">
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
+    <div class="navbar-right">
+      <nav>
+        <div class="navbar-overlay"></div>
+        <ul>
+          <li><a href="#home" data-i18n="nav.home">Home</a></li>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+          <li><a href="#projetos" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#notion" data-i18n="nav.notion">Notion</a></li>
+          <li><a href="#experience" data-i18n="nav.experience">Experiences</a></li>
+        </ul>
+      </nav>
 
-    <nav>
-      <div class="navbar-overlay"></div>
-      <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projetos">Projects</a></li>
-        <li><a href="#notion">Notion</a></li>
-        <li><a href="#experience">Experiences</a></li>
-      </ul>
-    </nav>
+      <div class="lang-switcher" role="group" aria-label="Language selector">
+        <i class="fas fa-globe lang-icon" aria-hidden="true"></i>
+        <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true" title="English">EN</button>
+        <span class="lang-divider">|</span>
+        <button type="button" class="lang-btn" data-lang="pt" aria-pressed="false" title="Português">PT</button>
+        <span class="lang-divider">|</span>
+        <button type="button" class="lang-btn" data-lang="de" aria-pressed="false" title="Deutsch">DE</button>
+      </div>
+
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
   </header>
 
   <main>
 
     <section id="home">
       <div class="container">
-        <div class="role-tag">
+        <div class="role-tag" data-i18n="home.roleTag">
           Backend Developer · Java & Spring Boot · AWS
         </div>
 
@@ -63,7 +74,7 @@
 
         <p id="typing-text" class="tagline"></p>
 
-        <p class="certification">
+        <p class="certification" data-i18n-html="home.certification">
           <i class="fab fa-aws"></i> 1x AWS Certified
         </p>
 
@@ -89,7 +100,7 @@
 
     <section id="about">
       <div class="container">
-        <h2 class="title">About Me</h2>
+        <h2 class="title" data-i18n="about.title">About Me</h2>
         <div class="about-content">
           <div class="about-image-container">
             <a href="#" id="open-lightbox-link">
@@ -98,7 +109,7 @@
           </div>
           <div class="about-text">
 
-            <p>
+            <p data-i18n-html="about.p1">
               My name is <strong>Raffael Queiroga</strong>, and I am a
               <strong>backend developer</strong> focused on the
               <strong>Java and Spring Boot</strong> ecosystem, with a background
@@ -111,7 +122,7 @@
               contributed to the analytical mindset I bring to engineering
               problems today.
             </p>
-            <p>
+            <p data-i18n-html="about.p2">
               I build and maintain backend systems using
               <strong>Spring Boot</strong>, <strong>Docker</strong>, and
               <strong>AWS</strong>, with attention to
@@ -122,7 +133,7 @@
               <strong>failure handling</strong>, concerns I treat as
               first-class, not afterthoughts.
             </p>
-            <p>
+            <p data-i18n-html="about.p3">
               I also maintain a technical engineering portfolio on
               <strong>Notion</strong>, where I document real decisions and
               problems encountered during development. It is organized around
@@ -133,7 +144,7 @@
               the context, options considered, and rationale behind architectural
               choices made before or during implementation.
             </p>
-            <p>
+            <p data-i18n-html="about.p4">
               I communicate professionally in <strong>English (B2)</strong> and
               am continuously developing my <strong>German (B1)</strong>. Outside
               of work, I find balance through <strong>horseback riding</strong>
@@ -158,8 +169,8 @@
 
     <section id="skills">
       <div class="container">
-        <h2 class="title">Technical Skills</h2>
-        <p class="skills-subtitle">
+        <h2 class="title" data-i18n="skills.title">Technical Skills</h2>
+        <p class="skills-subtitle" data-i18n="skills.subtitle">
           My expertise spans across multiple areas
         </p>
 
@@ -169,8 +180,8 @@
               <i class="fas fa-code"></i>
             </div>
             <div class="skill-content">
-              <h3>Back-end Development</h3>
-              <p>Java ecosystem, APIs, and messaging</p>
+              <h3 data-i18n="skills.backendTitle">Back-end Development</h3>
+              <p data-i18n="skills.backendDesc">Java ecosystem, APIs, and messaging</p>
               <ul>
                 <li>Java</li>
                 <li>Spring Boot</li>
@@ -190,8 +201,8 @@
               <i class="fas fa-database"></i>
             </div>
             <div class="skill-content">
-              <h3>Database Management</h3>
-              <p>Relational and non-relational databases</p>
+              <h3 data-i18n="skills.dbTitle">Database Management</h3>
+              <p data-i18n="skills.dbDesc">Relational and non-relational databases</p>
               <ul>
                 <li>PostgreSQL</li>
                 <li>MySQL</li>
@@ -208,8 +219,8 @@
               <i class="fas fa-server"></i>
             </div>
             <div class="skill-content">
-              <h3>DevOps & Cloud</h3>
-              <p>Infrastructure, automation, and cloud</p>
+              <h3 data-i18n="skills.devopsTitle">DevOps & Cloud</h3>
+              <p data-i18n="skills.devopsDesc">Infrastructure, automation, and cloud</p>
               <ul>
                 <li>AWS</li>
                 <li>Docker</li>
@@ -227,8 +238,8 @@
               <i class="fas fa-vial"></i>
             </div>
             <div class="skill-content">
-              <h3>Testing & Quality</h3>
-              <p>Automated testing and quality assurance</p>
+              <h3 data-i18n="skills.testingTitle">Testing & Quality</h3>
+              <p data-i18n="skills.testingDesc">Automated testing and quality assurance</p>
               <ul>
                 <li>JUnit 5</li>
                 <li>Mockito</li>
@@ -246,7 +257,7 @@
     </section>
 
     <section id="projetos">
-      <h2 class="title">Projects</h2>
+      <h2 class="title" data-i18n="projects.title">Projects</h2>
       <div class="carousel-container">
         <div class="carousel-track" id="project-track"></div>
         <button class="carousel-button prev">&#10094;</button>
@@ -257,22 +268,22 @@
 
     <div id="project-modal" class="project-modal">
       <div class="modal-content">
-        <button class="close-modal" id="closeModalBtn" aria-label="Fechar">
+        <button class="close-modal" id="closeModalBtn" aria-label="Close" data-i18n-aria="projects.closeAria">
           &times;
         </button>
         <div class="modal-image-container">
           <img id="modalProjectImage" src="" alt="Thumbnail do projeto" />
         </div>
-        <h2 id="modalProjectTitle">Detalhes do Projeto</h2>
+        <h2 id="modalProjectTitle">Project Details</h2>
         <p id="modalProjectDescription"></p>
-        <h3>Key Features</h3>
+        <h3 data-i18n="projects.keyFeatures">Key Features</h3>
         <ul id="modalProjectFeatures" class="modal-features"></ul>
         <div class="modal-actions">
           <a id="modalGithubBtn" href="#" target="_blank" class="btn modal-github">
-            <i class="fab fa-github"></i> Ver no GitHub
+            <i class="fab fa-github"></i> <span data-i18n="projects.viewGithub">View on GitHub</span>
           </a>
           <a id="modalVisitBtn" href="#" target="_blank" class="btn modal-visit">
-            <i class="fas fa-external-link-alt"></i> Visitar Projeto
+            <i class="fas fa-external-link-alt"></i> <span data-i18n="projects.visitProject">Visit Project</span>
           </a>
         </div>
       </div>
@@ -280,7 +291,7 @@
 
     <section id="notion">
       <div class="container notion-container">
-        <h2 class="title">Notion</h2>
+        <h2 class="title" data-i18n="notion.title">Notion</h2>
         <div class="notion-content">
           <div class="notion-image-container">
             <div class="notion-carousel">
@@ -289,10 +300,10 @@
                 <img src="assets/imagens/notion2.png" alt="Meu Notion Workspace 2" class="notion-image" />
                 <img src="assets/imagens/notion3.png" alt="Meu Notion Workspace 3" class="notion-image" />
               </div>
-              <button class="carousel-arrow prev" aria-label="Imagem anterior">
+              <button class="carousel-arrow prev" aria-label="Previous image" data-i18n-aria="notion.prevAria">
                 <i class="fas fa-chevron-left"></i>
               </button>
-              <button class="carousel-arrow next" aria-label="Próxima imagem">
+              <button class="carousel-arrow next" aria-label="Next image" data-i18n-aria="notion.nextAria">
                 <i class="fas fa-chevron-right"></i>
               </button>
               <div class="carousel-dots">
@@ -305,13 +316,13 @@
 
           <div class="notion-text">
 
-            <p>
+            <p data-i18n-html="notion.p1">
               My Notion workspace functions as a <strong>technical engineering portfolio</strong>,
               a living record of decisions made, problems solved, and concepts studied throughout
               my development as a backend engineer. It is organized around two main tracks:
             </p>
             <ul class="notion-features">
-              <li>
+              <li data-i18n-html="notion.li1">
                 <strong>From the Trenches</strong> — engineering diary with two formats:
                 <strong>Trench entries</strong>, which document real bugs, non-obvious design decisions,
                 and lessons learned during active development; and <strong>Architecture Decision Records
@@ -320,19 +331,19 @@
                 made before or during implementation. Together, they cover two axes: reactive problem-solving
                 and proactive architectural thinking.
               </li>
-              <li>
+              <li data-i18n-html="notion.li2">
                 <strong>Technical references</strong> — curated notes on Java, Spring Boot,
                 AWS, Docker, Terraform, testing practices, software architecture, and
                 relational and non-relational databases.
               </li>
             </ul>
-            <p>
+            <p data-i18n="notion.p2">
               The goal is not just to store knowledge, but to build a transparent record of
               how I think and solve problems as an engineer.
             </p>
 
             <a href="https://raffaelqueiroga.notion.site/1cb0fc66429948f7bf8134da3c85a0be?v=1ac98b3a21b44abd8e14c047d9833407&pvs=4"
-              class="btn notion-btn" target="_blank">
+              class="btn notion-btn" target="_blank" data-i18n="notion.btn">
               Access Notion
             </a>
           </div>
@@ -343,39 +354,39 @@
 
     <section id="experience">
       <div class="container">
-        <h2 class="title">Professional Experiences</h2>
+        <h2 class="title" data-i18n="experience.title">Professional Experiences</h2>
         <div class="experience-list">
 
           <div class="experience-item">
             <div class="experience-header">
               <h3><strong>Compass.UOL</strong></h3>
-              <p class="role">
+              <p class="role" data-i18n-html="experience.compassRole">
                 <em>Software Quality Engineer · Internship</em> (Sep 2024 – Feb 2025)
               </p>
             </div>
             <ul class="experience-details">
-              <li>
+              <li data-i18n-html="experience.compassLi1">
                 Designed and executed <strong>load and stress tests</strong> using
                 <strong>k6</strong> and <strong>JMeter</strong>, with results visualized
                 through real-time <strong>Grafana</strong> dashboards.
               </li>
-              <li>
+              <li data-i18n-html="experience.compassLi2">
                 Automated <strong>REST API functional tests</strong> with
                 <strong>Postman</strong> and <strong>Newman</strong>, integrated into
                 <strong>GitLab CI/CD</strong> pipelines targeting services hosted on
                 <strong>AWS EC2</strong>.
               </li>
-              <li>
+              <li data-i18n-html="experience.compassLi3">
                 Developed <strong>unit and integration test suites</strong> in
                 <strong>JavaScript</strong> using <strong>Mocha</strong> and
                 <strong>Chai</strong> under a <strong>TDD</strong> approach.
               </li>
-              <li>
+              <li data-i18n-html="experience.compassLi4">
                 Reduced technical debt through <strong>static analysis</strong> with
                 <strong>SonarQube</strong> and standardized QA environments using
                 <strong>Docker</strong> for environment parity and isolation.
               </li>
-              <li>
+              <li data-i18n-html="experience.compassLi5">
                 Managed test cycles and user stories in <strong>Jira</strong> within
                 <strong>Scrum/Kanban</strong> workflows, producing test plans and
                 traceability matrices.
@@ -390,7 +401,7 @@
   </main>
 
   <footer>
-    <p>© 2026 Raffael Queiroga. All rights reserved.</p>
+    <p data-i18n="footer.copyright">© 2026 Raffael Queiroga. All rights reserved.</p>
     <div class="footer-social">
       <a href="https://www.linkedin.com/in/raffaelqueiroga" target="_blank" class="social-icon" aria-label="LinkedIn">
         <i class="fab fa-linkedin"></i>
@@ -398,7 +409,7 @@
       <a href="https://github.com/queirogaraffael" target="_blank" class="social-icon" aria-label="GitHub">
         <i class="fab fa-github"></i>
       </a>
-      <a href="mailto:raffaelquegaa@gmail.com" class="social-icon" aria-label="Email">
+      <a href="mailto:raffaelquegaa@gmail.com" target="_blank" class="social-icon" aria-label="Email">
         <i class="fas fa-envelope"></i>
       </a>
     </div>
@@ -406,11 +417,12 @@
 
   <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js" defer></script>
   <script src="js/particles-config.js" defer></script>
+  <script src="js/i18n.js" defer></script>
   <script src="js/typing-effect.js" defer></script>
   <script src="js/navbar-full.js" defer></script>
   <script src="js/notion-carousel.js" defer></script>
   <script src="js/back-to-top.js" defer></script>
-  <script src="js/projetos.js?v=3" type="module"></script>
+  <script src="js/projetos.js?v=4" type="module"></script>
   <script src="js/lightbox.js" defer></script>
 </body>
 

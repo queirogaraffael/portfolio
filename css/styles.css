@@ -140,6 +140,7 @@ section {
     padding: 20px;
     display: flex;
     justify-content: space-between;
+    align-items: center;
     top: 0;
     left: 0;
     width: 100%;
@@ -159,12 +160,20 @@ section {
     white-space: nowrap;
 }
 
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    padding-right: 40px;
+}
+
 nav ul {
     list-style: none;
     display: flex;
+    align-items: center;
     gap: 30px;
     margin: 0;
-    padding-right: 40px;
+    padding-right: 0;
 }
 
 nav ul li a {
@@ -176,6 +185,50 @@ nav ul li a {
 
 nav ul li a:hover {
     color: #00ffff;
+}
+
+.lang-switcher {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 20px;
+    padding: 4px 12px;
+}
+
+.lang-icon {
+    color: #888;
+    font-size: 13px;
+    margin-right: 2px;
+}
+
+.lang-btn {
+    background: transparent;
+    border: none;
+    color: #aaa;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    padding: 2px 4px;
+    border-radius: 4px;
+    transition: color 0.25s ease, transform 0.2s ease;
+}
+
+.lang-btn:hover {
+    color: #fff;
+}
+
+.lang-btn.active {
+    color: #00ffff;
+}
+
+.lang-divider {
+    color: rgba(255, 255, 255, 0.2);
+    font-size: 12px;
+    user-select: none;
 }
 
 .menu-toggle {
@@ -197,6 +250,11 @@ nav ul li a:hover {
 }
 
 @media (max-width: 768px) {
+    .navbar-right {
+        padding-right: 0;
+        gap: 14px;
+    }
+
     .menu-toggle {
         display: flex;
         z-index: 1003;
@@ -220,6 +278,7 @@ nav ul li a:hover {
 
     nav ul {
         flex-direction: column;
+        align-items: flex-start;
         gap: 20px;
         padding: 0;
         position: relative;
@@ -231,6 +290,16 @@ nav ul li a:hover {
         padding: 10px 0;
         position: relative;
         z-index: 1003;
+    }
+
+    .lang-switcher {
+        padding: 4px 10px;
+        gap: 4px;
+    }
+
+    .lang-btn {
+        font-size: 12px;
+        padding: 2px 3px;
     }
 
     .navbar-overlay {
@@ -261,6 +330,20 @@ nav ul li a:hover {
 
     .menu-toggle.active span:nth-child(3) {
         transform: translateY(-9px) rotate(-45deg);
+    }
+}
+
+@media (max-width: 420px) {
+    .logo {
+        margin-left: 0;
+    }
+
+    .logo h1 {
+        font-size: 19px;
+    }
+
+    .lang-icon {
+        display: none;
     }
 }
 
