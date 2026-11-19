@@ -12,7 +12,45 @@
       "Spring Security with JWT and layered DDD architecture",
       "CI/CD with GitHub Actions and Terraform",
       "LGPD-compliant structured logging and Architecture Decision Records"
-    ]
+    ],
+    "i18n": {
+      "en": {
+        "title": "CineReserve",
+        "description": "Cinema reservation system built with Java 17 and Spring Boot, designed for production from the ground up. Deployed on AWS ECS Fargate with RDS, ElastiCache, and Amazon MQ (RabbitMQ). Integrates with Mercado Pago for payments, including webhook verification and full idempotency logic. Features Redis-based session management, LGPD-compliant structured logging, and a CI/CD pipeline built with GitHub Actions and Terraform.",
+        "features": [
+          "AWS ECS Fargate deployment with RDS, ElastiCache, and Amazon MQ",
+          "Mercado Pago integration with webhook verification and idempotency",
+          "Redis-based session management and distributed caching",
+          "Spring Security with JWT and layered DDD architecture",
+          "CI/CD with GitHub Actions and Terraform",
+          "LGPD-compliant structured logging and Architecture Decision Records"
+        ]
+      },
+      "pt": {
+        "title": "CineReserve",
+        "description": "Sistema de reserva de cinema construído com Java 17 e Spring Boot, projetado para produção desde a base. Implantado na AWS ECS Fargate com RDS, ElastiCache e Amazon MQ (RabbitMQ). Integra-se ao Mercado Pago para pagamentos, incluindo verificação de webhooks e lógica completa de idempotência. Conta com gerenciamento de sessão via Redis, logs estruturados em conformidade com a LGPD e pipeline de CI/CD construído com GitHub Actions e Terraform.",
+        "features": [
+          "Deploy na AWS ECS Fargate com RDS, ElastiCache e Amazon MQ",
+          "Integração com Mercado Pago com verificação de webhook e idempotência",
+          "Gerenciamento de sessão e cache distribuído com Redis",
+          "Spring Security com JWT e arquitetura DDD em camadas",
+          "CI/CD com GitHub Actions e Terraform",
+          "Logs estruturados em conformidade com a LGPD e Architecture Decision Records"
+        ]
+      },
+      "de": {
+        "title": "CineReserve",
+        "description": "Kinoreservierungssystem, entwickelt mit Java 17 und Spring Boot und von Grund auf für den Produktionseinsatz konzipiert. Bereitgestellt auf AWS ECS Fargate mit RDS, ElastiCache und Amazon MQ (RabbitMQ). Integriert Mercado Pago für Zahlungen, einschließlich Webhook-Verifizierung und vollständiger Idempotenz-Logik. Bietet Redis-basiertes Session-Management, Datenschutz-konformes strukturiertes Logging (LGPD) sowie eine CI/CD-Pipeline mit GitHub Actions und Terraform.",
+        "features": [
+          "AWS ECS Fargate-Deployment mit RDS, ElastiCache und Amazon MQ",
+          "Mercado-Pago-Integration mit Webhook-Verifizierung und Idempotenz",
+          "Redis-basiertes Session-Management und verteiltes Caching",
+          "Spring Security mit JWT und mehrschichtiger DDD-Architektur",
+          "CI/CD mit GitHub Actions und Terraform",
+          "Datenschutzkonformes strukturiertes Logging und Architecture Decision Records"
+        ]
+      }
+    }
   },
   {
     "id": 2,
@@ -26,7 +64,42 @@
       "Distributed caching with Redis",
       "Full containerization with Docker",
       "Documented API with Swagger / OpenAPI"
-    ]
+    ],
+    "i18n": {
+      "en": {
+        "title": "Hexagonal Hotel Manager",
+        "description": "Hotel management system built with Java 17 and Spring Boot following Hexagonal Architecture (Ports and Adapters). Implements persistence in MongoDB and PostgreSQL, distributed caching with Redis, and full containerization with Docker. Designed to keep the domain fully decoupled from infrastructure concerns.",
+        "features": [
+          "Hexagonal Architecture (Ports and Adapters)",
+          "PostgreSQL persistence",
+          "Distributed caching with Redis",
+          "Full containerization with Docker",
+          "Documented API with Swagger / OpenAPI"
+        ]
+      },
+      "pt": {
+        "title": "Hexagonal Hotel Manager",
+        "description": "Sistema de gerenciamento hoteleiro construído com Java 17 e Spring Boot seguindo a Arquitetura Hexagonal (Ports and Adapters). Implementa persistência em MongoDB e PostgreSQL, cache distribuído com Redis e conteinerização completa com Docker. Projetado para manter o domínio totalmente desacoplado das preocupações de infraestrutura.",
+        "features": [
+          "Arquitetura Hexagonal (Ports and Adapters)",
+          "Persistência com PostgreSQL",
+          "Cache distribuído com Redis",
+          "Conteinerização completa com Docker",
+          "API documentada com Swagger / OpenAPI"
+        ]
+      },
+      "de": {
+        "title": "Hexagonal Hotel Manager",
+        "description": "Hotelmanagementsystem, entwickelt mit Java 17 und Spring Boot nach der Hexagonalen Architektur (Ports and Adapters). Implementiert Persistenz in MongoDB und PostgreSQL, verteiltes Caching mit Redis und vollständige Containerisierung mit Docker. Entwickelt, um die Domäne vollständig von der Infrastruktur zu entkoppeln.",
+        "features": [
+          "Hexagonale Architektur (Ports and Adapters)",
+          "PostgreSQL-Persistenz",
+          "Verteiltes Caching mit Redis",
+          "Vollständige Containerisierung mit Docker",
+          "Dokumentierte API mit Swagger / OpenAPI"
+        ]
+      }
+    }
   },
   {
     "id": 3,
@@ -39,7 +112,39 @@
       "Docker Compose orchestration with Nginx reverse proxy",
       "Observability stack with Prometheus and Grafana",
       "PostgreSQL for persistence and Redis for caching"
-    ]
+    ],
+    "i18n": {
+      "en": {
+        "title": "SuperManager",
+        "description": "Fullstack retail management system with a Java Spring Boot backend. Infrastructure managed entirely via Docker Compose, integrating Nginx as reverse proxy, PostgreSQL for persistence, Redis for caching, and a full observability stack with Prometheus and Grafana for real-time metrics and monitoring.",
+        "features": [
+          "Java Spring Boot backend with RESTful API",
+          "Docker Compose orchestration with Nginx reverse proxy",
+          "Observability stack with Prometheus and Grafana",
+          "PostgreSQL for persistence and Redis for caching"
+        ]
+      },
+      "pt": {
+        "title": "SuperManager",
+        "description": "Sistema fullstack de gestão de varejo com backend em Java Spring Boot. Infraestrutura gerenciada inteiramente via Docker Compose, integrando Nginx como proxy reverso, PostgreSQL para persistência, Redis para cache e uma stack completa de observabilidade com Prometheus e Grafana para métricas e monitoramento em tempo real.",
+        "features": [
+          "Backend Java Spring Boot com API RESTful",
+          "Orquestração Docker Compose com proxy reverso Nginx",
+          "Stack de observabilidade com Prometheus e Grafana",
+          "PostgreSQL para persistência e Redis para cache"
+        ]
+      },
+      "de": {
+        "title": "SuperManager",
+        "description": "Fullstack-Einzelhandelsmanagementsystem mit einem Java-Spring-Boot-Backend. Die Infrastruktur wird vollständig über Docker Compose verwaltet und integriert Nginx als Reverse Proxy, PostgreSQL für die Persistenz, Redis für das Caching sowie einen vollständigen Observability-Stack mit Prometheus und Grafana für Echtzeit-Metriken und Monitoring.",
+        "features": [
+          "Java Spring Boot Backend mit RESTful API",
+          "Docker-Compose-Orchestrierung mit Nginx Reverse Proxy",
+          "Observability-Stack mit Prometheus und Grafana",
+          "PostgreSQL für Persistenz und Redis für Caching"
+        ]
+      }
+    }
   },
   {
     "id": 4,
@@ -53,7 +158,42 @@
       "Functional API testing with Postman and Newman",
       "Static code analysis with SonarQube",
       "Dockerized QA environment"
-    ]
+    ],
+    "i18n": {
+      "en": {
+        "title": "API Automation & Quality",
+        "description": "QA and DevOps project targeting a cinema API. Implements a full CI/CD pipeline on GitLab integrated with AWS EC2, non-functional testing with k6 for load and performance scenarios, functional API testing with Postman and Newman, and static code analysis with SonarQube. Entire QA environment is containerized with Docker.",
+        "features": [
+          "CI/CD pipeline on GitLab CI integrated with AWS EC2",
+          "Non-functional testing with k6 (load and performance)",
+          "Functional API testing with Postman and Newman",
+          "Static code analysis with SonarQube",
+          "Dockerized QA environment"
+        ]
+      },
+      "pt": {
+        "title": "Automação & Qualidade de API",
+        "description": "Projeto de QA e DevOps voltado para uma API de cinema. Implementa um pipeline completo de CI/CD no GitLab integrado à AWS EC2, testes não-funcionais com k6 para cenários de carga e performance, testes funcionais de API com Postman e Newman, e análise estática de código com SonarQube. Todo o ambiente de QA é conteinerizado com Docker.",
+        "features": [
+          "Pipeline de CI/CD no GitLab CI integrado com AWS EC2",
+          "Testes não-funcionais com k6 (carga e performance)",
+          "Testes funcionais de API com Postman e Newman",
+          "Análise estática de código com SonarQube",
+          "Ambiente de QA conteinerizado com Docker"
+        ]
+      },
+      "de": {
+        "title": "API-Automatisierung & Qualität",
+        "description": "QA- und DevOps-Projekt für eine Kino-API. Implementiert eine vollständige CI/CD-Pipeline auf GitLab mit AWS-EC2-Integration, nicht-funktionale Tests mit k6 für Last- und Performance-Szenarien, funktionale API-Tests mit Postman und Newman sowie statische Codeanalyse mit SonarQube. Die gesamte QA-Umgebung ist mit Docker containerisiert.",
+        "features": [
+          "CI/CD-Pipeline auf GitLab CI integriert mit AWS EC2",
+          "Nicht-funktionale Tests mit k6 (Last und Performance)",
+          "Funktionale API-Tests mit Postman und Newman",
+          "Statische Codeanalyse mit SonarQube",
+          "Dockerisierte QA-Umgebung"
+        ]
+      }
+    }
   },
   {
     "id": 5,
@@ -66,6 +206,38 @@
       "Hibernate / JPA persistence with MySQL",
       "MVC and DAO design patterns",
       "Inventory and cash flow control"
-    ]
+    ],
+    "i18n": {
+      "en": {
+        "title": "Retail Management System",
+        "description": "Desktop application for inventory and financial control built with Java 8. Uses Swing for the graphical interface and Hibernate/JPA for persistence in MySQL, following MVC and DAO patterns. Represents an early project focused on core Java fundamentals and persistent data management.",
+        "features": [
+          "Java Swing graphical interface",
+          "Hibernate / JPA persistence with MySQL",
+          "MVC and DAO design patterns",
+          "Inventory and cash flow control"
+        ]
+      },
+      "pt": {
+        "title": "Sistema de Gestão Comercial",
+        "description": "Aplicação desktop para controle de estoque e financeiro construída com Java 8. Utiliza Swing para a interface gráfica e Hibernate/JPA para persistência em MySQL, seguindo os padrões MVC e DAO. Representa um projeto inicial focado nos fundamentos da linguagem Java e gerenciamento de dados persistentes.",
+        "features": [
+          "Interface gráfica com Java Swing",
+          "Persistência Hibernate / JPA com MySQL",
+          "Padrões de projeto MVC e DAO",
+          "Controle de estoque e fluxo de caixa"
+        ]
+      },
+      "de": {
+        "title": "Warenwirtschaftssystem",
+        "description": "Desktop-Anwendung für Bestands- und Finanzkontrolle, entwickelt mit Java 8. Nutzt Swing für die grafische Benutzeroberfläche und Hibernate/JPA für die Persistenz in MySQL nach den Entwurfsmustern MVC und DAO. Repräsentiert ein frühes Projekt mit Fokus auf Kernkonzepte von Java und persistente Datenverwaltung.",
+        "features": [
+          "Grafische Benutzeroberfläche mit Java Swing",
+          "Hibernate / JPA Persistenz mit MySQL",
+          "MVC- und DAO-Entwurfsmuster",
+          "Bestands- und Cashflow-Kontrolle"
+        ]
+      }
+    }
   }
 ]

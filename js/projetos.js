@@ -21,6 +21,29 @@ document.addEventListener('DOMContentLoaded', async () => {
   let cardMargin = 0;
   let projectCards = [];
   let projectsData = [];
+  let activeModalProjectId = null;
+
+  function getCurrentLang() {
+    return (window.i18n && window.i18n.getCurrentLang()) || window.currentLang || 'en';
+  }
+
+  function getLocalizedProject(project) {
+    const lang = getCurrentLang();
+    const localized = project.i18n && project.i18n[lang];
+    return {
+      ...project,
+      title: localized ? localized.title : project.title,
+      description: localized ? localized.description : project.description,
+      features: localized ? localized.features : project.features
+    };
+  }
+
+  function getUiText(key, fallback) {
+    if (window.i18n && typeof window.i18n.t === 'function') {
+      return window.i18n.t(key) || fallback;
+    }
+    return fallback;
+  }
 
   function createIndicators() {
     indicatorsContainer.innerHTML = '';
@@ -133,8 +156,8 @@ document.addEventListener('DOMContentLoaded', async () => {
     updateCarousel();
   });
 
-
-  function openModal(project) {
+  function populateModalContent(rawProject) {
+    const project = getLocalizedProject(rawProject);
     modalProjectImage.src = project.image;
     modalProjectImage.alt = project.title;
     modalProjectTitle.textContent = project.title;
@@ -152,6 +175,11 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     modalGithubBtn.style.display = project.githubUrl && project.githubUrl !== '#' ? 'flex' : 'none';
     modalVisitBtn.style.display = project.visitUrl && project.visitUrl !== '#' ? 'flex' : 'none';
+  }
+
+  function openModal(rawProject) {
+    activeModalProjectId = rawProject.id;
+    populateModalContent(rawProject);
 
     scrollPosition = window.scrollY;
     document.body.style.top = `-${scrollPosition}px`;
@@ -162,6 +190,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   function closeModal() {
     projectModal.style.display = 'none';
+    activeModalProjectId = null;
 
     document.documentElement.style.scrollBehavior = 'auto';
 
@@ -184,7 +213,12 @@ document.addEventListener('DOMContentLoaded', async () => {
   });
 
   function renderProjects() {
-    projectsData.forEach(project => {
+    carouselTrack.innerHTML = '';
+    const viewGithubText = getUiText('projects.viewGithub', 'View on GitHub');
+    const detailsText = getUiText('projects.details', 'Details');
+
+    projectsData.forEach(rawProject => {
+      const project = getLocalizedProject(rawProject);
       const projectCard = document.createElement('div');
       projectCard.classList.add('project-card');
       projectCard.dataset.projectId = project.id;
@@ -194,8 +228,8 @@ document.addEventListener('DOMContentLoaded', async () => {
         <h3>${project.title}</h3>
         <p>${project.description}</p>
         <div class="project-links">
-          <a href="${project.githubUrl}" target="_blank" class="btn-project"><i class="fab fa-github"></i> Ver no GitHub</a>
-          <button class="btn-project btn-details">Detalhes</button>
+          <a href="${project.githubUrl}" target="_blank" class="btn-project"><i class="fab fa-github"></i> <span class="btn-github-label">${viewGithubText}</span></a>
+          <button class="btn-project btn-details">${detailsText}</button>
         </div>
       `;
       carouselTrack.appendChild(projectCard);
@@ -218,6 +252,38 @@ document.addEventListener('DOMContentLoaded', async () => {
     initCarousel();
   }
 
+  function updateProjectsLanguage() {
+    if (!projectsData.length) return;
+    const viewGithubText = getUiText('projects.viewGithub', 'View on GitHub');
+    const detailsText = getUiText('projects.details', 'Details');
+
+    projectCards.forEach(card => {
+      const projectId = parseInt(card.dataset.projectId, 10);
+      const rawProject = projectsData.find(p => p.id === projectId);
+      if (!rawProject) return;
+
+      const project = getLocalizedProject(rawProject);
+      const img = card.querySelector('img');
+      const titleEl = card.querySelector('h3');
+      const descEl = card.querySelector('p');
+      const githubLabel = card.querySelector('.btn-github-label');
+      const detailsBtn = card.querySelector('.btn-details');
+
+      if (img) img.alt = project.title;
+      if (titleEl) titleEl.textContent = project.title;
+      if (descEl) descEl.textContent = project.description;
+      if (githubLabel) githubLabel.textContent = viewGithubText;
+      if (detailsBtn) detailsBtn.textContent = detailsText;
+    });
+
+    if (activeModalProjectId !== null) {
+      const activeRawProject = projectsData.find(p => p.id === activeModalProjectId);
+      if (activeRawProject) {
+        populateModalContent(activeRawProject);
+      }
+    }
+  }
+
   async function loadProjects() {
     try {
       const response = await fetch('assets/data/projects.json');
@@ -225,7 +291,8 @@ document.addEventListener('DOMContentLoaded', async () => {
       renderProjects();
     } catch (error) {
       console.error('Erro ao carregar os projetos:', error);
-      carouselTrack.innerHTML = '<p>Não foi possível carregar os projetos. Tente novamente mais tarde.</p>';
+      const errMsg = getUiText('projects.loadError', 'Could not load projects. Please try again later.');
+      carouselTrack.innerHTML = `<p>${errMsg}</p>`;
     }
   }
 
@@ -237,6 +304,10 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   window.addEventListener('resize', () => {
     initCarousel();
+  });
+
+  window.addEventListener('languageChanged', () => {
+    updateProjectsLanguage();
   });
 
   loadProjects();
