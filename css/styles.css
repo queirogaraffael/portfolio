@@ -32,6 +32,11 @@ a {
     text-decoration: none;
 }
 
+:focus-visible {
+    outline: 2px solid #00ffff;
+    outline-offset: 3px;
+}
+
 html {
     scroll-behavior: smooth;
 }
@@ -193,13 +198,13 @@ nav ul li a[aria-current="page"] {
     align-items: center;
     gap: 6px;
     background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.35);
     border-radius: 20px;
     padding: 4px 12px;
 }
 
 .lang-icon {
-    color: #888;
+    color: #9ca3af;
     font-size: 13px;
     margin-right: 2px;
 }
@@ -213,6 +218,8 @@ nav ul li a[aria-current="page"] {
     font-weight: 600;
     letter-spacing: 0.5px;
     cursor: pointer;
+    min-width: 28px;
+    min-height: 24px;
     padding: 2px 4px;
     border-radius: 4px;
     transition: color 0.25s ease, transform 0.2s ease;
@@ -360,7 +367,7 @@ footer {
 footer p {
     margin-bottom: 0;
     font-size: 0.9rem;
-    color: #888;
+    color: #9ca3af;
 }
 
 
@@ -989,7 +996,7 @@ footer p {
 }
 
 .btn-project {
-    background-color: #3498db;
+    background-color: #1b6ca8;
     color: #fff;
     border: none;
     padding: 10px 20px;
@@ -1000,7 +1007,7 @@ footer p {
 }
 
 .btn-project:hover {
-    background-color: #2980b9;
+    background-color: #145585;
 }
 
 .btn-details {
@@ -1008,7 +1015,7 @@ footer p {
 }
 
 .btn-details:hover {
-    background-color: #777;
+    background-color: #666;
 }
 
 .carousel-button {
@@ -1042,20 +1049,27 @@ footer p {
     display: flex;
     justify-content: center;
     margin-top: 30px;
-    gap: 10px;
+    gap: 12px;
 }
 
 .indicator {
+    position: relative;
     width: 12px;
     height: 12px;
-    background-color: #555;
+    background-color: #767676;
     border-radius: 50%;
-    cursor: default;
+    cursor: pointer;
     transition: background-color 0.3s ease;
 }
 
+.indicator::after {
+    content: "";
+    position: absolute;
+    inset: -6px;
+}
+
 .indicator.active {
-    background-color: #3498db;
+    background-color: #00ffff;
 }
 
 .project-modal {
@@ -1116,7 +1130,7 @@ footer p {
 }
 
 .close-modal:hover {
-    background: rgba(231, 76, 60, 0.85);
+    background: #b91c1c;
     color: #fff;
 }
 
@@ -1185,21 +1199,21 @@ footer p {
 }
 
 .btn.modal-github {
-    background-color: #3498db;
+    background-color: #1b6ca8;
     color: #fff;
 }
 
 .btn.modal-github:hover {
-    background-color: #2980b9;
+    background-color: #145585;
 }
 
 .btn.modal-visit {
-    background-color: #3498db;
+    background-color: #1b6ca8;
     color: #fff;
 }
 
 .btn.modal-visit:hover {
-    background-color: #2980b9;
+    background-color: #145585;
 }
 
 .no-scroll {
