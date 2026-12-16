@@ -358,7 +358,7 @@ nav ul li a[aria-current="page"] {
 /* ==== Footer ==== */
 
 footer {
-    background-color: #111;
+    background-color: transparent;
     color: #ddd;
     text-align: center;
     padding: 14px 20px;

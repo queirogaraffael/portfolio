@@ -6,8 +6,7 @@ const translations = {
       home: "Home",
       about: "About",
       projects: "Projects",
-      blog: "Blog",
-      experience: "Experiences"
+      blog: "Blog"
     },
     home: {
       roleTag: 'Software Engineer intern at <a href="https://www.dbccompany.com.br/" target="_blank" rel="noopener noreferrer">DBC Company</a>.',
@@ -16,7 +15,7 @@ const translations = {
     about: {
       title: "About Me",
       p1: 'My name is <strong>Raffael Queiroga</strong>, and I am a <strong>backend developer</strong> focused on the <strong>Java and Spring Boot</strong> ecosystem, with a background in <strong>Software Quality Engineering</strong> that directly shapes how I approach reliability, testability, and system design from the start. I am currently studying <strong>Information Systems</strong> at <strong>Unifacisa</strong>, and my earlier foundation in <strong>Electrical Engineering</strong> at <strong>UFCG</strong> contributed to the analytical mindset I bring to engineering problems today.',
-      p2: 'I build and maintain backend systems using <strong>Spring Boot</strong>, <strong>Docker</strong>, and <strong>AWS</strong>, with attention to <strong>CI/CD pipelines</strong>, distributed architecture, and production readiness. My QA background gives me an edge when designing for <strong>observability</strong>, <strong>automated testing</strong>, and <strong>failure handling</strong>, concerns I treat as first-class, not afterthoughts.',
+      p2: 'I build and maintain backend systems using <strong>Spring Boot</strong>, <strong>Docker</strong>, and <strong>AWS</strong>, with attention to <strong>CI/CD pipelines</strong>, distributed architecture, and production readiness. Previously, during my Software Quality Engineering internship at <strong>Compass.UOL</strong>, I worked with <strong>load and API testing</strong> (<strong>k6</strong>, <strong>JMeter</strong>, <strong>Postman/Newman</strong>), <strong>Grafana</strong>, <strong>GitLab CI/CD</strong> on <strong>AWS EC2</strong>, and <strong>SonarQube</strong> — experience that shapes how I treat <strong>observability</strong>, <strong>automated testing</strong>, and <strong>failure handling</strong> as first-class concerns.',
       p3: 'I also maintain a technical engineering portfolio on <strong>Notion</strong>, where I document real decisions and problems encountered during development. It is organized around <strong>From the Trenches</strong>, an engineering diary with two formats: <strong>Trench entries</strong>, which capture non-obvious bugs, design trade-offs, and lessons learned in practice; and <strong>Architecture Decision Records (ADRs)</strong>, which document the context, options considered, and rationale behind architectural choices made before or during implementation.',
       p4: 'I communicate professionally in <strong>English (B2)</strong> and am continuously developing my <strong>German (B1)</strong>. Outside of work, I find balance through <strong>horseback riding</strong> and time spent in nature.'
     },
@@ -29,15 +28,6 @@ const translations = {
       closeAria: "Close",
       loadError: "Could not load projects. Please try again later."
     },
-    experience: {
-      title: "Professional Experiences",
-      compassRole: "<em>Software Quality Engineer · Internship</em> (Sep 2024 – Feb 2025)",
-      compassLi1: "Designed and executed <strong>load and stress tests</strong> using <strong>k6</strong> and <strong>JMeter</strong>, with results visualized through real-time <strong>Grafana</strong> dashboards.",
-      compassLi2: "Automated <strong>REST API functional tests</strong> with <strong>Postman</strong> and <strong>Newman</strong>, integrated into <strong>GitLab CI/CD</strong> pipelines targeting services hosted on <strong>AWS EC2</strong>.",
-      compassLi3: "Developed <strong>unit and integration test suites</strong> in <strong>JavaScript</strong> using <strong>Mocha</strong> and <strong>Chai</strong> under a <strong>TDD</strong> approach.",
-      compassLi4: "Reduced technical debt through <strong>static analysis</strong> with <strong>SonarQube</strong> and standardized QA environments using <strong>Docker</strong> for environment parity and isolation.",
-      compassLi5: "Managed test cycles and user stories in <strong>Jira</strong> within <strong>Scrum/Kanban</strong> workflows, producing test plans and traceability matrices."
-    },
     footer: {
       copyright: "© 2026 Raffael Queiroga. All rights reserved."
     }
@@ -49,8 +39,7 @@ const translations = {
       home: "Início",
       about: "Sobre",
       projects: "Projetos",
-      blog: "Blog",
-      experience: "Experiências"
+      blog: "Blog"
     },
     home: {
       roleTag: 'Estagiário de Engenharia de Software na <a href="https://www.dbccompany.com.br/" target="_blank" rel="noopener noreferrer">DBC Company</a>.',
@@ -59,7 +48,7 @@ const translations = {
     about: {
       title: "Sobre Mim",
       p1: 'Meu nome é <strong>Raffael Queiroga</strong> e sou um <strong>desenvolvedor backend</strong> focado no ecossistema <strong>Java e Spring Boot</strong>, com experiência em <strong>Engenharia de Qualidade de Software (QA)</strong> que molda diretamente a forma como abordo confiabilidade, testabilidade e design de sistemas desde o início. Atualmente curso <strong>Sistemas de Informação</strong> na <strong>Unifacisa</strong>, e minha formação anterior em <strong>Engenharia Elétrica</strong> na <strong>UFCG</strong> contribuiu para a mentalidade analítica que aplico aos problemas de engenharia hoje.',
-      p2: 'Construo e mantenho sistemas backend utilizando <strong>Spring Boot</strong>, <strong>Docker</strong> e <strong>AWS</strong>, com atenção a <strong>pipelines de CI/CD</strong>, arquitetura distribuída e prontidão para produção. Minha base em QA me dá um diferencial ao projetar para <strong>observabilidade</strong>, <strong>testes automatizados</strong> e <strong>tratamento de falhas</strong>, preocupações que trato como prioridade desde a concepção.',
+      p2: 'Construo e mantenho sistemas backend utilizando <strong>Spring Boot</strong>, <strong>Docker</strong> e <strong>AWS</strong>, com atenção a <strong>pipelines de CI/CD</strong>, arquitetura distribuída e prontidão para produção. Anteriormente, durante meu estágio em Engenharia de Qualidade de Software na <strong>Compass.UOL</strong>, atuei com <strong>testes de carga e de APIs</strong> (<strong>k6</strong>, <strong>JMeter</strong>, <strong>Postman/Newman</strong>), <strong>Grafana</strong>, <strong>GitLab CI/CD</strong> na <strong>AWS EC2</strong> e <strong>SonarQube</strong> — experiência que molda a forma como trato <strong>observabilidade</strong>, <strong>testes automatizados</strong> e <strong>tratamento de falhas</strong> como prioridades desde a concepção.',
       p3: 'Também mantenho um portfólio técnico de engenharia no <strong>Notion</strong>, onde documento decisões reais e problemas encontrados durante o desenvolvimento. Ele é organizado em torno do <strong>From the Trenches</strong>, um diário de engenharia com dois formatos: <strong>Trench entries</strong>, que registram bugs não óbvios, trade-offs de design e lições aprendidas na prática; e <strong>Architecture Decision Records (ADRs)</strong>, que documentam o contexto, as opções consideradas e a justificativa por trás das escolhas arquiteturais tomadas antes ou durante a implementação.',
       p4: 'Comunico-me profissionalmente em <strong>Inglês (B2)</strong> e estou desenvolvendo continuamente meu <strong>Alemão (B1)</strong>. Fora do trabalho, encontro equilíbrio através da <strong>equitação</strong> e do tempo em contato com a natureza.'
     },
@@ -72,15 +61,6 @@ const translations = {
       closeAria: "Fechar",
       loadError: "Não foi possível carregar os projetos. Tente novamente mais tarde."
     },
-    experience: {
-      title: "Experiências Profissionais",
-      compassRole: "<em>Engenheiro de Qualidade de Software · Estágio</em> (Set 2024 – Fev 2025)",
-      compassLi1: "Projetei e executei <strong>testes de carga e estresse</strong> utilizando <strong>k6</strong> e <strong>JMeter</strong>, com resultados visualizados em dashboards do <strong>Grafana</strong> em tempo real.",
-      compassLi2: "Automatizei <strong>testes funcionais de APIs REST</strong> com <strong>Postman</strong> e <strong>Newman</strong>, integrados a pipelines de <strong>GitLab CI/CD</strong> direcionados a serviços hospedados na <strong>AWS EC2</strong>.",
-      compassLi3: "Desenvolvi <strong>suítes de testes unitários e de integração</strong> em <strong>JavaScript</strong> usando <strong>Mocha</strong> e <strong>Chai</strong> sob a abordagem <strong>TDD</strong>.",
-      compassLi4: "Reduzi o débito técnico por meio de <strong>análise estática</strong> com <strong>SonarQube</strong> e padronizei ambientes de QA utilizando <strong>Docker</strong> para paridade e isolamento de ambiente.",
-      compassLi5: "Gerenciei ciclos de testes e histórias de usuário no <strong>Jira</strong> dentro de fluxos <strong>Scrum/Kanban</strong>, produzindo planos de teste e matrizes de rastreabilidade."
-    },
     footer: {
       copyright: "© 2026 Raffael Queiroga. Todos os direitos reservados."
     }
@@ -92,8 +72,7 @@ const translations = {
       home: "Start",
       about: "Über mich",
       projects: "Projekte",
-      blog: "Blog",
-      experience: "Erfahrung"
+      blog: "Blog"
     },
     home: {
       roleTag: 'Software-Engineer-Praktikant bei <a href="https://www.dbccompany.com.br/" target="_blank" rel="noopener noreferrer">DBC Company</a>.',
@@ -102,7 +81,7 @@ const translations = {
     about: {
       title: "Über Mich",
       p1: 'Mein Name ist <strong>Raffael Queiroga</strong> und ich bin ein <strong>Backend-Entwickler</strong> mit Fokus auf das <strong>Java- und Spring-Boot</strong>-Ökosystem. Mein Hintergrund im Bereich <strong>Software Quality Engineering</strong> prägt von Anfang an meine Herangehensweise an Zuverlässigkeit, Testbarkeit und Systemdesign. Derzeit studiere ich <strong>Wirtschaftsinformatik (Information Systems)</strong> an der <strong>Unifacisa</strong>, und meine frühere Ausbildung in <strong>Elektrotechnik</strong> an der <strong>UFCG</strong> hat maßgeblich zu der analytischen Denkweise beigetragen, mit der ich heute technische Probleme löse.',
-      p2: 'Ich entwickle und betreue Backend-Systeme mit <strong>Spring Boot</strong>, <strong>Docker</strong> und <strong>AWS</strong>, mit besonderem Augenmerk auf <strong>CI/CD-Pipelines</strong>, verteilte Architekturen und Produktionsreife. Mein QA-Hintergrund verschafft mir einen Vorteil beim Design von <strong>Observability</strong>, <strong>automatisierten Tests</strong> und <strong>Fehlerbehandlung</strong> — Aspekte, die ich als zentrale Bausteine und nicht als Nebensache betrachte.',
+      p2: 'Ich entwickle und betreue Backend-Systeme mit <strong>Spring Boot</strong>, <strong>Docker</strong> und <strong>AWS</strong>, mit besonderem Augenmerk auf <strong>CI/CD-Pipelines</strong>, verteilte Architekturen und Produktionsreife. Zuvor sammelte ich während meines Praktikums als Software Quality Engineer bei <strong>Compass.UOL</strong> praktische Erfahrung mit <strong>Last- und API-Tests</strong> (<strong>k6</strong>, <strong>JMeter</strong>, <strong>Postman/Newman</strong>), <strong>Grafana</strong>, <strong>GitLab CI/CD</strong> auf <strong>AWS EC2</strong> und <strong>SonarQube</strong> — was meine Herangehensweise an <strong>Observability</strong>, <strong>automatisierte Tests</strong> und <strong>Fehlerbehandlung</strong> als zentrale Bausteine prägt.',
       p3: 'Darüber hinaus führe ich ein technisches Engineering-Portfolio in <strong>Notion</strong>, in dem ich reale Entscheidungen und Probleme aus der Entwicklungspraxis dokumentiere. Es basiert auf <strong>From the Trenches</strong>, einem Engineering-Tagebuch mit zwei Formaten: <strong>Trench Entries</strong>, die nicht-triviale Bugs, Design-Abwägungen und praktische Erkenntnisse festhalten; sowie <strong>Architecture Decision Records (ADRs)</strong>, die den Kontext, geprüfte Optionen und die Begründung hinter Architekturentscheidungen vor oder während der Implementierung dokumentieren.',
       p4: 'Beruflich kommuniziere ich auf <strong>Englisch (B2)</strong> und baue mein <strong>Deutsch (B1)</strong> kontinuierlich weiter aus. Außerhalb der Arbeit finde ich meinen Ausgleich beim <strong>Reiten</strong> und in der Natur.'
     },
@@ -114,15 +93,6 @@ const translations = {
       keyFeatures: "Hauptmerkmale",
       closeAria: "Schließen",
       loadError: "Projekte konnten nicht geladen werden. Bitte versuchen Sie es später erneut."
-    },
-    experience: {
-      title: "Berufserfahrung",
-      compassRole: "<em>Software Quality Engineer · Praktikum</em> (Sep. 2024 – Feb. 2025)",
-      compassLi1: "Konzeption und Durchführung von <strong>Last- und Stresstests</strong> mit <strong>k6</strong> und <strong>JMeter</strong> sowie Echtzeit-Visualisierung der Ergebnisse über <strong>Grafana</strong>-Dashboards.",
-      compassLi2: "Automatisierung <strong>funktionaler REST-API-Tests</strong> mit <strong>Postman</strong> und <strong>Newman</strong>, integriert in <strong>GitLab-CI/CD</strong>-Pipelines für Dienste auf <strong>AWS EC2</strong>.",
-      compassLi3: "Entwicklung von <strong>Unit- und Integrationstest-Suiten</strong> in <strong>JavaScript</strong> mit <strong>Mocha</strong> und <strong>Chai</strong> nach dem <strong>TDD</strong>-Ansatz.",
-      compassLi4: "Reduzierung technischer Schulden durch <strong>statische Codeanalyse</strong> mit <strong>SonarQube</strong> sowie Standardisierung von QA-Umgebungen mit <strong>Docker</strong> für Umgebungsparität und Isolation.",
-      compassLi5: "Verwaltung von Testzyklen und User Stories in <strong>Jira</strong> innerhalb von <strong>Scrum/Kanban</strong>-Workflows, einschließlich Erstellung von Testplänen und Anforderungsmatrizen."
     },
     footer: {
       copyright: "© 2026 Raffael Queiroga. Alle Rechte vorbehalten."
