@@ -25,8 +25,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     return {
       ...project,
       title: localized ? localized.title : project.title,
+      shortDescription: (localized && localized.shortDescription) || project.shortDescription || project.description,
       description: localized ? localized.description : project.description,
-      features: localized ? localized.features : project.features
+      features: localized ? localized.features : project.features,
+      tags: project.tags || []
     };
   }
 
@@ -105,10 +107,15 @@ document.addEventListener('DOMContentLoaded', async () => {
       projectCard.classList.add('project-card');
       projectCard.dataset.projectId = project.id;
 
+      const tagsHtml = project.tags
+        .map(tag => `<span class="project-tag">${tag}</span>`)
+        .join('');
+
       projectCard.innerHTML = `
         <img src="${project.image}" alt="${project.title}" />
         <h3>${project.title}</h3>
-        <p>${project.description}</p>
+        <p>${project.shortDescription}</p>
+        <div class="project-tags">${tagsHtml}</div>
         <div class="project-links">
           <a href="${project.githubUrl}" target="_blank" rel="noopener noreferrer" class="btn-project"><i class="fab fa-github"></i> <span class="btn-github-label">${viewGithubText}</span></a>
           <button type="button" class="btn-project btn-details">${detailsText}</button>
@@ -151,7 +158,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
       if (img) img.alt = project.title;
       if (titleEl) titleEl.textContent = project.title;
-      if (descEl) descEl.textContent = project.description;
+      if (descEl) descEl.textContent = project.shortDescription;
       if (githubLabel) githubLabel.textContent = viewGithubText;
       if (detailsBtn) detailsBtn.textContent = detailsText;
     });

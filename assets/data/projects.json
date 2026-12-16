@@ -2,9 +2,11 @@
   {
     "id": 1,
     "title": "CineReserve",
+    "shortDescription": "Cinema reservation system deployed on AWS ECS Fargate with Mercado Pago payments and Terraform.",
     "description": "Cinema reservation system built with Java 17 and Spring Boot, designed for production from the ground up. Deployed on AWS ECS Fargate with RDS, ElastiCache, and Amazon MQ (RabbitMQ). Integrates with Mercado Pago for payments, including webhook verification and full idempotency logic. Features Redis-based session management, LGPD-compliant structured logging, and a CI/CD pipeline built with GitHub Actions and Terraform.",
     "image": "assets/imagens/cinema.jpg",
     "githubUrl": "https://github.com/queirogaraffael/cine-reserve",
+    "tags": ["Java 17", "Spring Boot", "AWS ECS", "Redis", "Terraform"],
     "features": [
       "AWS ECS Fargate deployment with RDS, ElastiCache, and Amazon MQ",
       "Mercado Pago integration with webhook verification and idempotency",
@@ -16,6 +18,7 @@
     "i18n": {
       "en": {
         "title": "CineReserve",
+        "shortDescription": "Cinema reservation system deployed on AWS ECS Fargate with Mercado Pago payments and Terraform.",
         "description": "Cinema reservation system built with Java 17 and Spring Boot, designed for production from the ground up. Deployed on AWS ECS Fargate with RDS, ElastiCache, and Amazon MQ (RabbitMQ). Integrates with Mercado Pago for payments, including webhook verification and full idempotency logic. Features Redis-based session management, LGPD-compliant structured logging, and a CI/CD pipeline built with GitHub Actions and Terraform.",
         "features": [
           "AWS ECS Fargate deployment with RDS, ElastiCache, and Amazon MQ",
@@ -28,6 +31,7 @@
       },
       "pt": {
         "title": "CineReserve",
+        "shortDescription": "Sistema de reservas de cinema na AWS ECS Fargate com pagamentos Mercado Pago e Terraform.",
         "description": "Sistema de reserva de cinema construído com Java 17 e Spring Boot, projetado para produção desde a base. Implantado na AWS ECS Fargate com RDS, ElastiCache e Amazon MQ (RabbitMQ). Integra-se ao Mercado Pago para pagamentos, incluindo verificação de webhooks e lógica completa de idempotência. Conta com gerenciamento de sessão via Redis, logs estruturados em conformidade com a LGPD e pipeline de CI/CD construído com GitHub Actions e Terraform.",
         "features": [
           "Deploy na AWS ECS Fargate com RDS, ElastiCache e Amazon MQ",
@@ -40,6 +44,7 @@
       },
       "de": {
         "title": "CineReserve",
+        "shortDescription": "Kinoreservierungssystem auf AWS ECS Fargate mit Mercado-Pago-Zahlungen und Terraform.",
         "description": "Kinoreservierungssystem, entwickelt mit Java 17 und Spring Boot und von Grund auf für den Produktionseinsatz konzipiert. Bereitgestellt auf AWS ECS Fargate mit RDS, ElastiCache und Amazon MQ (RabbitMQ). Integriert Mercado Pago für Zahlungen, einschließlich Webhook-Verifizierung und vollständiger Idempotenz-Logik. Bietet Redis-basiertes Session-Management, Datenschutz-konformes strukturiertes Logging (LGPD) sowie eine CI/CD-Pipeline mit GitHub Actions und Terraform.",
         "features": [
           "AWS ECS Fargate-Deployment mit RDS, ElastiCache und Amazon MQ",
@@ -55,9 +60,11 @@
   {
     "id": 2,
     "title": "Hexagonal Hotel Manager",
+    "shortDescription": "Hotel management API built with Hexagonal Architecture, Redis caching, and Docker.",
     "description": "Hotel management system built with Java 17 and Spring Boot following Hexagonal Architecture (Ports and Adapters). Implements persistence in MongoDB and PostgreSQL, distributed caching with Redis, and full containerization with Docker. Designed to keep the domain fully decoupled from infrastructure concerns.",
     "image": "assets/imagens/hotel.jpg",
     "githubUrl": "https://github.com/queirogaraffael/hotel-manager-hexagonal",
+    "tags": ["Java 17", "Spring Boot", "Hexagonal", "PostgreSQL", "Redis"],
     "features": [
       "Hexagonal Architecture (Ports and Adapters)",
       "PostgreSQL persistence",
@@ -68,6 +75,7 @@
     "i18n": {
       "en": {
         "title": "Hexagonal Hotel Manager",
+        "shortDescription": "Hotel management API built with Hexagonal Architecture, Redis caching, and Docker.",
         "description": "Hotel management system built with Java 17 and Spring Boot following Hexagonal Architecture (Ports and Adapters). Implements persistence in MongoDB and PostgreSQL, distributed caching with Redis, and full containerization with Docker. Designed to keep the domain fully decoupled from infrastructure concerns.",
         "features": [
           "Hexagonal Architecture (Ports and Adapters)",
@@ -79,6 +87,7 @@
       },
       "pt": {
         "title": "Hexagonal Hotel Manager",
+        "shortDescription": "API de gestão hoteleira em Arquitetura Hexagonal com cache Redis e Docker.",
         "description": "Sistema de gerenciamento hoteleiro construído com Java 17 e Spring Boot seguindo a Arquitetura Hexagonal (Ports and Adapters). Implementa persistência em MongoDB e PostgreSQL, cache distribuído com Redis e conteinerização completa com Docker. Projetado para manter o domínio totalmente desacoplado das preocupações de infraestrutura.",
         "features": [
           "Arquitetura Hexagonal (Ports and Adapters)",
@@ -90,6 +99,7 @@
       },
       "de": {
         "title": "Hexagonal Hotel Manager",
+        "shortDescription": "Hotelmanagement-API in Hexagonaler Architektur mit Redis-Caching und Docker.",
         "description": "Hotelmanagementsystem, entwickelt mit Java 17 und Spring Boot nach der Hexagonalen Architektur (Ports and Adapters). Implementiert Persistenz in MongoDB und PostgreSQL, verteiltes Caching mit Redis und vollständige Containerisierung mit Docker. Entwickelt, um die Domäne vollständig von der Infrastruktur zu entkoppeln.",
         "features": [
           "Hexagonale Architektur (Ports and Adapters)",
@@ -104,9 +114,11 @@
   {
     "id": 3,
     "title": "SuperManager",
+    "shortDescription": "Fullstack retail system with Nginx reverse proxy and Prometheus + Grafana observability.",
     "description": "Fullstack retail management system with a Java Spring Boot backend. Infrastructure managed entirely via Docker Compose, integrating Nginx as reverse proxy, PostgreSQL for persistence, Redis for caching, and a full observability stack with Prometheus and Grafana for real-time metrics and monitoring.",
     "image": "assets/imagens/gestor.jpg",
     "githubUrl": "https://github.com/queirogaraffael/super-gestor",
+    "tags": ["Spring Boot", "Docker", "Nginx", "Prometheus", "Grafana"],
     "features": [
       "Java Spring Boot backend with RESTful API",
       "Docker Compose orchestration with Nginx reverse proxy",
@@ -116,6 +128,7 @@
     "i18n": {
       "en": {
         "title": "SuperManager",
+        "shortDescription": "Fullstack retail system with Nginx reverse proxy and Prometheus + Grafana observability.",
         "description": "Fullstack retail management system with a Java Spring Boot backend. Infrastructure managed entirely via Docker Compose, integrating Nginx as reverse proxy, PostgreSQL for persistence, Redis for caching, and a full observability stack with Prometheus and Grafana for real-time metrics and monitoring.",
         "features": [
           "Java Spring Boot backend with RESTful API",
@@ -126,6 +139,7 @@
       },
       "pt": {
         "title": "SuperManager",
+        "shortDescription": "Sistema de varejo com proxy reverso Nginx e observabilidade via Prometheus + Grafana.",
         "description": "Sistema fullstack de gestão de varejo com backend em Java Spring Boot. Infraestrutura gerenciada inteiramente via Docker Compose, integrando Nginx como proxy reverso, PostgreSQL para persistência, Redis para cache e uma stack completa de observabilidade com Prometheus e Grafana para métricas e monitoramento em tempo real.",
         "features": [
           "Backend Java Spring Boot com API RESTful",
@@ -136,6 +150,7 @@
       },
       "de": {
         "title": "SuperManager",
+        "shortDescription": "Fullstack-Handelssystem mit Nginx Reverse Proxy und Prometheus + Grafana Observability.",
         "description": "Fullstack-Einzelhandelsmanagementsystem mit einem Java-Spring-Boot-Backend. Die Infrastruktur wird vollständig über Docker Compose verwaltet und integriert Nginx als Reverse Proxy, PostgreSQL für die Persistenz, Redis für das Caching sowie einen vollständigen Observability-Stack mit Prometheus und Grafana für Echtzeit-Metriken und Monitoring.",
         "features": [
           "Java Spring Boot Backend mit RESTful API",
@@ -149,9 +164,11 @@
   {
     "id": 4,
     "title": "API Automation & Quality",
+    "shortDescription": "CI/CD quality pipeline for a cinema API with k6 load testing, Postman, and SonarQube.",
     "description": "QA and DevOps project targeting a cinema API. Implements a full CI/CD pipeline on GitLab integrated with AWS EC2, non-functional testing with k6 for load and performance scenarios, functional API testing with Postman and Newman, and static code analysis with SonarQube. Entire QA environment is containerized with Docker.",
     "image": "assets/imagens/test.png",
     "githubUrl": "https://github.com/queirogaraffael/cinema-api-automation",
+    "tags": ["GitLab CI", "AWS EC2", "k6", "Postman", "SonarQube"],
     "features": [
       "CI/CD pipeline on GitLab CI integrated with AWS EC2",
       "Non-functional testing with k6 (load and performance)",
@@ -162,6 +179,7 @@
     "i18n": {
       "en": {
         "title": "API Automation & Quality",
+        "shortDescription": "CI/CD quality pipeline for a cinema API with k6 load testing, Postman, and SonarQube.",
         "description": "QA and DevOps project targeting a cinema API. Implements a full CI/CD pipeline on GitLab integrated with AWS EC2, non-functional testing with k6 for load and performance scenarios, functional API testing with Postman and Newman, and static code analysis with SonarQube. Entire QA environment is containerized with Docker.",
         "features": [
           "CI/CD pipeline on GitLab CI integrated with AWS EC2",
@@ -173,6 +191,7 @@
       },
       "pt": {
         "title": "Automação & Qualidade de API",
+        "shortDescription": "Pipeline CI/CD de qualidade com testes de carga k6, Postman/Newman e SonarQube.",
         "description": "Projeto de QA e DevOps voltado para uma API de cinema. Implementa um pipeline completo de CI/CD no GitLab integrado à AWS EC2, testes não-funcionais com k6 para cenários de carga e performance, testes funcionais de API com Postman e Newman, e análise estática de código com SonarQube. Todo o ambiente de QA é conteinerizado com Docker.",
         "features": [
           "Pipeline de CI/CD no GitLab CI integrado com AWS EC2",
@@ -184,6 +203,7 @@
       },
       "de": {
         "title": "API-Automatisierung & Qualität",
+        "shortDescription": "CI/CD-Qualitätspipeline für eine Kino-API mit k6-Lasttests, Postman und SonarQube.",
         "description": "QA- und DevOps-Projekt für eine Kino-API. Implementiert eine vollständige CI/CD-Pipeline auf GitLab mit AWS-EC2-Integration, nicht-funktionale Tests mit k6 für Last- und Performance-Szenarien, funktionale API-Tests mit Postman und Newman sowie statische Codeanalyse mit SonarQube. Die gesamte QA-Umgebung ist mit Docker containerisiert.",
         "features": [
           "CI/CD-Pipeline auf GitLab CI integriert mit AWS EC2",
@@ -198,9 +218,11 @@
   {
     "id": 5,
     "title": "Retail Management System",
+    "shortDescription": "Desktop inventory and cash flow application built with Java Swing, Hibernate, and MySQL.",
     "description": "Desktop application for inventory and financial control built with Java 8. Uses Swing for the graphical interface and Hibernate/JPA for persistence in MySQL, following MVC and DAO patterns. Represents an early project focused on core Java fundamentals and persistent data management.",
     "image": "assets/imagens/mercado.jpg",
     "githubUrl": "https://github.com/queirogaraffael/sistema-estoque-caixa",
+    "tags": ["Java 8", "Swing", "Hibernate", "MySQL", "MVC"],
     "features": [
       "Java Swing graphical interface",
       "Hibernate / JPA persistence with MySQL",
@@ -210,6 +232,7 @@
     "i18n": {
       "en": {
         "title": "Retail Management System",
+        "shortDescription": "Desktop inventory and cash flow application built with Java Swing, Hibernate, and MySQL.",
         "description": "Desktop application for inventory and financial control built with Java 8. Uses Swing for the graphical interface and Hibernate/JPA for persistence in MySQL, following MVC and DAO patterns. Represents an early project focused on core Java fundamentals and persistent data management.",
         "features": [
           "Java Swing graphical interface",
@@ -220,6 +243,7 @@
       },
       "pt": {
         "title": "Sistema de Gestão Comercial",
+        "shortDescription": "Aplicação desktop de estoque e fluxo de caixa em Java Swing, Hibernate e MySQL.",
         "description": "Aplicação desktop para controle de estoque e financeiro construída com Java 8. Utiliza Swing para a interface gráfica e Hibernate/JPA para persistência em MySQL, seguindo os padrões MVC e DAO. Representa um projeto inicial focado nos fundamentos da linguagem Java e gerenciamento de dados persistentes.",
         "features": [
           "Interface gráfica com Java Swing",
@@ -230,6 +254,7 @@
       },
       "de": {
         "title": "Warenwirtschaftssystem",
+        "shortDescription": "Desktop-Anwendung für Bestands- und Finanzkontrolle mit Java Swing, Hibernate und MySQL.",
         "description": "Desktop-Anwendung für Bestands- und Finanzkontrolle, entwickelt mit Java 8. Nutzt Swing für die grafische Benutzeroberfläche und Hibernate/JPA für die Persistenz in MySQL nach den Entwurfsmustern MVC und DAO. Repräsentiert ein frühes Projekt mit Fokus auf Kernkonzepte von Java und persistente Datenverwaltung.",
         "features": [
           "Grafische Benutzeroberfläche mit Java Swing",

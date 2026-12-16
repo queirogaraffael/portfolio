@@ -979,11 +979,28 @@ footer p {
 }
 
 .project-card p {
-    font-size: 1em;
+    font-size: 0.98em;
     color: #ccc;
-    line-height: 1.6;
-    margin: 0 20px 10px;
+    line-height: 1.55;
+    margin: 0 20px 14px;
     flex-grow: 1;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 20px 18px;
+}
+
+.project-tag {
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: #d1d5db;
+    background-color: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 999px;
+    padding: 3px 10px;
 }
 
 .project-links {
