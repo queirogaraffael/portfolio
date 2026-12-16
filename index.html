@@ -38,9 +38,8 @@
         <ul>
           <li><a href="#home" data-i18n="nav.home">Home</a></li>
           <li><a href="#about" data-i18n="nav.about">About</a></li>
-          <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
           <li><a href="#projetos" data-i18n="nav.projects">Projects</a></li>
-          <li><a href="#notion" data-i18n="nav.notion">Notion</a></li>
+          <li><a href="https://queirogaraffael.github.io/software-engineering-notes/" target="_blank" rel="noopener noreferrer" data-i18n="nav.blog">Blog</a></li>
           <li><a href="#experience" data-i18n="nav.experience">Experiences</a></li>
         </ul>
       </nav>
@@ -66,17 +65,29 @@
 
     <section id="home">
       <div class="container">
-        <div class="role-tag" data-i18n="home.roleTag">
-          Backend Developer · Java & Spring Boot · AWS
+        <div class="home-hero-header">
+          <img src="assets/imagens/avatar.jpg" alt="Raffael Queiroga" class="home-avatar" />
+          <h1 class="name-title">Raffael Queiroga<span class="name-dot">.</span></h1>
         </div>
 
-        <h1 class="name-title">Raffael Queiroga</h1>
-
-        <p id="typing-text" class="tagline"></p>
-
-        <p class="certification" data-i18n-html="home.certification">
-          <i class="fab fa-aws"></i> 1x AWS Certified
+        <p class="role-tag" data-i18n-html="home.roleTag">
+          Software Engineer intern at <a href="https://www.dbccompany.com.br/" target="_blank" rel="noopener noreferrer">DBC Company</a>.
         </p>
+
+        <p class="home-stack">
+          Java · Spring Boot · AWS · Docker · Terraform · PostgreSQL · Redis · QA
+        </p>
+
+        <div class="home-certifications" data-i18n-html="home.certifications">
+          <span class="cert-item"><i class="fab fa-aws" aria-hidden="true"></i> AWS Certified</span>
+          <span class="cert-sep" aria-hidden="true">·</span>
+          <span class="cert-item">
+            <svg class="cert-mongo-icon" viewBox="0 0 24 24" fill="currentColor" width="1em" height="1em" aria-hidden="true">
+              <path d="M12.002 1.2c-.34 1.38-.95 2.34-1.88 3.31C7.66 7.08 6.4 10.1 6.66 13.45c.21 2.75 1.56 5.05 3.92 6.63.36.24.64.51.78.93.15.46.23.94.28 1.43.02.18.17.36.36.36s.34-.18.36-.36c.05-.49.13-.97.28-1.43.14-.42.42-.69.78-.93 2.36-1.58 3.71-3.88 3.92-6.63.26-3.35-1-6.37-3.46-8.94-.93-.97-1.54-1.93-1.88-3.31z" />
+            </svg>
+            MongoDB Certified
+          </span>
+        </div>
 
         <div class="social-links">
           <a href="https://linktr.ee/raffaelqueiroga" target="_blank" class="social-icon" aria-label="Linktree">
@@ -91,8 +102,8 @@
           <a href="https://github.com/queirogaraffael" target="_blank" class="social-icon">
             <i class="fab fa-github"></i>
           </a>
-          <a href="mailto:raffaelquegaa@gmail.com" class="social-icon">
-            <i class="fas fa-envelope"></i>
+          <a href="https://queirogaraffael.github.io/software-engineering-notes/" target="_blank" rel="noopener noreferrer" class="social-blog-link" aria-label="Blog">
+            <span data-i18n="nav.blog">Blog</span> <span class="blog-arrow" aria-hidden="true">&rarr;</span>
           </a>
         </div>
       </div>
@@ -158,98 +169,6 @@
               <a href="https://github.com/queirogaraffael" target="_blank" class="social-icon">
                 <i class="fab fa-github"></i>
               </a>
-              <a href="mailto:raffaelquegaa@gmail.com" class="social-icon">
-                <i class="fas fa-envelope"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills">
-      <div class="container">
-        <h2 class="title" data-i18n="skills.title">Technical Skills</h2>
-        <p class="skills-subtitle" data-i18n="skills.subtitle">
-          My expertise spans across multiple areas
-        </p>
-
-        <div class="skills-grid">
-          <div class="skill-card backend">
-            <div class="skill-icon">
-              <i class="fas fa-code"></i>
-            </div>
-            <div class="skill-content">
-              <h3 data-i18n="skills.backendTitle">Back-end Development</h3>
-              <p data-i18n="skills.backendDesc">Java ecosystem, APIs, and messaging</p>
-              <ul>
-                <li>Java</li>
-                <li>Spring Boot</li>
-                <li>Spring Security</li>
-                <li>Spring Data</li>
-                <li>Hibernate / JPA</li>
-                <li>RabbitMQ</li>
-                <li>RESTful APIs</li>
-                <li>OpenAPI / Swagger</li>
-                <li>SOLID</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="skill-card database">
-            <div class="skill-icon">
-              <i class="fas fa-database"></i>
-            </div>
-            <div class="skill-content">
-              <h3 data-i18n="skills.dbTitle">Database Management</h3>
-              <p data-i18n="skills.dbDesc">Relational and non-relational databases</p>
-              <ul>
-                <li>PostgreSQL</li>
-                <li>MySQL</li>
-                <li>MongoDB</li>
-                <li>Redis</li>
-                <li>SQL</li>
-                <li>Flyway</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="skill-card devops">
-            <div class="skill-icon">
-              <i class="fas fa-server"></i>
-            </div>
-            <div class="skill-content">
-              <h3 data-i18n="skills.devopsTitle">DevOps & Cloud</h3>
-              <p data-i18n="skills.devopsDesc">Infrastructure, automation, and cloud</p>
-              <ul>
-                <li>AWS</li>
-                <li>Docker</li>
-                <li>Terraform</li>
-                <li>GitHub Actions</li>
-                <li>GitLab CI</li>
-                <li>Linux</li>
-                <li>Git</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="skill-card testes">
-            <div class="skill-icon">
-              <i class="fas fa-vial"></i>
-            </div>
-            <div class="skill-content">
-              <h3 data-i18n="skills.testingTitle">Testing & Quality</h3>
-              <p data-i18n="skills.testingDesc">Automated testing and quality assurance</p>
-              <ul>
-                <li>JUnit 5</li>
-                <li>Mockito</li>
-                <li>Testcontainers</li>
-                <li>Postman</li>
-                <li>JMeter</li>
-                <li>k6</li>
-                <li>Grafana</li>
-                <li>SonarQube</li>
-              </ul>
             </div>
           </div>
         </div>
@@ -288,69 +207,6 @@
         </div>
       </div>
     </div>
-
-    <section id="notion">
-      <div class="container notion-container">
-        <h2 class="title" data-i18n="notion.title">Notion</h2>
-        <div class="notion-content">
-          <div class="notion-image-container">
-            <div class="notion-carousel">
-              <div class="notion-carousel-images">
-                <img src="assets/imagens/notion.png" alt="Meu Notion Workspace 1" class="notion-image active" />
-                <img src="assets/imagens/notion2.png" alt="Meu Notion Workspace 2" class="notion-image" />
-                <img src="assets/imagens/notion3.png" alt="Meu Notion Workspace 3" class="notion-image" />
-              </div>
-              <button class="carousel-arrow prev" aria-label="Previous image" data-i18n-aria="notion.prevAria">
-                <i class="fas fa-chevron-left"></i>
-              </button>
-              <button class="carousel-arrow next" aria-label="Next image" data-i18n-aria="notion.nextAria">
-                <i class="fas fa-chevron-right"></i>
-              </button>
-              <div class="carousel-dots">
-                <span class="dot active" data-index="0"></span>
-                <span class="dot" data-index="1"></span>
-                <span class="dot" data-index="2"></span>
-              </div>
-            </div>
-          </div>
-
-          <div class="notion-text">
-
-            <p data-i18n-html="notion.p1">
-              My Notion workspace functions as a <strong>technical engineering portfolio</strong>,
-              a living record of decisions made, problems solved, and concepts studied throughout
-              my development as a backend engineer. It is organized around two main tracks:
-            </p>
-            <ul class="notion-features">
-              <li data-i18n-html="notion.li1">
-                <strong>From the Trenches</strong> — engineering diary with two formats:
-                <strong>Trench entries</strong>, which document real bugs, non-obvious design decisions,
-                and lessons learned during active development; and <strong>Architecture Decision Records
-                  (ADRs)</strong>,
-                which capture the context, options considered, and rationale behind architectural choices
-                made before or during implementation. Together, they cover two axes: reactive problem-solving
-                and proactive architectural thinking.
-              </li>
-              <li data-i18n-html="notion.li2">
-                <strong>Technical references</strong> — curated notes on Java, Spring Boot,
-                AWS, Docker, Terraform, testing practices, software architecture, and
-                relational and non-relational databases.
-              </li>
-            </ul>
-            <p data-i18n="notion.p2">
-              The goal is not just to store knowledge, but to build a transparent record of
-              how I think and solve problems as an engineer.
-            </p>
-
-            <a href="https://raffaelqueiroga.notion.site/1cb0fc66429948f7bf8134da3c85a0be?v=1ac98b3a21b44abd8e14c047d9833407&pvs=4"
-              class="btn notion-btn" target="_blank" data-i18n="notion.btn">
-              Access Notion
-            </a>
-          </div>
-
-        </div>
-      </div>
-    </section>
 
     <section id="experience">
       <div class="container">
@@ -409,18 +265,13 @@
       <a href="https://github.com/queirogaraffael" target="_blank" class="social-icon" aria-label="GitHub">
         <i class="fab fa-github"></i>
       </a>
-      <a href="mailto:raffaelquegaa@gmail.com" target="_blank" class="social-icon" aria-label="Email">
-        <i class="fas fa-envelope"></i>
-      </a>
     </div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js" defer></script>
   <script src="js/particles-config.js" defer></script>
   <script src="js/i18n.js" defer></script>
-  <script src="js/typing-effect.js" defer></script>
   <script src="js/navbar-full.js" defer></script>
-  <script src="js/notion-carousel.js" defer></script>
   <script src="js/back-to-top.js" defer></script>
   <script src="js/projetos.js?v=4" type="module"></script>
   <script src="js/lightbox.js" defer></script>

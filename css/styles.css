@@ -386,34 +386,99 @@ footer p {
 }
 
 .role-tag {
-    display: inline-block;
-    padding: 8px 24px;
-    border: 1px solid currentColor;
-    border-radius: 50px;
-    font-size: 1rem;
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: #e2e8f0;
+    max-width: 680px;
+    margin-bottom: 0.6rem;
+    line-height: 1.45;
+}
+
+.home-stack {
+    font-size: 1.05rem;
+    color: #9ca3af;
+    margin-bottom: 0.9rem;
+    line-height: 1.5;
+}
+
+.home-certifications {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    font-size: 0.95rem;
+    color: #9ca3af;
     margin-bottom: 2rem;
+}
+
+.cert-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.cert-sep {
+    color: rgba(156, 163, 175, 0.5);
+}
+
+.cert-mongo-icon {
+    vertical-align: -0.125em;
+}
+
+.role-tag a {
+    color: #e2e8f0;
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-color: rgba(226, 232, 240, 0.6);
+    transition: color 0.25s ease, text-decoration-color 0.25s ease;
+}
+
+.role-tag a:hover {
     color: #00ffff;
+    text-decoration-color: #00ffff;
+}
+
+.home-hero-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 1.25rem;
+}
+
+.home-avatar {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    flex-shrink: 0;
 }
 
 .name-title {
     font-size: 4.5rem;
     font-weight: 700;
-    margin-bottom: 1rem;
+    margin-bottom: 0;
     line-height: 1.1;
     color: #fff;
 }
 
+.name-dot {
+    color: #00ffff;
+}
+
 .tagline {
-    font-size: 1.5rem;
+    font-size: 1.15rem;
     margin-bottom: 1rem;
-    max-width: 600px;
-    color: #bfc9d1;
+    max-width: 640px;
+    color: #9ca3af;
 }
 
 .certification {
-    font-size: 1.2rem;
+    font-size: 1rem;
     margin-bottom: 2rem;
-    color: #bfc9d1;
+    color: #9ca3af;
 }
 
 .home-buttons {
@@ -515,27 +580,6 @@ footer p {
     transition: color 0.3s ease;
 }
 
-#home #typing-text {
-    font-size: 1.2em;
-    margin-bottom: 15px;
-    border-right: 2px solid #00ffff;
-    white-space: nowrap;
-    overflow: hidden;
-    animation: cursor-blink 0.8s infinite;
-}
-
-@keyframes cursor-blink {
-
-    0%,
-    100% {
-        border-color: transparent;
-    }
-
-    50% {
-        border-color: #00ffff;
-    }
-}
-
 @media (max-width: 768px) {
     #home {
         padding-bottom: 10vh;
@@ -548,16 +592,27 @@ footer p {
         margin-top: -60px;
     }
 
+    #home .home-hero-header {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    #home .home-avatar {
+        width: 96px;
+        height: 96px;
+    }
+
     #home .name-title {
         font-size: 2.5rem;
-        margin-bottom: 1rem;
+        margin-bottom: 0;
         text-align: center;
     }
 
     #home .role-tag {
-        font-size: 0.9rem;
-        padding: 6px 16px;
-        margin-bottom: 1.5rem;
+        font-size: 1.1rem;
+        margin-bottom: 0.75rem;
     }
 
     #home .tagline {
@@ -566,8 +621,13 @@ footer p {
         text-align: center;
     }
 
-    #home .certification {
-        font-size: 1rem;
+    #home .home-stack {
+        font-size: 0.95rem;
+    }
+
+    #home .home-certifications {
+        justify-content: center;
+        font-size: 0.9rem;
         margin-bottom: 1.5rem;
     }
 
@@ -582,24 +642,20 @@ footer p {
         max-width: 250px;
         text-align: center;
     }
-
-    #home #typing-text {
-        white-space: normal !important;
-        word-break: break-word;
-        overflow-wrap: break-word;
-        border-right: none;
-        text-align: center;
-    }
 }
 
 @media (max-width: 480px) {
+    #home .home-avatar {
+        width: 84px;
+        height: 84px;
+    }
+
     #home .name-title {
         font-size: 2rem;
     }
 
     #home .role-tag {
-        font-size: 0.8rem;
-        padding: 5px 12px;
+        font-size: 1rem;
     }
 
     #home .tagline {
@@ -652,6 +708,7 @@ footer p {
 
 .social-links {
     display: flex;
+    align-items: center;
     gap: 1rem;
     margin-top: 2rem;
 }
@@ -665,6 +722,30 @@ footer p {
 .social-icon:hover {
     color: #00ffff;
     transform: translateY(-3px);
+}
+
+.social-blog-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: 0.25rem;
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: #bfc9d1;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-blog-link .blog-arrow {
+    transition: transform 0.3s ease;
+}
+
+.social-blog-link:hover {
+    color: #00ffff;
+    transform: translateY(-3px);
+}
+
+.social-blog-link:hover .blog-arrow {
+    transform: translateX(3px);
 }
 
 @media (max-width: 768px) {
