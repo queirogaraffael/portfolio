@@ -1,5 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     const openLink = document.getElementById('open-lightbox-link');
+    if (!openLink) return;
     const imageSrc = openLink.querySelector('img').src;
 
     const lightboxOverlay = document.createElement('div');
