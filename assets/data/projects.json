@@ -264,5 +264,55 @@
         ]
       }
     }
+  },
+  {
+    "id": 6,
+    "title": "Event-Driven Order Service",
+    "shortDescription": "Placeholder project: asynchronous order microservice with Kafka, Spring Boot, and Outbox pattern.",
+    "description": "Placeholder project for the 6th slot. Event-driven microservice built with Java and Spring Boot using Apache Kafka and the Transactional Outbox pattern to guarantee reliable message delivery, idempotent consumers, and distributed tracing.",
+    "image": "assets/imagens/cinema.jpg",
+    "githubUrl": "https://github.com/queirogaraffael",
+    "tags": ["Java 17", "Spring Boot", "Kafka", "PostgreSQL", "Docker"],
+    "features": [
+      "Transactional Outbox pattern with PostgreSQL",
+      "Asynchronous event processing with Apache Kafka",
+      "Idempotent consumers and dead-letter queues",
+      "Containerized local environment with Docker Compose"
+    ],
+    "i18n": {
+      "en": {
+        "title": "Event-Driven Order Service",
+        "shortDescription": "Placeholder project: asynchronous order microservice with Kafka, Spring Boot, and Outbox pattern.",
+        "description": "Placeholder project for the 6th slot. Event-driven microservice built with Java and Spring Boot using Apache Kafka and the Transactional Outbox pattern to guarantee reliable message delivery, idempotent consumers, and distributed tracing.",
+        "features": [
+          "Transactional Outbox pattern with PostgreSQL",
+          "Asynchronous event processing with Apache Kafka",
+          "Idempotent consumers and dead-letter queues",
+          "Containerized local environment with Docker Compose"
+        ]
+      },
+      "pt": {
+        "title": "Serviço de Pedidos Orientado a Eventos",
+        "shortDescription": "Projeto de exemplo: microsserviço assíncrono com Kafka, Spring Boot e padrão Outbox.",
+        "description": "Projeto placeholder para o 6º espaço. Microsserviço orientado a eventos construído com Java e Spring Boot usando Apache Kafka e o padrão Transactional Outbox para garantir entrega confiável de mensagens, consumidores idempotentes e rastreamento distribuído.",
+        "features": [
+          "Padrão Transactional Outbox com PostgreSQL",
+          "Processamento assíncrono de eventos com Apache Kafka",
+          "Consumidores idempotentes e dead-letter queues",
+          "Ambiente local conteinerizado com Docker Compose"
+        ]
+      },
+      "de": {
+        "title": "Event-Driven Order Service",
+        "shortDescription": "Platzhalter-Projekt: asynchroner Bestell-Microservice mit Kafka, Spring Boot und Outbox-Pattern.",
+        "description": "Platzhalter-Projekt für den 6. Slot. Event-getriebener Microservice mit Java und Spring Boot unter Verwendung von Apache Kafka und dem Transactional-Outbox-Pattern für zuverlässige Nachrichtenübermittlung, idempotente Konsumenten und verteiltes Tracing.",
+        "features": [
+          "Transactional-Outbox-Pattern mit PostgreSQL",
+          "Asynchrone Ereignisverarbeitung mit Apache Kafka",
+          "Idempotente Konsumenten und Dead-Letter-Queues",
+          "Containerisierte lokale Umgebung mit Docker Compose"
+        ]
+      }
+    }
   }
 ]
