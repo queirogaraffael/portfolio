@@ -9,7 +9,7 @@ const translations = {
       blog: "Blog"
     },
     home: {
-      roleTag: 'Software Engineer intern at <a href="https://www.dbccompany.com.br/" target="_blank" rel="noopener noreferrer">DBC Company</a>.',
+      roleTag: 'Software Engineer at <a href="https://www.dbccompany.com.br/" target="_blank" rel="noopener noreferrer">DBC Company</a>.',
       certifications: '<span class="cert-item"><i class="fab fa-aws" aria-hidden="true"></i> AWS Certified</span><span class="cert-sep" aria-hidden="true">·</span><span class="cert-item"><svg class="cert-mongo-icon" viewBox="0 0 24 24" fill="currentColor" width="1em" height="1em" aria-hidden="true"><path d="M12.002 1.2c-.34 1.38-.95 2.34-1.88 3.31C7.66 7.08 6.4 10.1 6.66 13.45c.21 2.75 1.56 5.05 3.92 6.63.36.24.64.51.78.93.15.46.23.94.28 1.43.02.18.17.36.36.36s.34-.18.36-.36c.05-.49.13-.97.28-1.43.14-.42.42-.69.78-.93 2.36-1.58 3.71-3.88 3.92-6.63.26-3.35-1-6.37-3.46-8.94-.93-.97-1.54-1.93-1.88-3.31z" /></svg> MongoDB Certified</span>'
     },
     about: {
@@ -42,7 +42,7 @@ const translations = {
       blog: "Blog"
     },
     home: {
-      roleTag: 'Estagiário de Engenharia de Software na <a href="https://www.dbccompany.com.br/" target="_blank" rel="noopener noreferrer">DBC Company</a>.',
+      roleTag: 'Engenheiro de Software na <a href="https://www.dbccompany.com.br/" target="_blank" rel="noopener noreferrer">DBC Company</a>.',
       certifications: '<span class="cert-item"><i class="fab fa-aws" aria-hidden="true"></i> Certificado AWS</span><span class="cert-sep" aria-hidden="true">·</span><span class="cert-item"><svg class="cert-mongo-icon" viewBox="0 0 24 24" fill="currentColor" width="1em" height="1em" aria-hidden="true"><path d="M12.002 1.2c-.34 1.38-.95 2.34-1.88 3.31C7.66 7.08 6.4 10.1 6.66 13.45c.21 2.75 1.56 5.05 3.92 6.63.36.24.64.51.78.93.15.46.23.94.28 1.43.02.18.17.36.36.36s.34-.18.36-.36c.05-.49.13-.97.28-1.43.14-.42.42-.69.78-.93 2.36-1.58 3.71-3.88 3.92-6.63.26-3.35-1-6.37-3.46-8.94-.93-.97-1.54-1.93-1.88-3.31z" /></svg> Certificado MongoDB</span>'
     },
     about: {
@@ -75,7 +75,7 @@ const translations = {
       blog: "Blog"
     },
     home: {
-      roleTag: 'Software-Engineer-Praktikant bei <a href="https://www.dbccompany.com.br/" target="_blank" rel="noopener noreferrer">DBC Company</a>.',
+      roleTag: 'Software Engineer bei <a href="https://www.dbccompany.com.br/" target="_blank" rel="noopener noreferrer">DBC Company</a>.',
       certifications: '<span class="cert-item"><i class="fab fa-aws" aria-hidden="true"></i> AWS-zertifiziert</span><span class="cert-sep" aria-hidden="true">·</span><span class="cert-item"><svg class="cert-mongo-icon" viewBox="0 0 24 24" fill="currentColor" width="1em" height="1em" aria-hidden="true"><path d="M12.002 1.2c-.34 1.38-.95 2.34-1.88 3.31C7.66 7.08 6.4 10.1 6.66 13.45c.21 2.75 1.56 5.05 3.92 6.63.36.24.64.51.78.93.15.46.23.94.28 1.43.02.18.17.36.36.36s.34-.18.36-.36c.05-.49.13-.97.28-1.43.14-.42.42-.69.78-.93 2.36-1.58 3.71-3.88 3.92-6.63.26-3.35-1-6.37-3.46-8.94-.93-.97-1.54-1.93-1.88-3.31z" /></svg> MongoDB-zertifiziert</span>'
     },
     about: {
