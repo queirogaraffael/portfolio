@@ -354,18 +354,13 @@ footer {
     background-color: #111;
     color: #ddd;
     text-align: center;
-    padding: 30px 20px;
+    padding: 14px 20px;
 }
 
 footer p {
-    margin-bottom: 15px;
+    margin-bottom: 0;
+    font-size: 0.9rem;
     color: #888;
-}
-
-.footer-social {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
 }
 
 
@@ -1504,7 +1499,7 @@ footer p {
 
 #experience {
     padding: 100px 0;
-    background-color: #111;
+    background-color: transparent;
 }
 
 .experience-list {
@@ -1646,9 +1641,5 @@ footer {
 }
 
 section {
-    background-color: transparent;
-}
-
-footer {
     background-color: transparent;
 }
