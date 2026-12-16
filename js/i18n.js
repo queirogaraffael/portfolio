@@ -5,15 +5,13 @@ const translations = {
     nav: {
       home: "Home",
       about: "About",
-      skills: "Skills",
       projects: "Projects",
-      notion: "Notion",
+      blog: "Blog",
       experience: "Experiences"
     },
     home: {
-      roleTag: "Backend Developer · Java & Spring Boot · AWS",
-      typingText: "Building reliable backend systems with Java, Spring Boot, and AWS.",
-      certification: '<i class="fab fa-aws"></i> 1x AWS Certified'
+      roleTag: 'Software Engineer intern at <a href="https://www.dbccompany.com.br/" target="_blank" rel="noopener noreferrer">DBC Company</a>.',
+      certifications: '<span class="cert-item"><i class="fab fa-aws" aria-hidden="true"></i> AWS Certified</span><span class="cert-sep" aria-hidden="true">·</span><span class="cert-item"><svg class="cert-mongo-icon" viewBox="0 0 24 24" fill="currentColor" width="1em" height="1em" aria-hidden="true"><path d="M12.002 1.2c-.34 1.38-.95 2.34-1.88 3.31C7.66 7.08 6.4 10.1 6.66 13.45c.21 2.75 1.56 5.05 3.92 6.63.36.24.64.51.78.93.15.46.23.94.28 1.43.02.18.17.36.36.36s.34-.18.36-.36c.05-.49.13-.97.28-1.43.14-.42.42-.69.78-.93 2.36-1.58 3.71-3.88 3.92-6.63.26-3.35-1-6.37-3.46-8.94-.93-.97-1.54-1.93-1.88-3.31z" /></svg> MongoDB Certified</span>'
     },
     about: {
       title: "About Me",
@@ -21,18 +19,6 @@ const translations = {
       p2: 'I build and maintain backend systems using <strong>Spring Boot</strong>, <strong>Docker</strong>, and <strong>AWS</strong>, with attention to <strong>CI/CD pipelines</strong>, distributed architecture, and production readiness. My QA background gives me an edge when designing for <strong>observability</strong>, <strong>automated testing</strong>, and <strong>failure handling</strong>, concerns I treat as first-class, not afterthoughts.',
       p3: 'I also maintain a technical engineering portfolio on <strong>Notion</strong>, where I document real decisions and problems encountered during development. It is organized around <strong>From the Trenches</strong>, an engineering diary with two formats: <strong>Trench entries</strong>, which capture non-obvious bugs, design trade-offs, and lessons learned in practice; and <strong>Architecture Decision Records (ADRs)</strong>, which document the context, options considered, and rationale behind architectural choices made before or during implementation.',
       p4: 'I communicate professionally in <strong>English (B2)</strong> and am continuously developing my <strong>German (B1)</strong>. Outside of work, I find balance through <strong>horseback riding</strong> and time spent in nature.'
-    },
-    skills: {
-      title: "Technical Skills",
-      subtitle: "My expertise spans across multiple areas",
-      backendTitle: "Back-end Development",
-      backendDesc: "Java ecosystem, APIs, and messaging",
-      dbTitle: "Database Management",
-      dbDesc: "Relational and non-relational databases",
-      devopsTitle: "DevOps & Cloud",
-      devopsDesc: "Infrastructure, automation, and cloud",
-      testingTitle: "Testing & Quality",
-      testingDesc: "Automated testing and quality assurance"
     },
     projects: {
       title: "Projects",
@@ -42,16 +28,6 @@ const translations = {
       keyFeatures: "Key Features",
       closeAria: "Close",
       loadError: "Could not load projects. Please try again later."
-    },
-    notion: {
-      title: "Notion",
-      prevAria: "Previous image",
-      nextAria: "Next image",
-      p1: 'My Notion workspace functions as a <strong>technical engineering portfolio</strong>, a living record of decisions made, problems solved, and concepts studied throughout my development as a backend engineer. It is organized around two main tracks:',
-      li1: '<strong>From the Trenches</strong> — engineering diary with two formats: <strong>Trench entries</strong>, which document real bugs, non-obvious design decisions, and lessons learned during active development; and <strong>Architecture Decision Records (ADRs)</strong>, which capture the context, options considered, and rationale behind architectural choices made before or during implementation. Together, they cover two axes: reactive problem-solving and proactive architectural thinking.',
-      li2: '<strong>Technical references</strong> — curated notes on Java, Spring Boot, AWS, Docker, Terraform, testing practices, software architecture, and relational and non-relational databases.',
-      p2: 'The goal is not just to store knowledge, but to build a transparent record of how I think and solve problems as an engineer.',
-      btn: "Access Notion"
     },
     experience: {
       title: "Professional Experiences",
@@ -72,15 +48,13 @@ const translations = {
     nav: {
       home: "Início",
       about: "Sobre",
-      skills: "Habilidades",
       projects: "Projetos",
-      notion: "Notion",
+      blog: "Blog",
       experience: "Experiências"
     },
     home: {
-      roleTag: "Desenvolvedor Backend · Java & Spring Boot · AWS",
-      typingText: "Construindo sistemas backend confiáveis com Java, Spring Boot e AWS.",
-      certification: '<i class="fab fa-aws"></i> 1x Certificado AWS'
+      roleTag: 'Estagiário de Engenharia de Software na <a href="https://www.dbccompany.com.br/" target="_blank" rel="noopener noreferrer">DBC Company</a>.',
+      certifications: '<span class="cert-item"><i class="fab fa-aws" aria-hidden="true"></i> Certificado AWS</span><span class="cert-sep" aria-hidden="true">·</span><span class="cert-item"><svg class="cert-mongo-icon" viewBox="0 0 24 24" fill="currentColor" width="1em" height="1em" aria-hidden="true"><path d="M12.002 1.2c-.34 1.38-.95 2.34-1.88 3.31C7.66 7.08 6.4 10.1 6.66 13.45c.21 2.75 1.56 5.05 3.92 6.63.36.24.64.51.78.93.15.46.23.94.28 1.43.02.18.17.36.36.36s.34-.18.36-.36c.05-.49.13-.97.28-1.43.14-.42.42-.69.78-.93 2.36-1.58 3.71-3.88 3.92-6.63.26-3.35-1-6.37-3.46-8.94-.93-.97-1.54-1.93-1.88-3.31z" /></svg> Certificado MongoDB</span>'
     },
     about: {
       title: "Sobre Mim",
@@ -88,18 +62,6 @@ const translations = {
       p2: 'Construo e mantenho sistemas backend utilizando <strong>Spring Boot</strong>, <strong>Docker</strong> e <strong>AWS</strong>, com atenção a <strong>pipelines de CI/CD</strong>, arquitetura distribuída e prontidão para produção. Minha base em QA me dá um diferencial ao projetar para <strong>observabilidade</strong>, <strong>testes automatizados</strong> e <strong>tratamento de falhas</strong>, preocupações que trato como prioridade desde a concepção.',
       p3: 'Também mantenho um portfólio técnico de engenharia no <strong>Notion</strong>, onde documento decisões reais e problemas encontrados durante o desenvolvimento. Ele é organizado em torno do <strong>From the Trenches</strong>, um diário de engenharia com dois formatos: <strong>Trench entries</strong>, que registram bugs não óbvios, trade-offs de design e lições aprendidas na prática; e <strong>Architecture Decision Records (ADRs)</strong>, que documentam o contexto, as opções consideradas e a justificativa por trás das escolhas arquiteturais tomadas antes ou durante a implementação.',
       p4: 'Comunico-me profissionalmente em <strong>Inglês (B2)</strong> e estou desenvolvendo continuamente meu <strong>Alemão (B1)</strong>. Fora do trabalho, encontro equilíbrio através da <strong>equitação</strong> e do tempo em contato com a natureza.'
-    },
-    skills: {
-      title: "Habilidades Técnicas",
-      subtitle: "Minha experiência abrange múltiplas áreas",
-      backendTitle: "Desenvolvimento Back-end",
-      backendDesc: "Ecossistema Java, APIs e mensageria",
-      dbTitle: "Banco de Dados",
-      dbDesc: "Bancos de dados relacionais e não-relacionais",
-      devopsTitle: "DevOps & Cloud",
-      devopsDesc: "Infraestrutura, automação e nuvem",
-      testingTitle: "Testes & Qualidade",
-      testingDesc: "Testes automatizados e garantia de qualidade"
     },
     projects: {
       title: "Projetos",
@@ -109,16 +71,6 @@ const translations = {
       keyFeatures: "Principais Funcionalidades",
       closeAria: "Fechar",
       loadError: "Não foi possível carregar os projetos. Tente novamente mais tarde."
-    },
-    notion: {
-      title: "Notion",
-      prevAria: "Imagem anterior",
-      nextAria: "Próxima imagem",
-      p1: 'Meu workspace no Notion funciona como um <strong>portfólio técnico de engenharia</strong>, um registro vivo de decisões tomadas, problemas resolvidos e conceitos estudados ao longo da minha evolução como engenheiro backend. Ele é organizado em duas frentes principais:',
-      li1: '<strong>From the Trenches</strong> — diário de engenharia com dois formatos: <strong>Trench entries</strong>, que documentam bugs reais, decisões de design não óbvias e lições aprendidas durante o desenvolvimento ativo; e <strong>Architecture Decision Records (ADRs)</strong>, que capturam o contexto, as opções avaliadas e a justificativa por trás de escolhas arquiteturais feitas antes ou durante a implementação. Juntos, cobrem dois eixos: resolução reativa de problemas e pensamento arquitetural proativo.',
-      li2: '<strong>Referências técnicas</strong> — notas selecionadas sobre Java, Spring Boot, AWS, Docker, Terraform, práticas de testes, arquitetura de software e bancos de dados relacionais e não-relacionais.',
-      p2: 'O objetivo não é apenas armazenar conhecimento, mas construir um registro transparente de como penso e resolvo problemas como engenheiro.',
-      btn: "Acessar Notion"
     },
     experience: {
       title: "Experiências Profissionais",
@@ -139,15 +91,13 @@ const translations = {
     nav: {
       home: "Start",
       about: "Über mich",
-      skills: "Skills",
       projects: "Projekte",
-      notion: "Notion",
+      blog: "Blog",
       experience: "Erfahrung"
     },
     home: {
-      roleTag: "Backend-Entwickler · Java & Spring Boot · AWS",
-      typingText: "Entwicklung zuverlässiger Backend-Systeme mit Java, Spring Boot und AWS.",
-      certification: '<i class="fab fa-aws"></i> 1x AWS-zertifiziert'
+      roleTag: 'Software-Engineer-Praktikant bei <a href="https://www.dbccompany.com.br/" target="_blank" rel="noopener noreferrer">DBC Company</a>.',
+      certifications: '<span class="cert-item"><i class="fab fa-aws" aria-hidden="true"></i> AWS-zertifiziert</span><span class="cert-sep" aria-hidden="true">·</span><span class="cert-item"><svg class="cert-mongo-icon" viewBox="0 0 24 24" fill="currentColor" width="1em" height="1em" aria-hidden="true"><path d="M12.002 1.2c-.34 1.38-.95 2.34-1.88 3.31C7.66 7.08 6.4 10.1 6.66 13.45c.21 2.75 1.56 5.05 3.92 6.63.36.24.64.51.78.93.15.46.23.94.28 1.43.02.18.17.36.36.36s.34-.18.36-.36c.05-.49.13-.97.28-1.43.14-.42.42-.69.78-.93 2.36-1.58 3.71-3.88 3.92-6.63.26-3.35-1-6.37-3.46-8.94-.93-.97-1.54-1.93-1.88-3.31z" /></svg> MongoDB-zertifiziert</span>'
     },
     about: {
       title: "Über Mich",
@@ -155,18 +105,6 @@ const translations = {
       p2: 'Ich entwickle und betreue Backend-Systeme mit <strong>Spring Boot</strong>, <strong>Docker</strong> und <strong>AWS</strong>, mit besonderem Augenmerk auf <strong>CI/CD-Pipelines</strong>, verteilte Architekturen und Produktionsreife. Mein QA-Hintergrund verschafft mir einen Vorteil beim Design von <strong>Observability</strong>, <strong>automatisierten Tests</strong> und <strong>Fehlerbehandlung</strong> — Aspekte, die ich als zentrale Bausteine und nicht als Nebensache betrachte.',
       p3: 'Darüber hinaus führe ich ein technisches Engineering-Portfolio in <strong>Notion</strong>, in dem ich reale Entscheidungen und Probleme aus der Entwicklungspraxis dokumentiere. Es basiert auf <strong>From the Trenches</strong>, einem Engineering-Tagebuch mit zwei Formaten: <strong>Trench Entries</strong>, die nicht-triviale Bugs, Design-Abwägungen und praktische Erkenntnisse festhalten; sowie <strong>Architecture Decision Records (ADRs)</strong>, die den Kontext, geprüfte Optionen und die Begründung hinter Architekturentscheidungen vor oder während der Implementierung dokumentieren.',
       p4: 'Beruflich kommuniziere ich auf <strong>Englisch (B2)</strong> und baue mein <strong>Deutsch (B1)</strong> kontinuierlich weiter aus. Außerhalb der Arbeit finde ich meinen Ausgleich beim <strong>Reiten</strong> und in der Natur.'
-    },
-    skills: {
-      title: "Technische Fähigkeiten",
-      subtitle: "Meine Expertise umfasst mehrere Bereiche",
-      backendTitle: "Back-end-Entwicklung",
-      backendDesc: "Java-Ökosystem, APIs und Messaging",
-      dbTitle: "Datenbankverwaltung",
-      dbDesc: "Relationale und nicht-relationale Datenbanken",
-      devopsTitle: "DevOps & Cloud",
-      devopsDesc: "Infrastruktur, Automatisierung und Cloud",
-      testingTitle: "Testing & Qualität",
-      testingDesc: "Automatisierte Tests und Qualitätssicherung"
     },
     projects: {
       title: "Projekte",
@@ -176,16 +114,6 @@ const translations = {
       keyFeatures: "Hauptmerkmale",
       closeAria: "Schließen",
       loadError: "Projekte konnten nicht geladen werden. Bitte versuchen Sie es später erneut."
-    },
-    notion: {
-      title: "Notion",
-      prevAria: "Vorheriges Bild",
-      nextAria: "Nächstes Bild",
-      p1: 'Mein Notion-Workspace dient als <strong>technisches Engineering-Portfolio</strong> — eine lebendige Dokumentation getroffener Entscheidungen, gelöster Probleme und erarbeiteter Konzepte auf meinem Weg als Backend-Ingenieur. Er gliedert sich in zwei Hauptbereiche:',
-      li1: '<strong>From the Trenches</strong> — ein Engineering-Tagebuch in zwei Formaten: <strong>Trench Entries</strong>, die reale Bugs, komplexe Designentscheidungen und Erkenntnisse aus der aktiven Entwicklung dokumentieren; und <strong>Architecture Decision Records (ADRs)</strong>, die Kontext, abgewogene Alternativen und Gründe für Architekturentscheidungen vor oder während der Umsetzung festhalten. Zusammen decken sie zwei Achsen ab: reaktive Problemlösung und proaktives Architekturdenken.',
-      li2: '<strong>Technische Referenzen</strong> — kuratierte Notizen zu Java, Spring Boot, AWS, Docker, Terraform, Testpraktiken, Softwarearchitektur sowie relationalen und nicht-relationalen Datenbanken.',
-      p2: 'Das Ziel ist nicht nur Wissensspeicherung, sondern ein transparenter Nachweis darüber, wie ich als Ingenieur denke und Probleme löse.',
-      btn: "Notion öffnen"
     },
     experience: {
       title: "Berufserfahrung",
